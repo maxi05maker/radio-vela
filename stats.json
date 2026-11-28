@@ -2,8 +2,8 @@
   "2026-11-28 07:00": {
     "period_start": "2026-11-28T07:00:00+01:00",
     "period_end": "2026-11-29T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "LEA",
@@ -48,6 +48,51 @@
       {
         "artist": "Connor Price",
         "title": "Globe Cypher feat. Killa, SIRI, Bens, Kazuo, K.Keed, Zensery & Lucca DL",
+        "plays": 1
+      },
+      {
+        "artist": "The Weeknd/Anitta",
+        "title": "São Paulo",
+        "plays": 1
+      },
+      {
+        "artist": "Sia",
+        "title": "Never Give Up",
+        "plays": 1
+      },
+      {
+        "artist": "Billy Nomates",
+        "title": "roundabout sadness",
+        "plays": 1
+      },
+      {
+        "artist": "Lune",
+        "title": "Mann im Haus",
+        "plays": 1
+      },
+      {
+        "artist": "P!nk",
+        "title": "Beautiful Trauma",
+        "plays": 1
+      },
+      {
+        "artist": "Frittenbude",
+        "title": "Vorbei",
+        "plays": 1
+      },
+      {
+        "artist": "Gracie Abrams",
+        "title": "Hit the Wall",
+        "plays": 1
+      },
+      {
+        "artist": "Bryan Adams",
+        "title": "So Happy It Hurts",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta feat. Zara Larsson",
+        "title": "This One's For You",
         "plays": 1
       }
     ],
