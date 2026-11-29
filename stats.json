@@ -1,199 +1,64 @@
 {
-  "2026-11-28 07:00": {
-    "period_start": "2026-11-28T07:00:00+01:00",
-    "period_end": "2026-11-29T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 37,
+  "2026-11-29 07:00": {
+    "period_start": "2026-11-29T07:00:00+01:00",
+    "period_end": "2026-11-30T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "LEA",
-        "title": "Treppenhaus",
+        "artist": "Monet192",
+        "title": "Nicht Perfekt",
         "plays": 1
       },
       {
-        "artist": "Empire Of The Sun",
-        "title": "We Are The People",
+        "artist": "Milow",
+        "title": "Howling At The Moon",
         "plays": 1
       },
       {
-        "artist": "Olivia Rodrigo & Chappell Roan",
-        "title": "expectations",
+        "artist": "ELIF",
+        "title": "WENN ICH STERBE",
         "plays": 1
       },
       {
-        "artist": "K'Naan",
-        "title": "Wavin' Flag",
+        "artist": "BTS",
+        "title": "SWIM",
         "plays": 1
       },
       {
-        "artist": "Willow",
-        "title": "curious/furious",
+        "artist": "black midi",
+        "title": "Love Story",
         "plays": 1
       },
       {
-        "artist": "Zsá Zsá",
-        "title": "Bad Bunnies",
+        "artist": "Roy Bianco & Die Abbrunzati Boys",
+        "title": "Bella Napoli",
         "plays": 1
       },
       {
-        "artist": "David Guetta, Alphaville & Ava Max",
-        "title": "Forever Young",
+        "artist": "Vanessa Mai & Sido",
+        "title": "Happy End",
         "plays": 1
       },
       {
-        "artist": "ABBA",
-        "title": "Don't Shut Me Down",
+        "artist": "Kamrad",
+        "title": "Be Mine",
         "plays": 1
       },
       {
-        "artist": "Connor Price",
-        "title": "Globe Cypher feat. Killa, SIRI, Bens, Kazuo, K.Keed, Zensery & Lucca DL",
+        "artist": "Nico Santos feat. Alvaro Soler",
+        "title": "Unforgettable",
         "plays": 1
       },
       {
-        "artist": "The Weeknd/Anitta",
-        "title": "São Paulo",
-        "plays": 1
-      },
-      {
-        "artist": "Sia",
-        "title": "Never Give Up",
-        "plays": 1
-      },
-      {
-        "artist": "Billy Nomates",
-        "title": "roundabout sadness",
-        "plays": 1
-      },
-      {
-        "artist": "Lune",
-        "title": "Mann im Haus",
-        "plays": 1
-      },
-      {
-        "artist": "P!nk",
-        "title": "Beautiful Trauma",
-        "plays": 1
-      },
-      {
-        "artist": "Frittenbude",
-        "title": "Vorbei",
-        "plays": 1
-      },
-      {
-        "artist": "Gracie Abrams",
-        "title": "Hit the Wall",
-        "plays": 1
-      },
-      {
-        "artist": "Bryan Adams",
-        "title": "So Happy It Hurts",
-        "plays": 1
-      },
-      {
-        "artist": "David Guetta feat. Zara Larsson",
-        "title": "This One's For You",
-        "plays": 1
-      },
-      {
-        "artist": "Weezer",
-        "title": "A Little Bit of Love",
-        "plays": 1
-      },
-      {
-        "artist": "Lakeyah",
-        "title": "Mind Yo Business feat. Latto",
-        "plays": 1
-      },
-      {
-        "artist": "ÁSDÍS",
-        "title": "History Repeating",
-        "plays": 1
-      },
-      {
-        "artist": "Rosenstolz",
-        "title": "Gib Mir Sonne",
-        "plays": 1
-      },
-      {
-        "artist": "Pink",
-        "title": "So what",
-        "plays": 1
-      },
-      {
-        "artist": "Zara Larsson",
-        "title": "Midnight Sun",
-        "plays": 1
-      },
-      {
-        "artist": "Kelly Clarkson",
-        "title": "Heartbeat Song",
-        "plays": 1
-      },
-      {
-        "artist": "Panic At The Disco",
-        "title": "Viva Las Vengeance",
-        "plays": 1
-      },
-      {
-        "artist": "Ed Sheeran",
-        "title": "A Little More",
-        "plays": 1
-      },
-      {
-        "artist": "AJR",
-        "title": "The DJ Is Crying For Help",
-        "plays": 1
-      },
-      {
-        "artist": "Finn Wolfhard",
-        "title": "Tunnels",
-        "plays": 1
-      },
-      {
-        "artist": "T-Pain",
-        "title": "That's How We Ballin feat. Snoop Dogg",
-        "plays": 1
-      },
-      {
-        "artist": "Nico & Vinz",
-        "title": "Am I Wrong",
-        "plays": 1
-      },
-      {
-        "artist": "TEMPERS",
-        "title": "Who Says",
-        "plays": 1
-      },
-      {
-        "artist": "James Blake",
-        "title": "Death Of Love (Live)",
-        "plays": 1
-      },
-      {
-        "artist": "Lana Del Rey",
-        "title": "Lust For Life (feat. The Weeknd)",
-        "plays": 1
-      },
-      {
-        "artist": "Revolverheld (feat. Jennifer Haben)",
-        "title": "Die Einzigen",
-        "plays": 1
-      },
-      {
-        "artist": "Zartmann",
-        "title": "Weißt du überhaupt noch wer ich bin?",
-        "plays": 1
-      },
-      {
-        "artist": "Finch (feat. Blümchen)",
-        "title": "Herzalarm",
+        "artist": "The Black Keys",
+        "title": "Lonely Boy",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "LEA",
-      "title": "Treppenhaus",
+      "artist": "Monet192",
+      "title": "Nicht Perfekt",
       "plays": 1
     }
   }
