@@ -2,8 +2,8 @@
   "2026-11-28 07:00": {
     "period_start": "2026-11-28T07:00:00+01:00",
     "period_end": "2026-11-29T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 27,
+    "total_entries": 40,
+    "music_entries": 37,
     "songs": [
       {
         "artist": "LEA",
@@ -138,6 +138,56 @@
       {
         "artist": "Ed Sheeran",
         "title": "A Little More",
+        "plays": 1
+      },
+      {
+        "artist": "AJR",
+        "title": "The DJ Is Crying For Help",
+        "plays": 1
+      },
+      {
+        "artist": "Finn Wolfhard",
+        "title": "Tunnels",
+        "plays": 1
+      },
+      {
+        "artist": "T-Pain",
+        "title": "That's How We Ballin feat. Snoop Dogg",
+        "plays": 1
+      },
+      {
+        "artist": "Nico & Vinz",
+        "title": "Am I Wrong",
+        "plays": 1
+      },
+      {
+        "artist": "TEMPERS",
+        "title": "Who Says",
+        "plays": 1
+      },
+      {
+        "artist": "James Blake",
+        "title": "Death Of Love (Live)",
+        "plays": 1
+      },
+      {
+        "artist": "Lana Del Rey",
+        "title": "Lust For Life (feat. The Weeknd)",
+        "plays": 1
+      },
+      {
+        "artist": "Revolverheld (feat. Jennifer Haben)",
+        "title": "Die Einzigen",
+        "plays": 1
+      },
+      {
+        "artist": "Zartmann",
+        "title": "Weißt du überhaupt noch wer ich bin?",
+        "plays": 1
+      },
+      {
+        "artist": "Finch (feat. Blümchen)",
+        "title": "Herzalarm",
         "plays": 1
       }
     ],
