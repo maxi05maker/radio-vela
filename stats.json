@@ -2,8 +2,8 @@
   "2026-11-29 07:00": {
     "period_start": "2026-11-29T07:00:00+01:00",
     "period_end": "2026-11-30T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Monet192",
@@ -53,6 +53,51 @@
       {
         "artist": "The Black Keys",
         "title": "Lonely Boy",
+        "plays": 1
+      },
+      {
+        "artist": "1986zig Feat. Greeen",
+        "title": "Eh Zu Kurz",
+        "plays": 1
+      },
+      {
+        "artist": "Arctic Monkeys",
+        "title": "Body Paint",
+        "plays": 1
+      },
+      {
+        "artist": "Lil Peep",
+        "title": "Nuts",
+        "plays": 1
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Friend Of Mine (from the Smurfs Movie Soundtrack)",
+        "plays": 1
+      },
+      {
+        "artist": "Madonna feat. Justin Timberlake And Timbaland",
+        "title": "4 Minutes",
+        "plays": 1
+      },
+      {
+        "artist": "Die Ärzte",
+        "title": "Junge",
+        "plays": 1
+      },
+      {
+        "artist": "Leony",
+        "title": "Don't Worry",
+        "plays": 1
+      },
+      {
+        "artist": "Jaymes Young",
+        "title": "Infinity",
+        "plays": 1
+      },
+      {
+        "artist": "Eros Ramazzotti & Anastacia",
+        "title": "I Belong To You (Il Ritmo Della Passione)",
         "plays": 1
       }
     ],
