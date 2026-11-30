@@ -2,8 +2,8 @@
   "2026-11-29 07:00": {
     "period_start": "2026-11-29T07:00:00+01:00",
     "period_end": "2026-11-30T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 28,
     "songs": [
       {
         "artist": "Monet192",
@@ -98,6 +98,51 @@
       {
         "artist": "Eros Ramazzotti & Anastacia",
         "title": "I Belong To You (Il Ritmo Della Passione)",
+        "plays": 1
+      },
+      {
+        "artist": "No Angels",
+        "title": "When the Angels Sing",
+        "plays": 1
+      },
+      {
+        "artist": "The Black Keys",
+        "title": "Tighten Up",
+        "plays": 1
+      },
+      {
+        "artist": "Benson Boone",
+        "title": "Slow It Down",
+        "plays": 1
+      },
+      {
+        "artist": "Johannes Oerding",
+        "title": "Kreise",
+        "plays": 1
+      },
+      {
+        "artist": "Arlo Parks",
+        "title": "Beams",
+        "plays": 1
+      },
+      {
+        "artist": "Lady Gaga",
+        "title": "Paparazzi",
+        "plays": 1
+      },
+      {
+        "artist": "Twenty One Pilots",
+        "title": "Heathens",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "All My Life",
+        "plays": 1
+      },
+      {
+        "artist": "Doechii",
+        "title": "Bitch I'm Nice",
         "plays": 1
       }
     ],
