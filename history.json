@@ -8080,5 +8080,65 @@
     "played_at": "2026-11-30 13:14:58 +0100",
     "title": "Your Song",
     "artist": "Rita Ora"
+  },
+  {
+    "key": "2026-12-01 02:49:50 +0100|Love Me Like You Do|Ellie Goulding",
+    "played_at": "2026-12-01 02:49:50 +0100",
+    "title": "Love Me Like You Do",
+    "artist": "Ellie Goulding"
+  },
+  {
+    "key": "2026-12-01 02:54:03 +0100|Mann im Haus|Lune",
+    "played_at": "2026-12-01 02:54:03 +0100",
+    "title": "Mann im Haus",
+    "artist": "Lune"
+  },
+  {
+    "key": "2026-12-01 02:56:18 +0100|Islands|The xx",
+    "played_at": "2026-12-01 02:56:18 +0100",
+    "title": "Islands",
+    "artist": "The xx"
+  },
+  {
+    "key": "2026-12-01 02:58:59 +0100|First Person Shooter (feat. J. Cole)|Drake",
+    "played_at": "2026-12-01 02:58:59 +0100",
+    "title": "First Person Shooter (feat. J. Cole)",
+    "artist": "Drake"
+  },
+  {
+    "key": "2026-12-01 03:03:05 +0100|Nachrichten & Wetter|laut.fm",
+    "played_at": "2026-12-01 03:03:05 +0100",
+    "title": "Nachrichten & Wetter",
+    "artist": "laut.fm"
+  },
+  {
+    "key": "2026-12-01 03:05:46 +0100|QUE CE SOIT CLAIR|Paul Kalkbrenner & Stromae",
+    "played_at": "2026-12-01 03:05:46 +0100",
+    "title": "QUE CE SOIT CLAIR",
+    "artist": "Paul Kalkbrenner & Stromae"
+  },
+  {
+    "key": "2026-12-01 03:08:40 +0100|Jingle 80,90er und das Beste von heute|Jingle",
+    "played_at": "2026-12-01 03:08:40 +0100",
+    "title": "Jingle 80,90er und das Beste von heute",
+    "artist": "Jingle"
+  },
+  {
+    "key": "2026-12-01 03:09:16 +0100|Irgendwas Bleibt|Silbermond",
+    "played_at": "2026-12-01 03:09:16 +0100",
+    "title": "Irgendwas Bleibt",
+    "artist": "Silbermond"
+  },
+  {
+    "key": "2026-12-01 03:12:30 +0100|Es tut wieder weh|Kummer",
+    "played_at": "2026-12-01 03:12:30 +0100",
+    "title": "Es tut wieder weh",
+    "artist": "Kummer"
+  },
+  {
+    "key": "2026-12-01 03:15:34 +0100|Hit the Wall|Gracie Abrams",
+    "played_at": "2026-12-01 03:15:34 +0100",
+    "title": "Hit the Wall",
+    "artist": "Gracie Abrams"
   }
 ]

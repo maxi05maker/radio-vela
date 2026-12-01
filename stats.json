@@ -2,8 +2,8 @@
   "2026-11-30 07:00": {
     "period_start": "2026-11-30T07:00:00+01:00",
     "period_end": "2026-12-01T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 17,
     "songs": [
       {
         "artist": "Ellie Goulding",
@@ -48,6 +48,46 @@
       {
         "artist": "Rita Ora",
         "title": "Your Song",
+        "plays": 1
+      },
+      {
+        "artist": "Ellie Goulding",
+        "title": "Love Me Like You Do",
+        "plays": 1
+      },
+      {
+        "artist": "Lune",
+        "title": "Mann im Haus",
+        "plays": 1
+      },
+      {
+        "artist": "The xx",
+        "title": "Islands",
+        "plays": 1
+      },
+      {
+        "artist": "Drake",
+        "title": "First Person Shooter (feat. J. Cole)",
+        "plays": 1
+      },
+      {
+        "artist": "Paul Kalkbrenner & Stromae",
+        "title": "QUE CE SOIT CLAIR",
+        "plays": 1
+      },
+      {
+        "artist": "Silbermond",
+        "title": "Irgendwas Bleibt",
+        "plays": 1
+      },
+      {
+        "artist": "Kummer",
+        "title": "Es tut wieder weh",
+        "plays": 1
+      },
+      {
+        "artist": "Gracie Abrams",
+        "title": "Hit the Wall",
         "plays": 1
       }
     ],
