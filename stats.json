@@ -1,99 +1,64 @@
 {
-  "2026-11-30 07:00": {
-    "period_start": "2026-11-30T07:00:00+01:00",
-    "period_end": "2026-12-01T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 17,
+  "2026-12-01 07:00": {
+    "period_start": "2026-12-01T07:00:00+01:00",
+    "period_end": "2026-12-02T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Ellie Goulding",
-        "title": "Something In The Way You Move",
+        "artist": "Jolle",
+        "title": "Große Freiheit",
         "plays": 1
       },
       {
-        "artist": "Elton John & Dua Lipa",
-        "title": "Cold Heart (PNAU Remix)",
+        "artist": "Lena",
+        "title": "Satellite",
         "plays": 1
       },
       {
-        "artist": "Betterov",
-        "title": "In Meinem Zimmer Spielen Sich Dramen Ab",
+        "artist": "The Lemonheads",
+        "title": "Deep End",
         "plays": 1
       },
       {
-        "artist": "Noga Erez feat. Reo Cragun & ROUSSO",
-        "title": "VIEWS",
+        "artist": "Oliver Tree, David Guetta",
+        "title": "Here We Go Again",
         "plays": 1
       },
       {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
+        "artist": "Beatzarre & Djorkaeff/LEA/Capital Bra",
+        "title": "Sommer",
         "plays": 1
       },
       {
-        "artist": "Romano",
-        "title": "Klaps Auf Den Po",
+        "artist": "The Hives",
+        "title": "The Hives Forever Forever The Hives",
         "plays": 1
       },
       {
-        "artist": "International Music",
-        "title": "Guter Ort",
+        "artist": "Nico Santos",
+        "title": "Play With Fire",
         "plays": 1
       },
       {
-        "artist": "Logic",
-        "title": "Wake Up feat. Lucy Rose",
+        "artist": "Zara Larsson",
+        "title": "Lush Life",
         "plays": 1
       },
       {
-        "artist": "Rita Ora",
-        "title": "Your Song",
+        "artist": "Tyler Ballgame",
+        "title": "I Believe In Love",
         "plays": 1
       },
       {
-        "artist": "Ellie Goulding",
-        "title": "Love Me Like You Do",
-        "plays": 1
-      },
-      {
-        "artist": "Lune",
-        "title": "Mann im Haus",
-        "plays": 1
-      },
-      {
-        "artist": "The xx",
-        "title": "Islands",
-        "plays": 1
-      },
-      {
-        "artist": "Drake",
-        "title": "First Person Shooter (feat. J. Cole)",
-        "plays": 1
-      },
-      {
-        "artist": "Paul Kalkbrenner & Stromae",
-        "title": "QUE CE SOIT CLAIR",
-        "plays": 1
-      },
-      {
-        "artist": "Silbermond",
-        "title": "Irgendwas Bleibt",
-        "plays": 1
-      },
-      {
-        "artist": "Kummer",
-        "title": "Es tut wieder weh",
-        "plays": 1
-      },
-      {
-        "artist": "Gracie Abrams",
-        "title": "Hit the Wall",
+        "artist": "Olly Murs",
+        "title": "Dear Darlin'",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Ellie Goulding",
-      "title": "Something In The Way You Move",
+      "artist": "Jolle",
+      "title": "Große Freiheit",
       "plays": 1
     }
   }

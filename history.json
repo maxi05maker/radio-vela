@@ -8140,5 +8140,65 @@
     "played_at": "2026-12-01 03:15:34 +0100",
     "title": "Hit the Wall",
     "artist": "Gracie Abrams"
+  },
+  {
+    "key": "2026-12-01 20:15:03 +0100|Große Freiheit|Jolle",
+    "played_at": "2026-12-01 20:15:03 +0100",
+    "title": "Große Freiheit",
+    "artist": "Jolle"
+  },
+  {
+    "key": "2026-12-01 20:17:54 +0100|Satellite|Lena",
+    "played_at": "2026-12-01 20:17:54 +0100",
+    "title": "Satellite",
+    "artist": "Lena"
+  },
+  {
+    "key": "2026-12-01 20:20:48 +0100|Deep End|The Lemonheads",
+    "played_at": "2026-12-01 20:20:48 +0100",
+    "title": "Deep End",
+    "artist": "The Lemonheads"
+  },
+  {
+    "key": "2026-12-01 20:24:09 +0100|Here We Go Again|Oliver Tree, David Guetta",
+    "played_at": "2026-12-01 20:24:09 +0100",
+    "title": "Here We Go Again",
+    "artist": "Oliver Tree, David Guetta"
+  },
+  {
+    "key": "2026-12-01 20:26:54 +0100|Sommer|Beatzarre & Djorkaeff/LEA/Capital Bra",
+    "played_at": "2026-12-01 20:26:54 +0100",
+    "title": "Sommer",
+    "artist": "Beatzarre & Djorkaeff/LEA/Capital Bra"
+  },
+  {
+    "key": "2026-12-01 20:30:29 +0100|The Hives Forever Forever The Hives|The Hives",
+    "played_at": "2026-12-01 20:30:29 +0100",
+    "title": "The Hives Forever Forever The Hives",
+    "artist": "The Hives"
+  },
+  {
+    "key": "2026-12-01 20:33:33 +0100|Play With Fire|Nico Santos",
+    "played_at": "2026-12-01 20:33:33 +0100",
+    "title": "Play With Fire",
+    "artist": "Nico Santos"
+  },
+  {
+    "key": "2026-12-01 20:37:07 +0100|Lush Life|Zara Larsson",
+    "played_at": "2026-12-01 20:37:07 +0100",
+    "title": "Lush Life",
+    "artist": "Zara Larsson"
+  },
+  {
+    "key": "2026-12-01 20:40:24 +0100|I Believe In Love|Tyler Ballgame",
+    "played_at": "2026-12-01 20:40:24 +0100",
+    "title": "I Believe In Love",
+    "artist": "Tyler Ballgame"
+  },
+  {
+    "key": "2026-12-01 20:44:39 +0100|Dear Darlin'|Olly Murs",
+    "played_at": "2026-12-01 20:44:39 +0100",
+    "title": "Dear Darlin'",
+    "artist": "Olly Murs"
   }
 ]
