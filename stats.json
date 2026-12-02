@@ -1,64 +1,59 @@
 {
-  "2026-12-01 07:00": {
-    "period_start": "2026-12-01T07:00:00+01:00",
-    "period_end": "2026-12-02T07:00:00+01:00",
+  "2026-12-02 07:00": {
+    "period_start": "2026-12-02T07:00:00+01:00",
+    "period_end": "2026-12-03T07:00:00+01:00",
     "total_entries": 10,
-    "music_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Jolle",
-        "title": "Große Freiheit",
+        "artist": "AFROJACK, Sia, David Guetta",
+        "title": "Awake Tonight",
         "plays": 1
       },
       {
-        "artist": "Lena",
-        "title": "Satellite",
+        "artist": "Frank Popp Ensemble",
+        "title": "Frank Popp Ensemble - Love Is A Distraction feat. J Mahon",
         "plays": 1
       },
       {
-        "artist": "The Lemonheads",
-        "title": "Deep End",
+        "artist": "Ava Max",
+        "title": "Salt",
         "plays": 1
       },
       {
-        "artist": "Oliver Tree, David Guetta",
-        "title": "Here We Go Again",
+        "artist": "LINKIN PARK & Kiiara",
+        "title": "Heavy",
         "plays": 1
       },
       {
-        "artist": "Beatzarre & Djorkaeff/LEA/Capital Bra",
-        "title": "Sommer",
+        "artist": "Madonna",
+        "title": "Danceteria",
         "plays": 1
       },
       {
-        "artist": "The Hives",
-        "title": "The Hives Forever Forever The Hives",
+        "artist": "ELIF",
+        "title": "WENN ICH STERBE",
         "plays": 1
       },
       {
-        "artist": "Nico Santos",
-        "title": "Play With Fire",
+        "artist": "Mike Leon Grosch",
+        "title": "Don't Let It Get You Down",
         "plays": 1
       },
       {
-        "artist": "Zara Larsson",
-        "title": "Lush Life",
+        "artist": "Charli xcx",
+        "title": "House featuring John Cale",
         "plays": 1
       },
       {
-        "artist": "Tyler Ballgame",
-        "title": "I Believe In Love",
-        "plays": 1
-      },
-      {
-        "artist": "Olly Murs",
-        "title": "Dear Darlin'",
+        "artist": "P!nk feat. Cash Cash",
+        "title": "Can We Pretend",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Jolle",
-      "title": "Große Freiheit",
+      "artist": "AFROJACK, Sia, David Guetta",
+      "title": "Awake Tonight",
       "plays": 1
     }
   }
