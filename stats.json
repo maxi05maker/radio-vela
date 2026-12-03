@@ -1,59 +1,59 @@
 {
-  "2026-12-02 07:00": {
-    "period_start": "2026-12-02T07:00:00+01:00",
-    "period_end": "2026-12-03T07:00:00+01:00",
+  "2026-12-03 07:00": {
+    "period_start": "2026-12-03T07:00:00+01:00",
+    "period_end": "2026-12-04T07:00:00+01:00",
     "total_entries": 10,
     "music_entries": 9,
     "songs": [
       {
-        "artist": "AFROJACK, Sia, David Guetta",
-        "title": "Awake Tonight",
+        "artist": "Imagine Dragons",
+        "title": "Whatever It Takes",
         "plays": 1
       },
       {
-        "artist": "Frank Popp Ensemble",
-        "title": "Frank Popp Ensemble - Love Is A Distraction feat. J Mahon",
+        "artist": "Dermot Kennedy",
+        "title": "Giants",
         "plays": 1
       },
       {
-        "artist": "Ava Max",
-        "title": "Salt",
+        "artist": "Shirin David",
+        "title": "atzen & barbies (feat. ski aggu)",
         "plays": 1
       },
       {
-        "artist": "LINKIN PARK & Kiiara",
-        "title": "Heavy",
+        "artist": "blackbear & Machine Gun Kelly",
+        "title": "gfy",
         "plays": 1
       },
       {
-        "artist": "Madonna",
-        "title": "Danceteria",
+        "artist": "Tobee",
+        "title": "Mon Amour (So lang ich noch Luft in meiner Lunge hab) - Party Version",
         "plays": 1
       },
       {
-        "artist": "ELIF",
-        "title": "WENN ICH STERBE",
+        "artist": "La Roux",
+        "title": "Uptight Downtown",
         "plays": 1
       },
       {
-        "artist": "Mike Leon Grosch",
-        "title": "Don't Let It Get You Down",
+        "artist": "Provinz",
+        "title": "Cry Baby Cry",
         "plays": 1
       },
       {
-        "artist": "Charli xcx",
-        "title": "House featuring John Cale",
+        "artist": "Polarkreis 18",
+        "title": "Allein Allein",
         "plays": 1
       },
       {
-        "artist": "P!nk feat. Cash Cash",
-        "title": "Can We Pretend",
+        "artist": "Muse",
+        "title": "Will Of The People",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "AFROJACK, Sia, David Guetta",
-      "title": "Awake Tonight",
+      "artist": "Imagine Dragons",
+      "title": "Whatever It Takes",
       "plays": 1
     }
   }
