@@ -2,8 +2,8 @@
   "2026-12-04 07:00": {
     "period_start": "2026-12-04T07:00:00+01:00",
     "period_end": "2026-12-05T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 8,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "OneRepublic",
@@ -43,6 +43,56 @@
       {
         "artist": "Royal Blood",
         "title": "Boilermaker",
+        "plays": 1
+      },
+      {
+        "artist": "SDP & Clueso",
+        "title": "Die schönsten Tage",
+        "plays": 1
+      },
+      {
+        "artist": "Machine Gun Kelly, glaive",
+        "title": "More than life",
+        "plays": 1
+      },
+      {
+        "artist": "FAYAN (feat. Dalton)",
+        "title": "VERLIEBT IN MICH",
+        "plays": 1
+      },
+      {
+        "artist": "Tom Gregory",
+        "title": "Small Steps",
+        "plays": 1
+      },
+      {
+        "artist": "Max Giesinger",
+        "title": "Der letzte Tag",
+        "plays": 1
+      },
+      {
+        "artist": "Ren",
+        "title": "Bittersweet Symphony (The Verve Retake)",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "All My Life",
+        "plays": 1
+      },
+      {
+        "artist": "FKA twigs",
+        "title": "Childlike Things",
+        "plays": 1
+      },
+      {
+        "artist": "A1 x J1 & Tion Wayne",
+        "title": "Night Away (Dance)",
+        "plays": 1
+      },
+      {
+        "artist": "Kygo & OneRepublic",
+        "title": "Lose Somebody",
         "plays": 1
       }
     ],
