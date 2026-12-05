@@ -2,8 +2,8 @@
   "2026-12-04 07:00": {
     "period_start": "2026-12-04T07:00:00+01:00",
     "period_end": "2026-12-05T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+    "total_entries": 30,
+    "music_entries": 26,
     "songs": [
       {
         "artist": "OneRepublic",
@@ -93,6 +93,46 @@
       {
         "artist": "Kygo & OneRepublic",
         "title": "Lose Somebody",
+        "plays": 1
+      },
+      {
+        "artist": "DJ Snake & J. Balvin Feat. Tyga",
+        "title": "Loco Contigo",
+        "plays": 1
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Malibu",
+        "plays": 1
+      },
+      {
+        "artist": "Djo",
+        "title": "Basic Being Basic",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta feat. Zara Larsson",
+        "title": "This One's For You",
+        "plays": 1
+      },
+      {
+        "artist": "twocolors",
+        "title": "Bloodstream",
+        "plays": 1
+      },
+      {
+        "artist": "The Smile",
+        "title": "Bodies Laughing",
+        "plays": 1
+      },
+      {
+        "artist": "Calvin Harris",
+        "title": "My Way",
+        "plays": 1
+      },
+      {
+        "artist": "CRO, jolle",
+        "title": "Märchenwald",
         "plays": 1
       }
     ],
