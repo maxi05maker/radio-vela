@@ -2,9 +2,14 @@
   "2026-12-05 07:00": {
     "period_start": "2026-12-05T07:00:00+01:00",
     "period_end": "2026-12-06T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+    "total_entries": 30,
+    "music_entries": 27,
     "songs": [
+      {
+        "artist": "Tom Gregory",
+        "title": "Small Steps",
+        "plays": 2
+      },
       {
         "artist": "The Rolling Stones",
         "title": "Troubles A’ Comin",
@@ -13,11 +18,6 @@
       {
         "artist": "JJerome87",
         "title": "Mr. Alligator",
-        "plays": 1
-      },
-      {
-        "artist": "Tom Gregory",
-        "title": "Small Steps",
         "plays": 1
       },
       {
@@ -94,12 +94,52 @@
         "artist": "Vanessa Mai & Sido",
         "title": "Happy End",
         "plays": 1
+      },
+      {
+        "artist": "Robin Schulz feat. Alida",
+        "title": "In Your Eyes",
+        "plays": 1
+      },
+      {
+        "artist": "Crawlers",
+        "title": "Come Over (Again)",
+        "plays": 1
+      },
+      {
+        "artist": "Shirin David",
+        "title": "atzen & barbies (feat. ski aggu)",
+        "plays": 1
+      },
+      {
+        "artist": "Lana Del Rey",
+        "title": "Summertime Sadness",
+        "plays": 1
+      },
+      {
+        "artist": "Kasimir1441 x Badmomzjay",
+        "title": "Ohne Dich",
+        "plays": 1
+      },
+      {
+        "artist": "Erykah Badu & The Alchemist",
+        "title": "Witch Doctor",
+        "plays": 1
+      },
+      {
+        "artist": "Tears For Fears",
+        "title": "No Small Thing",
+        "plays": 1
+      },
+      {
+        "artist": "Blond",
+        "title": "Mein Boy",
+        "plays": 1
       }
     ],
     "top_song": {
-      "artist": "The Rolling Stones",
-      "title": "Troubles A’ Comin",
-      "plays": 1
+      "artist": "Tom Gregory",
+      "title": "Small Steps",
+      "plays": 2
     }
   }
 }
