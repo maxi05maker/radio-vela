@@ -2,8 +2,8 @@
   "2026-12-05 07:00": {
     "period_start": "2026-12-05T07:00:00+01:00",
     "period_end": "2026-12-06T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "The Rolling Stones",
@@ -48,6 +48,51 @@
       {
         "artist": "Jessie Ware",
         "title": "Superbloom",
+        "plays": 1
+      },
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "plays": 1
+      },
+      {
+        "artist": "Freddie Gibbs",
+        "title": "Vice Lord Poetry",
+        "plays": 1
+      },
+      {
+        "artist": "Nico Santos feat. Alvaro Soler",
+        "title": "Unforgettable",
+        "plays": 1
+      },
+      {
+        "artist": "Linkin Park",
+        "title": "The Emptiness Machine",
+        "plays": 1
+      },
+      {
+        "artist": "Steve Lacy",
+        "title": "Bad habit",
+        "plays": 1
+      },
+      {
+        "artist": "Danger Dan",
+        "title": "Eine gute Nachricht",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
+        "plays": 1
+      },
+      {
+        "artist": "Big Thief",
+        "title": "All Night All Day",
+        "plays": 1
+      },
+      {
+        "artist": "Vanessa Mai & Sido",
+        "title": "Happy End",
         "plays": 1
       }
     ],
