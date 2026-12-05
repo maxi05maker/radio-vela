@@ -1,63 +1,18 @@
 {
-  "2026-12-04 07:00": {
-    "period_start": "2026-12-04T07:00:00+01:00",
-    "period_end": "2026-12-05T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 26,
+  "2026-12-05 07:00": {
+    "period_start": "2026-12-05T07:00:00+01:00",
+    "period_end": "2026-12-06T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "OneRepublic",
-        "title": "Counting Stars",
+        "artist": "The Rolling Stones",
+        "title": "Troubles A’ Comin",
         "plays": 1
       },
       {
-        "artist": "Badmómzjay",
-        "title": "Mh Mh feat. Juju",
-        "plays": 1
-      },
-      {
-        "artist": "Paul Kalkbrenner",
-        "title": "Time To Dance",
-        "plays": 1
-      },
-      {
-        "artist": "Echosmith",
-        "title": "Cool Kids",
-        "plays": 1
-      },
-      {
-        "artist": "Blackberry Smoke",
-        "title": "Run Away from It All",
-        "plays": 1
-      },
-      {
-        "artist": "Take That",
-        "title": "Sweet July",
-        "plays": 1
-      },
-      {
-        "artist": "Beatrice Egli",
-        "title": "Mein Herz",
-        "plays": 1
-      },
-      {
-        "artist": "Royal Blood",
-        "title": "Boilermaker",
-        "plays": 1
-      },
-      {
-        "artist": "SDP & Clueso",
-        "title": "Die schönsten Tage",
-        "plays": 1
-      },
-      {
-        "artist": "Machine Gun Kelly, glaive",
-        "title": "More than life",
-        "plays": 1
-      },
-      {
-        "artist": "FAYAN (feat. Dalton)",
-        "title": "VERLIEBT IN MICH",
+        "artist": "JJerome87",
+        "title": "Mr. Alligator",
         "plays": 1
       },
       {
@@ -66,79 +21,39 @@
         "plays": 1
       },
       {
-        "artist": "Max Giesinger",
-        "title": "Der letzte Tag",
+        "artist": "Finch (feat. Blümchen)",
+        "title": "Herzalarm",
         "plays": 1
       },
       {
-        "artist": "Ren",
-        "title": "Bittersweet Symphony (The Verve Retake)",
+        "artist": "Benny The Butcher",
+        "title": "Thanksgiving",
         "plays": 1
       },
       {
-        "artist": "Robbie Williams",
-        "title": "All My Life",
+        "artist": "HUGEL & Dawty & Preston Harris",
+        "title": "Loosen Up",
         "plays": 1
       },
       {
-        "artist": "FKA twigs",
-        "title": "Childlike Things",
+        "artist": "OneRepublic",
+        "title": "Love Runs Out",
         "plays": 1
       },
       {
-        "artist": "A1 x J1 & Tion Wayne",
-        "title": "Night Away (Dance)",
+        "artist": "Sido Feat. Andreas Bourani",
+        "title": "Astronaut",
         "plays": 1
       },
       {
-        "artist": "Kygo & OneRepublic",
-        "title": "Lose Somebody",
-        "plays": 1
-      },
-      {
-        "artist": "DJ Snake & J. Balvin Feat. Tyga",
-        "title": "Loco Contigo",
-        "plays": 1
-      },
-      {
-        "artist": "Miley Cyrus",
-        "title": "Malibu",
-        "plays": 1
-      },
-      {
-        "artist": "Djo",
-        "title": "Basic Being Basic",
-        "plays": 1
-      },
-      {
-        "artist": "David Guetta feat. Zara Larsson",
-        "title": "This One's For You",
-        "plays": 1
-      },
-      {
-        "artist": "twocolors",
-        "title": "Bloodstream",
-        "plays": 1
-      },
-      {
-        "artist": "The Smile",
-        "title": "Bodies Laughing",
-        "plays": 1
-      },
-      {
-        "artist": "Calvin Harris",
-        "title": "My Way",
-        "plays": 1
-      },
-      {
-        "artist": "CRO, jolle",
-        "title": "Märchenwald",
+        "artist": "Jessie Ware",
+        "title": "Superbloom",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "OneRepublic",
-      "title": "Counting Stars",
+      "artist": "The Rolling Stones",
+      "title": "Troubles A’ Comin",
       "plays": 1
     }
   }
