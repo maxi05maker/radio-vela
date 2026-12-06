@@ -2,8 +2,8 @@
   "2026-12-05 07:00": {
     "period_start": "2026-12-05T07:00:00+01:00",
     "period_end": "2026-12-06T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 27,
+    "total_entries": 40,
+    "music_entries": 37,
     "songs": [
       {
         "artist": "Tom Gregory",
@@ -133,6 +133,56 @@
       {
         "artist": "Blond",
         "title": "Mein Boy",
+        "plays": 1
+      },
+      {
+        "artist": "Gotham City Boys",
+        "title": "Squad With Me",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "Lost - XXV",
+        "plays": 1
+      },
+      {
+        "artist": "Peter Doherty",
+        "title": "Calvados",
+        "plays": 1
+      },
+      {
+        "artist": "Bruno Mars",
+        "title": "Count On Me",
+        "plays": 1
+      },
+      {
+        "artist": "Adele",
+        "title": "Set Fire to the Rain",
+        "plays": 1
+      },
+      {
+        "artist": "Shakira & Burna Boy",
+        "title": "Dai Dai",
+        "plays": 1
+      },
+      {
+        "artist": "Green Day",
+        "title": "Ballyhoo",
+        "plays": 1
+      },
+      {
+        "artist": "P!nk",
+        "title": "Never Gonna Not Dance Again",
+        "plays": 1
+      },
+      {
+        "artist": "Sia",
+        "title": "Together",
+        "plays": 1
+      },
+      {
+        "artist": "Europe",
+        "title": "Come This Madness",
         "plays": 1
       }
     ],
