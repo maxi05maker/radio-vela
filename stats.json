@@ -1,195 +1,65 @@
 {
-  "2026-12-05 07:00": {
-    "period_start": "2026-12-05T07:00:00+01:00",
-    "period_end": "2026-12-06T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 37,
+  "2026-12-06 07:00": {
+    "period_start": "2026-12-06T07:00:00+01:00",
+    "period_end": "2026-12-07T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Tom Gregory",
-        "title": "Small Steps",
-        "plays": 2
-      },
-      {
-        "artist": "The Rolling Stones",
-        "title": "Troubles A’ Comin",
+        "artist": "Harry Styles",
+        "title": "As It Was",
         "plays": 1
       },
       {
-        "artist": "JJerome87",
-        "title": "Mr. Alligator",
+        "artist": "Camila Cabello",
+        "title": "Don't Go Yet",
         "plays": 1
       },
       {
-        "artist": "Finch (feat. Blümchen)",
-        "title": "Herzalarm",
+        "artist": "Tyler Ballgame",
+        "title": "I Believe In Love",
         "plays": 1
       },
       {
-        "artist": "Benny The Butcher",
-        "title": "Thanksgiving",
+        "artist": "Trippie Redd, Don Toliver",
+        "title": "Ain't Safe",
         "plays": 1
       },
       {
-        "artist": "HUGEL & Dawty & Preston Harris",
-        "title": "Loosen Up",
+        "artist": "Mayberg",
+        "title": "Der neue Stil meiner Generation",
         "plays": 1
       },
       {
-        "artist": "OneRepublic",
-        "title": "Love Runs Out",
+        "artist": "BLACKPINK",
+        "title": "GO",
         "plays": 1
       },
       {
-        "artist": "Sido Feat. Andreas Bourani",
-        "title": "Astronaut",
+        "artist": "Karol G, Judeline & Rusowsky",
+        "title": "Bby Wow",
         "plays": 1
       },
       {
-        "artist": "Jessie Ware",
-        "title": "Superbloom",
+        "artist": "Black Eyed Peas, Shakira & David Guetta",
+        "title": "Don't You Worry",
         "plays": 1
       },
       {
-        "artist": "KATSEYE",
-        "title": "Animal",
+        "artist": "My Chemical Romance",
+        "title": "The Foundations of Decay",
         "plays": 1
       },
       {
-        "artist": "Freddie Gibbs",
-        "title": "Vice Lord Poetry",
-        "plays": 1
-      },
-      {
-        "artist": "Nico Santos feat. Alvaro Soler",
-        "title": "Unforgettable",
-        "plays": 1
-      },
-      {
-        "artist": "Linkin Park",
-        "title": "The Emptiness Machine",
-        "plays": 1
-      },
-      {
-        "artist": "Steve Lacy",
-        "title": "Bad habit",
-        "plays": 1
-      },
-      {
-        "artist": "Danger Dan",
-        "title": "Eine gute Nachricht",
-        "plays": 1
-      },
-      {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
-        "plays": 1
-      },
-      {
-        "artist": "Big Thief",
-        "title": "All Night All Day",
-        "plays": 1
-      },
-      {
-        "artist": "Vanessa Mai & Sido",
-        "title": "Happy End",
-        "plays": 1
-      },
-      {
-        "artist": "Robin Schulz feat. Alida",
-        "title": "In Your Eyes",
-        "plays": 1
-      },
-      {
-        "artist": "Crawlers",
-        "title": "Come Over (Again)",
-        "plays": 1
-      },
-      {
-        "artist": "Shirin David",
-        "title": "atzen & barbies (feat. ski aggu)",
-        "plays": 1
-      },
-      {
-        "artist": "Lana Del Rey",
-        "title": "Summertime Sadness",
-        "plays": 1
-      },
-      {
-        "artist": "Kasimir1441 x Badmomzjay",
-        "title": "Ohne Dich",
-        "plays": 1
-      },
-      {
-        "artist": "Erykah Badu & The Alchemist",
-        "title": "Witch Doctor",
-        "plays": 1
-      },
-      {
-        "artist": "Tears For Fears",
-        "title": "No Small Thing",
-        "plays": 1
-      },
-      {
-        "artist": "Blond",
-        "title": "Mein Boy",
-        "plays": 1
-      },
-      {
-        "artist": "Gotham City Boys",
-        "title": "Squad With Me",
-        "plays": 1
-      },
-      {
-        "artist": "Robbie Williams",
-        "title": "Lost - XXV",
-        "plays": 1
-      },
-      {
-        "artist": "Peter Doherty",
-        "title": "Calvados",
-        "plays": 1
-      },
-      {
-        "artist": "Bruno Mars",
-        "title": "Count On Me",
-        "plays": 1
-      },
-      {
-        "artist": "Adele",
-        "title": "Set Fire to the Rain",
-        "plays": 1
-      },
-      {
-        "artist": "Shakira & Burna Boy",
-        "title": "Dai Dai",
-        "plays": 1
-      },
-      {
-        "artist": "Green Day",
-        "title": "Ballyhoo",
-        "plays": 1
-      },
-      {
-        "artist": "P!nk",
-        "title": "Never Gonna Not Dance Again",
-        "plays": 1
-      },
-      {
-        "artist": "Sia",
-        "title": "Together",
-        "plays": 1
-      },
-      {
-        "artist": "Europe",
-        "title": "Come This Madness",
+        "artist": "Ziggy in tha House",
+        "title": "It's Raining",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Tom Gregory",
-      "title": "Small Steps",
-      "plays": 2
+      "artist": "Harry Styles",
+      "title": "As It Was",
+      "plays": 1
     }
   }
 }
