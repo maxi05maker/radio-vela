@@ -2,8 +2,8 @@
   "2026-12-06 07:00": {
     "period_start": "2026-12-06T07:00:00+01:00",
     "period_end": "2026-12-07T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Harry Styles",
@@ -53,6 +53,51 @@
       {
         "artist": "Ziggy in tha House",
         "title": "It's Raining",
+        "plays": 1
+      },
+      {
+        "artist": "Nickelback",
+        "title": "if today was your last day",
+        "plays": 1
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Love On The Brain",
+        "plays": 1
+      },
+      {
+        "artist": "Sophia Kennedy",
+        "title": "Rodeo",
+        "plays": 1
+      },
+      {
+        "artist": "Muse",
+        "title": "You Make Me Feel Like It’s Halloween",
+        "plays": 1
+      },
+      {
+        "artist": "Tim Bendzko",
+        "title": "Parallelwelt",
+        "plays": 1
+      },
+      {
+        "artist": "Stromae",
+        "title": "Stromae, Pomme - “Ma Meilleure Ennemie” (from Arcane Season 2)",
+        "plays": 1
+      },
+      {
+        "artist": "Cheap Trick",
+        "title": "I Want You to Want Me",
+        "plays": 1
+      },
+      {
+        "artist": "Provinz & Danger Dan",
+        "title": "Unsere Bank",
+        "plays": 1
+      },
+      {
+        "artist": "1986zig Feat. Greeen",
+        "title": "Eh Zu Kurz",
         "plays": 1
       }
     ],
