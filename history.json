@@ -8920,5 +8920,65 @@
     "played_at": "2026-12-07 03:16:49 +0100",
     "title": "Sunshine",
     "artist": "One Republic"
+  },
+  {
+    "key": "2026-12-07 12:26:42 +0100|Best Friend|Shania Twain",
+    "played_at": "2026-12-07 12:26:42 +0100",
+    "title": "Best Friend",
+    "artist": "Shania Twain"
+  },
+  {
+    "key": "2026-12-07 12:29:21 +0100|Serena Joy|Olivia Rodrigo",
+    "played_at": "2026-12-07 12:29:21 +0100",
+    "title": "Serena Joy",
+    "artist": "Olivia Rodrigo"
+  },
+  {
+    "key": "2026-12-07 12:32:27 +0100|All You Ever Wanted|Rag'n'Bone Man",
+    "played_at": "2026-12-07 12:32:27 +0100",
+    "title": "All You Ever Wanted",
+    "artist": "Rag'n'Bone Man"
+  },
+  {
+    "key": "2026-12-07 12:35:36 +0100|Vom Aufstehen bis zum Feierabend|Jingle",
+    "played_at": "2026-12-07 12:35:36 +0100",
+    "title": "Vom Aufstehen bis zum Feierabend",
+    "artist": "Jingle"
+  },
+  {
+    "key": "2026-12-07 12:36:11 +0100|Wie schön du bist|Sarah Connor",
+    "played_at": "2026-12-07 12:36:11 +0100",
+    "title": "Wie schön du bist",
+    "artist": "Sarah Connor"
+  },
+  {
+    "key": "2026-12-07 12:39:47 +0100|WARSCHAU|CHAPO102 x GUSTAV",
+    "played_at": "2026-12-07 12:39:47 +0100",
+    "title": "WARSCHAU",
+    "artist": "CHAPO102 x GUSTAV"
+  },
+  {
+    "key": "2026-12-07 12:42:49 +0100|Auf das, was da noch kommt|LOTTE & Max Giesinger",
+    "played_at": "2026-12-07 12:42:49 +0100",
+    "title": "Auf das, was da noch kommt",
+    "artist": "LOTTE & Max Giesinger"
+  },
+  {
+    "key": "2026-12-07 12:46:19 +0100|Das Größte|Revolverheld",
+    "played_at": "2026-12-07 12:46:19 +0100",
+    "title": "Das Größte",
+    "artist": "Revolverheld"
+  },
+  {
+    "key": "2026-12-07 12:49:35 +0100|Love Me Better|Joji",
+    "played_at": "2026-12-07 12:49:35 +0100",
+    "title": "Love Me Better",
+    "artist": "Joji"
+  },
+  {
+    "key": "2026-12-07 12:51:28 +0100|I Love You I Hate You|Little Simz",
+    "played_at": "2026-12-07 12:51:28 +0100",
+    "title": "I Love You I Hate You",
+    "artist": "Little Simz"
   }
 ]

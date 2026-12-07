@@ -1,149 +1,59 @@
 {
-  "2026-12-06 07:00": {
-    "period_start": "2026-12-06T07:00:00+01:00",
-    "period_end": "2026-12-07T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 27,
+  "2026-12-07 07:00": {
+    "period_start": "2026-12-07T07:00:00+01:00",
+    "period_end": "2026-12-08T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Harry Styles",
-        "title": "As It Was",
+        "artist": "Shania Twain",
+        "title": "Best Friend",
         "plays": 1
       },
       {
-        "artist": "Camila Cabello",
-        "title": "Don't Go Yet",
+        "artist": "Olivia Rodrigo",
+        "title": "Serena Joy",
         "plays": 1
       },
       {
-        "artist": "Tyler Ballgame",
-        "title": "I Believe In Love",
+        "artist": "Rag'n'Bone Man",
+        "title": "All You Ever Wanted",
         "plays": 1
       },
       {
-        "artist": "Trippie Redd, Don Toliver",
-        "title": "Ain't Safe",
+        "artist": "Sarah Connor",
+        "title": "Wie schön du bist",
         "plays": 1
       },
       {
-        "artist": "Mayberg",
-        "title": "Der neue Stil meiner Generation",
+        "artist": "CHAPO102 x GUSTAV",
+        "title": "WARSCHAU",
         "plays": 1
       },
       {
-        "artist": "BLACKPINK",
-        "title": "GO",
+        "artist": "LOTTE & Max Giesinger",
+        "title": "Auf das, was da noch kommt",
         "plays": 1
       },
       {
-        "artist": "Karol G, Judeline & Rusowsky",
-        "title": "Bby Wow",
+        "artist": "Revolverheld",
+        "title": "Das Größte",
         "plays": 1
       },
       {
-        "artist": "Black Eyed Peas, Shakira & David Guetta",
-        "title": "Don't You Worry",
+        "artist": "Joji",
+        "title": "Love Me Better",
         "plays": 1
       },
       {
-        "artist": "My Chemical Romance",
-        "title": "The Foundations of Decay",
-        "plays": 1
-      },
-      {
-        "artist": "Ziggy in tha House",
-        "title": "It's Raining",
-        "plays": 1
-      },
-      {
-        "artist": "Nickelback",
-        "title": "if today was your last day",
-        "plays": 1
-      },
-      {
-        "artist": "Rihanna",
-        "title": "Love On The Brain",
-        "plays": 1
-      },
-      {
-        "artist": "Sophia Kennedy",
-        "title": "Rodeo",
-        "plays": 1
-      },
-      {
-        "artist": "Muse",
-        "title": "You Make Me Feel Like It’s Halloween",
-        "plays": 1
-      },
-      {
-        "artist": "Tim Bendzko",
-        "title": "Parallelwelt",
-        "plays": 1
-      },
-      {
-        "artist": "Stromae",
-        "title": "Stromae, Pomme - “Ma Meilleure Ennemie” (from Arcane Season 2)",
-        "plays": 1
-      },
-      {
-        "artist": "Cheap Trick",
-        "title": "I Want You to Want Me",
-        "plays": 1
-      },
-      {
-        "artist": "Provinz & Danger Dan",
-        "title": "Unsere Bank",
-        "plays": 1
-      },
-      {
-        "artist": "1986zig Feat. Greeen",
-        "title": "Eh Zu Kurz",
-        "plays": 1
-      },
-      {
-        "artist": "AUDREY HORNE",
-        "title": "God Damn Beautiful (radio edit)",
-        "plays": 1
-      },
-      {
-        "artist": "Clueso",
-        "title": "Wenn du liebst [feat. Kat Frankie]",
-        "plays": 1
-      },
-      {
-        "artist": "Glockenbach",
-        "title": "Dirty Dancing",
-        "plays": 1
-      },
-      {
-        "artist": "The Pretty Reckless",
-        "title": "Rollercoaster Of Life",
-        "plays": 1
-      },
-      {
-        "artist": "Love Affair",
-        "title": "Everlasting Love",
-        "plays": 1
-      },
-      {
-        "artist": "Clean Bandit",
-        "title": "Rather Be (feat. Jess Glynne)",
-        "plays": 1
-      },
-      {
-        "artist": "SDP",
-        "title": "ADAC (feat. Tream)",
-        "plays": 1
-      },
-      {
-        "artist": "One Republic",
-        "title": "Sunshine",
+        "artist": "Little Simz",
+        "title": "I Love You I Hate You",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Harry Styles",
-      "title": "As It Was",
+      "artist": "Shania Twain",
+      "title": "Best Friend",
       "plays": 1
     }
   }
