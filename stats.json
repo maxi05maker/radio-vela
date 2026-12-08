@@ -1,104 +1,59 @@
 {
-  "2026-12-07 07:00": {
-    "period_start": "2026-12-07T07:00:00+01:00",
-    "period_end": "2026-12-08T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+  "2026-12-08 07:00": {
+    "period_start": "2026-12-08T07:00:00+01:00",
+    "period_end": "2026-12-09T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Shania Twain",
-        "title": "Best Friend",
+        "artist": "Chief Keef",
+        "title": "Tear Da Club Up",
         "plays": 1
       },
       {
-        "artist": "Olivia Rodrigo",
-        "title": "Serena Joy",
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
         "plays": 1
       },
       {
-        "artist": "Rag'n'Bone Man",
-        "title": "All You Ever Wanted",
+        "artist": "Tate McRae",
+        "title": "she's all i wanna be",
         "plays": 1
       },
       {
-        "artist": "Sarah Connor",
-        "title": "Wie schön du bist",
+        "artist": "Johannes Oerding",
+        "title": "Mehr Glück als Verstand",
         "plays": 1
       },
       {
-        "artist": "CHAPO102 x GUSTAV",
-        "title": "WARSCHAU",
+        "artist": "George Ezra",
+        "title": "Anyone For You",
         "plays": 1
       },
       {
-        "artist": "LOTTE & Max Giesinger",
-        "title": "Auf das, was da noch kommt",
+        "artist": "Imagine Dragons",
+        "title": "Demons",
         "plays": 1
       },
       {
-        "artist": "Revolverheld",
-        "title": "Das Größte",
+        "artist": "One-T, YWY, Nika",
+        "title": "The Way To Love (feat. YWY, Nika)",
         "plays": 1
       },
       {
-        "artist": "Joji",
-        "title": "Love Me Better",
+        "artist": "LEA",
+        "title": "Immer wenn wir uns sehn",
         "plays": 1
       },
       {
-        "artist": "Little Simz",
-        "title": "I Love You I Hate You",
-        "plays": 1
-      },
-      {
-        "artist": "Demi Lovato",
-        "title": "29",
-        "plays": 1
-      },
-      {
-        "artist": "Sugababes",
-        "title": "Shook",
-        "plays": 1
-      },
-      {
-        "artist": "Tom Gregory",
-        "title": "Small Steps",
-        "plays": 1
-      },
-      {
-        "artist": "David Guetta feat. Zara Larsson",
-        "title": "This One's For You",
-        "plays": 1
-      },
-      {
-        "artist": "Rico Nasty",
-        "title": "Skull Flower",
-        "plays": 1
-      },
-      {
-        "artist": "Tove Lo",
-        "title": "I’m The Cake",
-        "plays": 1
-      },
-      {
-        "artist": "Maroon 5 feat. Cardi B",
-        "title": "Girls Like You",
-        "plays": 1
-      },
-      {
-        "artist": "DJ Snake & J. Balvin Feat. Tyga",
-        "title": "Loco Contigo",
-        "plays": 1
-      },
-      {
-        "artist": "R3HAB, Michael Patrick Kelly, Shaggy",
-        "title": "Rebellion",
+        "artist": "The Chainsmokers & Coldplay",
+        "title": "Something Just Like This",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Shania Twain",
-      "title": "Best Friend",
+      "artist": "Chief Keef",
+      "title": "Tear Da Club Up",
       "plays": 1
     }
   }
