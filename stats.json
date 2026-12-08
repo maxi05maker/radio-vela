@@ -2,8 +2,8 @@
   "2026-12-07 07:00": {
     "period_start": "2026-12-07T07:00:00+01:00",
     "period_end": "2026-12-08T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "Shania Twain",
@@ -48,6 +48,51 @@
       {
         "artist": "Little Simz",
         "title": "I Love You I Hate You",
+        "plays": 1
+      },
+      {
+        "artist": "Demi Lovato",
+        "title": "29",
+        "plays": 1
+      },
+      {
+        "artist": "Sugababes",
+        "title": "Shook",
+        "plays": 1
+      },
+      {
+        "artist": "Tom Gregory",
+        "title": "Small Steps",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta feat. Zara Larsson",
+        "title": "This One's For You",
+        "plays": 1
+      },
+      {
+        "artist": "Rico Nasty",
+        "title": "Skull Flower",
+        "plays": 1
+      },
+      {
+        "artist": "Tove Lo",
+        "title": "I’m The Cake",
+        "plays": 1
+      },
+      {
+        "artist": "Maroon 5 feat. Cardi B",
+        "title": "Girls Like You",
+        "plays": 1
+      },
+      {
+        "artist": "DJ Snake & J. Balvin Feat. Tyga",
+        "title": "Loco Contigo",
+        "plays": 1
+      },
+      {
+        "artist": "R3HAB, Michael Patrick Kelly, Shaggy",
+        "title": "Rebellion",
         "plays": 1
       }
     ],
