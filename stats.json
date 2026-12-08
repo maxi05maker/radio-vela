@@ -2,8 +2,8 @@
   "2026-12-08 07:00": {
     "period_start": "2026-12-08T07:00:00+01:00",
     "period_end": "2026-12-09T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "Chief Keef",
@@ -48,6 +48,51 @@
       {
         "artist": "The Chainsmokers & Coldplay",
         "title": "Something Just Like This",
+        "plays": 1
+      },
+      {
+        "artist": "Kylie Minogue & YouNotUs",
+        "title": "Someone For Me",
+        "plays": 1
+      },
+      {
+        "artist": "Phoenix",
+        "title": "1901",
+        "plays": 1
+      },
+      {
+        "artist": "Roy Bianco & Die Abbrunzati Boys",
+        "title": "Bella Napoli",
+        "plays": 1
+      },
+      {
+        "artist": "Peter Fox",
+        "title": "Vergessen Wie",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "Forbidden Road (From Better Man Original Motion Picture Soundtrack)",
+        "plays": 1
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Jolene",
+        "plays": 1
+      },
+      {
+        "artist": "Kelvin Jones",
+        "title": "Don't Let Me Go",
+        "plays": 1
+      },
+      {
+        "artist": "Clueso",
+        "title": "Deja-Vu",
+        "plays": 1
+      },
+      {
+        "artist": "Logic",
+        "title": "Paradise II feat. Norah Jones",
         "plays": 1
       }
     ],
