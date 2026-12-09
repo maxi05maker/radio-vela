@@ -1,104 +1,59 @@
 {
-  "2026-12-08 07:00": {
-    "period_start": "2026-12-08T07:00:00+01:00",
-    "period_end": "2026-12-09T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+  "2026-12-09 07:00": {
+    "period_start": "2026-12-09T07:00:00+01:00",
+    "period_end": "2026-12-10T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Chief Keef",
-        "title": "Tear Da Club Up",
+        "artist": "Lady Gaga",
+        "title": "Paparazzi",
         "plays": 1
       },
       {
-        "artist": "ADÉLA",
-        "title": "Ain't In LA",
+        "artist": "No Angels",
+        "title": "When the Angels Sing",
         "plays": 1
       },
       {
-        "artist": "Tate McRae",
-        "title": "she's all i wanna be",
+        "artist": "Kygo & OneRepublic",
+        "title": "Lose Somebody",
         "plays": 1
       },
       {
-        "artist": "Johannes Oerding",
-        "title": "Mehr Glück als Verstand",
-        "plays": 1
-      },
-      {
-        "artist": "George Ezra",
-        "title": "Anyone For You",
-        "plays": 1
-      },
-      {
-        "artist": "Imagine Dragons",
-        "title": "Demons",
-        "plays": 1
-      },
-      {
-        "artist": "One-T, YWY, Nika",
-        "title": "The Way To Love (feat. YWY, Nika)",
-        "plays": 1
-      },
-      {
-        "artist": "LEA",
-        "title": "Immer wenn wir uns sehn",
-        "plays": 1
-      },
-      {
-        "artist": "The Chainsmokers & Coldplay",
-        "title": "Something Just Like This",
-        "plays": 1
-      },
-      {
-        "artist": "Kylie Minogue & YouNotUs",
-        "title": "Someone For Me",
-        "plays": 1
-      },
-      {
-        "artist": "Phoenix",
-        "title": "1901",
-        "plays": 1
-      },
-      {
-        "artist": "Roy Bianco & Die Abbrunzati Boys",
-        "title": "Bella Napoli",
-        "plays": 1
-      },
-      {
-        "artist": "Peter Fox",
-        "title": "Vergessen Wie",
+        "artist": "Alvaro Soler",
+        "title": "Oxígeno",
         "plays": 1
       },
       {
         "artist": "Robbie Williams",
-        "title": "Forbidden Road (From Better Man Original Motion Picture Soundtrack)",
+        "title": "All My Life",
         "plays": 1
       },
       {
-        "artist": "Miley Cyrus",
-        "title": "Jolene",
+        "artist": "Lina",
+        "title": "Klippe",
         "plays": 1
       },
       {
-        "artist": "Kelvin Jones",
-        "title": "Don't Let Me Go",
+        "artist": "Dr. Hook",
+        "title": "Sexy Eyes",
         "plays": 1
       },
       {
-        "artist": "Clueso",
-        "title": "Deja-Vu",
+        "artist": "Arlo Parks",
+        "title": "Beams",
         "plays": 1
       },
       {
-        "artist": "Logic",
-        "title": "Paradise II feat. Norah Jones",
+        "artist": "Joshy",
+        "title": "MiTTeNDRiN",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Chief Keef",
-      "title": "Tear Da Club Up",
+      "artist": "Lady Gaga",
+      "title": "Paparazzi",
       "plays": 1
     }
   }
