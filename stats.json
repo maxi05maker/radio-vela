@@ -2,8 +2,8 @@
   "2026-12-09 07:00": {
     "period_start": "2026-12-09T07:00:00+01:00",
     "period_end": "2026-12-10T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "Lady Gaga",
@@ -48,6 +48,51 @@
       {
         "artist": "Joshy",
         "title": "MiTTeNDRiN",
+        "plays": 1
+      },
+      {
+        "artist": "PinkPantheress",
+        "title": "Tonight",
+        "plays": 1
+      },
+      {
+        "artist": "Adele",
+        "title": "Someone Like You",
+        "plays": 1
+      },
+      {
+        "artist": "Tokio Hotel",
+        "title": "Rette Mich",
+        "plays": 1
+      },
+      {
+        "artist": "Jessie Ware",
+        "title": "Superbloom",
+        "plays": 1
+      },
+      {
+        "artist": "Provinz & Danger Dan",
+        "title": "Unsere Bank",
+        "plays": 1
+      },
+      {
+        "artist": "Family of the Year",
+        "title": "Hero",
+        "plays": 1
+      },
+      {
+        "artist": "Blues Pills",
+        "title": "Bad Choices",
+        "plays": 1
+      },
+      {
+        "artist": "Emiliana Torrini",
+        "title": "Jungle Drum",
+        "plays": 1
+      },
+      {
+        "artist": "Harry Styles",
+        "title": "As It Was",
         "plays": 1
       }
     ],
