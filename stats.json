@@ -1,104 +1,64 @@
 {
-  "2026-12-09 07:00": {
-    "period_start": "2026-12-09T07:00:00+01:00",
-    "period_end": "2026-12-10T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+  "2026-12-10 07:00": {
+    "period_start": "2026-12-10T07:00:00+01:00",
+    "period_end": "2026-12-11T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Lady Gaga",
-        "title": "Paparazzi",
+        "artist": "Damiano David, Tyla, Nile Rodgers",
+        "title": "Talk to Me (feat. Tyla, Nile Rodgers)",
         "plays": 1
       },
       {
-        "artist": "No Angels",
-        "title": "When the Angels Sing",
+        "artist": "TAEYANG, Jimin",
+        "title": "VIBE",
         "plays": 1
       },
       {
-        "artist": "Kygo & OneRepublic",
-        "title": "Lose Somebody",
-        "plays": 1
-      },
-      {
-        "artist": "Alvaro Soler",
-        "title": "Oxígeno",
-        "plays": 1
-      },
-      {
-        "artist": "Robbie Williams",
-        "title": "All My Life",
-        "plays": 1
-      },
-      {
-        "artist": "Lina",
-        "title": "Klippe",
-        "plays": 1
-      },
-      {
-        "artist": "Dr. Hook",
-        "title": "Sexy Eyes",
+        "artist": "Bruce Springsteen",
+        "title": "Glory Days",
         "plays": 1
       },
       {
         "artist": "Arlo Parks",
-        "title": "Beams",
+        "title": "Floette (feat. John Glacier)",
         "plays": 1
       },
       {
-        "artist": "Joshy",
-        "title": "MiTTeNDRiN",
+        "artist": "Ramon Roselly",
+        "title": "Eine Nacht",
         "plays": 1
       },
       {
-        "artist": "PinkPantheress",
-        "title": "Tonight",
+        "artist": "Red Hot Chili Peppers",
+        "title": "Tippa My Tongue",
         "plays": 1
       },
       {
-        "artist": "Adele",
-        "title": "Someone Like You",
+        "artist": "Gorillaz",
+        "title": "The Moon Cave",
         "plays": 1
       },
       {
-        "artist": "Tokio Hotel",
-        "title": "Rette Mich",
+        "artist": "David Guetta, Alphaville & Ava Max",
+        "title": "Forever Young",
         "plays": 1
       },
       {
-        "artist": "Jessie Ware",
-        "title": "Superbloom",
+        "artist": "Kygo & Dean Lewis",
+        "title": "Lost Without You (with Dean Lewis)",
         "plays": 1
       },
       {
-        "artist": "Provinz & Danger Dan",
-        "title": "Unsere Bank",
-        "plays": 1
-      },
-      {
-        "artist": "Family of the Year",
-        "title": "Hero",
-        "plays": 1
-      },
-      {
-        "artist": "Blues Pills",
-        "title": "Bad Choices",
-        "plays": 1
-      },
-      {
-        "artist": "Emiliana Torrini",
-        "title": "Jungle Drum",
-        "plays": 1
-      },
-      {
-        "artist": "Harry Styles",
-        "title": "As It Was",
+        "artist": "Trettmann",
+        "title": "Insomnia",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Lady Gaga",
-      "title": "Paparazzi",
+      "artist": "Damiano David, Tyla, Nile Rodgers",
+      "title": "Talk to Me (feat. Tyla, Nile Rodgers)",
       "plays": 1
     }
   }
