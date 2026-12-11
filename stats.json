@@ -2,8 +2,8 @@
   "2026-12-10 07:00": {
     "period_start": "2026-12-10T07:00:00+01:00",
     "period_end": "2026-12-11T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 20,
     "songs": [
       {
         "artist": "Damiano David, Tyla, Nile Rodgers",
@@ -53,6 +53,56 @@
       {
         "artist": "Trettmann",
         "title": "Insomnia",
+        "plays": 1
+      },
+      {
+        "artist": "Leony",
+        "title": "Oldschool Love",
+        "plays": 1
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Malibu",
+        "plays": 1
+      },
+      {
+        "artist": "My Chemical Romance",
+        "title": "The Foundations of Decay",
+        "plays": 1
+      },
+      {
+        "artist": "Sarah Connor & Sido",
+        "title": "Interstellar (Zwischen den Sternen)",
+        "plays": 1
+      },
+      {
+        "artist": "DJ Snake & J. Balvin Feat. Tyga",
+        "title": "Loco Contigo",
+        "plays": 1
+      },
+      {
+        "artist": "twocolors",
+        "title": "Bloodstream",
+        "plays": 1
+      },
+      {
+        "artist": "Giant Rooks",
+        "title": "Mind Control",
+        "plays": 1
+      },
+      {
+        "artist": "J Balvin & Ed Sheeran",
+        "title": "Sigue",
+        "plays": 1
+      },
+      {
+        "artist": "Shakira & Burna Boy",
+        "title": "Dai Dai",
+        "plays": 1
+      },
+      {
+        "artist": "Danger Dan",
+        "title": "Das ist alles von der Kunstfreiheit gedeckt",
         "plays": 1
       }
     ],

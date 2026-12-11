@@ -9340,5 +9340,65 @@
     "played_at": "2026-12-10 11:51:18 +0100",
     "title": "Insomnia",
     "artist": "Trettmann"
+  },
+  {
+    "key": "2026-12-11 04:23:55 +0100|Oldschool Love|Leony",
+    "played_at": "2026-12-11 04:23:55 +0100",
+    "title": "Oldschool Love",
+    "artist": "Leony"
+  },
+  {
+    "key": "2026-12-11 04:26:36 +0100|Malibu|Miley Cyrus",
+    "played_at": "2026-12-11 04:26:36 +0100",
+    "title": "Malibu",
+    "artist": "Miley Cyrus"
+  },
+  {
+    "key": "2026-12-11 04:30:25 +0100|The Foundations of Decay|My Chemical Romance",
+    "played_at": "2026-12-11 04:30:25 +0100",
+    "title": "The Foundations of Decay",
+    "artist": "My Chemical Romance"
+  },
+  {
+    "key": "2026-12-11 04:36:23 +0100|Interstellar (Zwischen den Sternen)|Sarah Connor & Sido",
+    "played_at": "2026-12-11 04:36:23 +0100",
+    "title": "Interstellar (Zwischen den Sternen)",
+    "artist": "Sarah Connor & Sido"
+  },
+  {
+    "key": "2026-12-11 04:38:51 +0100|Loco Contigo|DJ Snake & J. Balvin Feat. Tyga",
+    "played_at": "2026-12-11 04:38:51 +0100",
+    "title": "Loco Contigo",
+    "artist": "DJ Snake & J. Balvin Feat. Tyga"
+  },
+  {
+    "key": "2026-12-11 04:41:54 +0100|Bloodstream|twocolors",
+    "played_at": "2026-12-11 04:41:54 +0100",
+    "title": "Bloodstream",
+    "artist": "twocolors"
+  },
+  {
+    "key": "2026-12-11 04:44:54 +0100|Mind Control|Giant Rooks",
+    "played_at": "2026-12-11 04:44:54 +0100",
+    "title": "Mind Control",
+    "artist": "Giant Rooks"
+  },
+  {
+    "key": "2026-12-11 04:47:28 +0100|Sigue|J Balvin & Ed Sheeran",
+    "played_at": "2026-12-11 04:47:28 +0100",
+    "title": "Sigue",
+    "artist": "J Balvin & Ed Sheeran"
+  },
+  {
+    "key": "2026-12-11 04:50:06 +0100|Dai Dai|Shakira & Burna Boy",
+    "played_at": "2026-12-11 04:50:06 +0100",
+    "title": "Dai Dai",
+    "artist": "Shakira & Burna Boy"
+  },
+  {
+    "key": "2026-12-11 04:53:47 +0100|Das ist alles von der Kunstfreiheit gedeckt|Danger Dan",
+    "played_at": "2026-12-11 04:53:47 +0100",
+    "title": "Das ist alles von der Kunstfreiheit gedeckt",
+    "artist": "Danger Dan"
   }
 ]
