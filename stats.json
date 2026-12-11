@@ -1,114 +1,59 @@
 {
-  "2026-12-10 07:00": {
-    "period_start": "2026-12-10T07:00:00+01:00",
-    "period_end": "2026-12-11T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 20,
+  "2026-12-11 07:00": {
+    "period_start": "2026-12-11T07:00:00+01:00",
+    "period_end": "2026-12-12T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Damiano David, Tyla, Nile Rodgers",
-        "title": "Talk to Me (feat. Tyla, Nile Rodgers)",
-        "plays": 1
-      },
-      {
-        "artist": "TAEYANG, Jimin",
-        "title": "VIBE",
-        "plays": 1
-      },
-      {
-        "artist": "Bruce Springsteen",
-        "title": "Glory Days",
-        "plays": 1
-      },
-      {
-        "artist": "Arlo Parks",
-        "title": "Floette (feat. John Glacier)",
-        "plays": 1
-      },
-      {
-        "artist": "Ramon Roselly",
-        "title": "Eine Nacht",
+        "artist": "Cro",
+        "title": "Bye Bye",
         "plays": 1
       },
       {
         "artist": "Red Hot Chili Peppers",
-        "title": "Tippa My Tongue",
+        "title": "Poster Child",
         "plays": 1
       },
       {
-        "artist": "Gorillaz",
-        "title": "The Moon Cave",
+        "artist": "Cigarettes After Sex",
+        "title": "Twizzler",
         "plays": 1
       },
       {
-        "artist": "David Guetta, Alphaville & Ava Max",
-        "title": "Forever Young",
+        "artist": "Connor Price",
+        "title": "Globe Cypher feat. Killa, SIRI, Bens, Kazuo, K.Keed, Zensery & Lucca DL",
         "plays": 1
       },
       {
-        "artist": "Kygo & Dean Lewis",
-        "title": "Lost Without You (with Dean Lewis)",
+        "artist": "Silbermond",
+        "title": "Auf Auf",
         "plays": 1
       },
       {
-        "artist": "Trettmann",
-        "title": "Insomnia",
+        "artist": "Esther Graf",
+        "title": "Dafuer War Es Echt",
         "plays": 1
       },
       {
-        "artist": "Leony",
-        "title": "Oldschool Love",
+        "artist": "Freya Ridings",
+        "title": "Castles",
         "plays": 1
       },
       {
-        "artist": "Miley Cyrus",
-        "title": "Malibu",
+        "artist": "Rammstein",
+        "title": "Pussy",
         "plays": 1
       },
       {
-        "artist": "My Chemical Romance",
-        "title": "The Foundations of Decay",
-        "plays": 1
-      },
-      {
-        "artist": "Sarah Connor & Sido",
-        "title": "Interstellar (Zwischen den Sternen)",
-        "plays": 1
-      },
-      {
-        "artist": "DJ Snake & J. Balvin Feat. Tyga",
-        "title": "Loco Contigo",
-        "plays": 1
-      },
-      {
-        "artist": "twocolors",
-        "title": "Bloodstream",
-        "plays": 1
-      },
-      {
-        "artist": "Giant Rooks",
-        "title": "Mind Control",
-        "plays": 1
-      },
-      {
-        "artist": "J Balvin & Ed Sheeran",
-        "title": "Sigue",
-        "plays": 1
-      },
-      {
-        "artist": "Shakira & Burna Boy",
-        "title": "Dai Dai",
-        "plays": 1
-      },
-      {
-        "artist": "Danger Dan",
-        "title": "Das ist alles von der Kunstfreiheit gedeckt",
+        "artist": "Tom Gregory",
+        "title": "Dance With Me",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Damiano David, Tyla, Nile Rodgers",
-      "title": "Talk to Me (feat. Tyla, Nile Rodgers)",
+      "artist": "Cro",
+      "title": "Bye Bye",
       "plays": 1
     }
   }
