@@ -1,59 +1,59 @@
 {
-  "2026-12-11 07:00": {
-    "period_start": "2026-12-11T07:00:00+01:00",
-    "period_end": "2026-12-12T07:00:00+01:00",
+  "2026-12-12 07:00": {
+    "period_start": "2026-12-12T07:00:00+01:00",
+    "period_end": "2026-12-13T07:00:00+01:00",
     "total_entries": 10,
     "music_entries": 9,
     "songs": [
       {
-        "artist": "Cro",
-        "title": "Bye Bye",
+        "artist": "Foster The People",
+        "title": "Helena Beat",
         "plays": 1
       },
       {
-        "artist": "Red Hot Chili Peppers",
-        "title": "Poster Child",
+        "artist": "Moguai",
+        "title": "Lambada",
         "plays": 1
       },
       {
-        "artist": "Cigarettes After Sex",
-        "title": "Twizzler",
+        "artist": "Bryan Adams",
+        "title": "So Happy It Hurts",
         "plays": 1
       },
       {
-        "artist": "Connor Price",
-        "title": "Globe Cypher feat. Killa, SIRI, Bens, Kazuo, K.Keed, Zensery & Lucca DL",
+        "artist": "Bastille",
+        "title": "Things We Lost In The Fire",
         "plays": 1
       },
       {
-        "artist": "Silbermond",
-        "title": "Auf Auf",
+        "artist": "Central Cee",
+        "title": "I Will",
         "plays": 1
       },
       {
-        "artist": "Esther Graf",
-        "title": "Dafuer War Es Echt",
+        "artist": "Filow & Ikkimel",
+        "title": "Jiggy",
         "plays": 1
       },
       {
-        "artist": "Freya Ridings",
-        "title": "Castles",
+        "artist": "Bosse",
+        "title": "Der Letzte Tanz",
         "plays": 1
       },
       {
-        "artist": "Rammstein",
-        "title": "Pussy",
+        "artist": "Twocolors & Georgie Keller",
+        "title": "Feel It 2",
         "plays": 1
       },
       {
-        "artist": "Tom Gregory",
-        "title": "Dance With Me",
+        "artist": "Jj",
+        "title": "Wasted Love 2025",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Cro",
-      "title": "Bye Bye",
+      "artist": "Foster The People",
+      "title": "Helena Beat",
       "plays": 1
     }
   }
