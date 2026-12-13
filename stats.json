@@ -2,8 +2,8 @@
   "2026-12-12 07:00": {
     "period_start": "2026-12-12T07:00:00+01:00",
     "period_end": "2026-12-13T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "Foster The People",
@@ -48,6 +48,51 @@
       {
         "artist": "Jj",
         "title": "Wasted Love 2025",
+        "plays": 1
+      },
+      {
+        "artist": "Alli Neumann",
+        "title": "Monster",
+        "plays": 1
+      },
+      {
+        "artist": "Die Nerven",
+        "title": "Achtzehn",
+        "plays": 1
+      },
+      {
+        "artist": "Jason Derulo Feat. 2 Chainz",
+        "title": "Talk Dirty",
+        "plays": 1
+      },
+      {
+        "artist": "Johannes Oerding",
+        "title": "Kaleidoskop",
+        "plays": 1
+      },
+      {
+        "artist": "Shakira & Burna Boy",
+        "title": "Dai Dai",
+        "plays": 1
+      },
+      {
+        "artist": "Kraftklub",
+        "title": "Schief in jedem Chor",
+        "plays": 1
+      },
+      {
+        "artist": "AnnenMayKantereit",
+        "title": "Barfuß am Klavier",
+        "plays": 1
+      },
+      {
+        "artist": "Foals",
+        "title": "2001",
+        "plays": 1
+      },
+      {
+        "artist": "Snow Patrol",
+        "title": "The Forest Is The Path",
         "plays": 1
       }
     ],
