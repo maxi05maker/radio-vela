@@ -1,104 +1,59 @@
 {
-  "2026-12-12 07:00": {
-    "period_start": "2026-12-12T07:00:00+01:00",
-    "period_end": "2026-12-13T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+  "2026-12-13 07:00": {
+    "period_start": "2026-12-13T07:00:00+01:00",
+    "period_end": "2026-12-14T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Foster The People",
-        "title": "Helena Beat",
+        "artist": "Ellie Goulding",
+        "title": "Burn",
         "plays": 1
       },
       {
-        "artist": "Moguai",
-        "title": "Lambada",
+        "artist": "Def Leppard",
+        "title": "Rejoice",
         "plays": 1
       },
       {
-        "artist": "Bryan Adams",
-        "title": "So Happy It Hurts",
+        "artist": "P!nk",
+        "title": "Cover Me In Sunshine",
         "plays": 1
       },
       {
-        "artist": "Bastille",
-        "title": "Things We Lost In The Fire",
+        "artist": "Dua Lipa",
+        "title": "Love Again",
         "plays": 1
       },
       {
-        "artist": "Central Cee",
-        "title": "I Will",
+        "artist": "Rea Garvey",
+        "title": "Kids In Love",
         "plays": 1
       },
       {
-        "artist": "Filow & Ikkimel",
-        "title": "Jiggy",
+        "artist": "Cro",
+        "title": "Smooth",
         "plays": 1
       },
       {
-        "artist": "Bosse",
-        "title": "Der Letzte Tanz",
+        "artist": "SDP",
+        "title": "Ich Muss Immer An Dich Denken",
         "plays": 1
       },
       {
-        "artist": "Twocolors & Georgie Keller",
-        "title": "Feel It 2",
+        "artist": "Sabrina Carpenter",
+        "title": "Busy Woman",
         "plays": 1
       },
       {
-        "artist": "Jj",
-        "title": "Wasted Love 2025",
-        "plays": 1
-      },
-      {
-        "artist": "Alli Neumann",
-        "title": "Monster",
-        "plays": 1
-      },
-      {
-        "artist": "Die Nerven",
-        "title": "Achtzehn",
-        "plays": 1
-      },
-      {
-        "artist": "Jason Derulo Feat. 2 Chainz",
-        "title": "Talk Dirty",
-        "plays": 1
-      },
-      {
-        "artist": "Johannes Oerding",
-        "title": "Kaleidoskop",
-        "plays": 1
-      },
-      {
-        "artist": "Shakira & Burna Boy",
-        "title": "Dai Dai",
-        "plays": 1
-      },
-      {
-        "artist": "Kraftklub",
-        "title": "Schief in jedem Chor",
-        "plays": 1
-      },
-      {
-        "artist": "AnnenMayKantereit",
-        "title": "Barfuß am Klavier",
-        "plays": 1
-      },
-      {
-        "artist": "Foals",
-        "title": "2001",
-        "plays": 1
-      },
-      {
-        "artist": "Snow Patrol",
-        "title": "The Forest Is The Path",
+        "artist": "The Black Keys",
+        "title": "Lonely Boy",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Foster The People",
-      "title": "Helena Beat",
+      "artist": "Ellie Goulding",
+      "title": "Burn",
       "plays": 1
     }
   }
