@@ -1,84 +1,59 @@
 {
-  "2026-12-14 07:00": {
-    "period_start": "2026-12-14T07:00:00+01:00",
-    "period_end": "2026-12-15T07:00:00+01:00",
-    "total_entries": 15,
-    "music_entries": 14,
+  "2026-12-15 07:00": {
+    "period_start": "2026-12-15T07:00:00+01:00",
+    "period_end": "2026-12-16T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "SDP & Clueso",
-        "title": "Die schönsten Tage",
+        "artist": "Little Simz",
+        "title": "Woman",
         "plays": 1
       },
       {
-        "artist": "CRO",
-        "title": "Fallin",
+        "artist": "LISA",
+        "title": "SaWaDiKa",
         "plays": 1
       },
       {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
+        "artist": "Die Ärzte",
+        "title": "Lasse Redn",
         "plays": 1
       },
       {
-        "artist": "Kraftklub, Domiziana",
-        "title": "Unsterblich sein ( ) feat. Domiziana",
+        "artist": "Felix Jaehn, Ray Dalton",
+        "title": "Call It Love",
         "plays": 1
       },
       {
-        "artist": "Jamiroquai",
-        "title": "White Knuckle Ride",
+        "artist": "FLO",
+        "title": "Leak It",
         "plays": 1
       },
       {
-        "artist": "Djo",
-        "title": "Basic Being Basic",
+        "artist": "Pristine",
+        "title": "The Lines We Cross",
         "plays": 1
       },
       {
-        "artist": "Benny The Butcher",
-        "title": "Bills Mafia Anthem",
+        "artist": "Lana Del Rey",
+        "title": "Chemtrails Over The Country Club",
         "plays": 1
       },
       {
-        "artist": "Danger Dan",
-        "title": "Lauf Davon",
+        "artist": "A7S David Guetta Wizkid",
+        "title": "Lighter",
         "plays": 1
       },
       {
-        "artist": "Calvin Harris & Clementine Douglas",
-        "title": "Blessings",
-        "plays": 1
-      },
-      {
-        "artist": "The Weeknd",
-        "title": "Open Hearts",
-        "plays": 1
-      },
-      {
-        "artist": "Justin Wellington feat. Small Jam",
-        "title": "Iko Iko",
-        "plays": 1
-      },
-      {
-        "artist": "Foo Fighters",
-        "title": "Medicine At Midnight",
-        "plays": 1
-      },
-      {
-        "artist": "Fynn Kliemann",
-        "title": "TOD",
-        "plays": 1
-      },
-      {
-        "artist": "Cro",
-        "title": "Bye Bye",
+        "artist": "Erik Cohen",
+        "title": "Reeperbahn",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "SDP & Clueso",
-      "title": "Die schönsten Tage",
+      "artist": "Little Simz",
+      "title": "Woman",
       "plays": 1
     }
   }
