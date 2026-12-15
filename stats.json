@@ -2,8 +2,8 @@
   "2026-12-14 07:00": {
     "period_start": "2026-12-14T07:00:00+01:00",
     "period_end": "2026-12-15T07:00:00+01:00",
-    "total_entries": 5,
-    "music_entries": 4,
+    "total_entries": 15,
+    "music_entries": 14,
     "songs": [
       {
         "artist": "SDP & Clueso",
@@ -23,6 +23,56 @@
       {
         "artist": "Kraftklub, Domiziana",
         "title": "Unsterblich sein ( ) feat. Domiziana",
+        "plays": 1
+      },
+      {
+        "artist": "Jamiroquai",
+        "title": "White Knuckle Ride",
+        "plays": 1
+      },
+      {
+        "artist": "Djo",
+        "title": "Basic Being Basic",
+        "plays": 1
+      },
+      {
+        "artist": "Benny The Butcher",
+        "title": "Bills Mafia Anthem",
+        "plays": 1
+      },
+      {
+        "artist": "Danger Dan",
+        "title": "Lauf Davon",
+        "plays": 1
+      },
+      {
+        "artist": "Calvin Harris & Clementine Douglas",
+        "title": "Blessings",
+        "plays": 1
+      },
+      {
+        "artist": "The Weeknd",
+        "title": "Open Hearts",
+        "plays": 1
+      },
+      {
+        "artist": "Justin Wellington feat. Small Jam",
+        "title": "Iko Iko",
+        "plays": 1
+      },
+      {
+        "artist": "Foo Fighters",
+        "title": "Medicine At Midnight",
+        "plays": 1
+      },
+      {
+        "artist": "Fynn Kliemann",
+        "title": "TOD",
+        "plays": 1
+      },
+      {
+        "artist": "Cro",
+        "title": "Bye Bye",
         "plays": 1
       }
     ],
