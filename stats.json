@@ -1,59 +1,59 @@
 {
-  "2026-12-15 07:00": {
-    "period_start": "2026-12-15T07:00:00+01:00",
-    "period_end": "2026-12-16T07:00:00+01:00",
+  "2026-12-16 07:00": {
+    "period_start": "2026-12-16T07:00:00+01:00",
+    "period_end": "2026-12-17T07:00:00+01:00",
     "total_entries": 10,
     "music_entries": 9,
     "songs": [
       {
-        "artist": "Little Simz",
-        "title": "Woman",
+        "artist": "Fontaines D.C.",
+        "title": "Mimesis",
         "plays": 1
       },
       {
-        "artist": "LISA",
-        "title": "SaWaDiKa",
+        "artist": "Provinz & Danger Dan",
+        "title": "Unsere Bank",
         "plays": 1
       },
       {
-        "artist": "Die Ärzte",
-        "title": "Lasse Redn",
+        "artist": "Adele",
+        "title": "Someone Like You",
         "plays": 1
       },
       {
-        "artist": "Felix Jaehn, Ray Dalton",
-        "title": "Call It Love",
+        "artist": "Rihanna",
+        "title": "Friend Of Mine (from the Smurfs Movie Soundtrack)",
         "plays": 1
       },
       {
-        "artist": "FLO",
-        "title": "Leak It",
+        "artist": "Muse",
+        "title": "You Make Me Feel Like It’s Halloween",
         "plays": 1
       },
       {
-        "artist": "Pristine",
-        "title": "The Lines We Cross",
+        "artist": "Olson",
+        "title": "Tränen auf Nikes",
         "plays": 1
       },
       {
-        "artist": "Lana Del Rey",
-        "title": "Chemtrails Over The Country Club",
+        "artist": "Purple Disco Machine, Alison Goldfrapp",
+        "title": "Dream Machine",
         "plays": 1
       },
       {
-        "artist": "A7S David Guetta Wizkid",
-        "title": "Lighter",
+        "artist": "Nico Santos",
+        "title": "Human Being",
         "plays": 1
       },
       {
-        "artist": "Erik Cohen",
-        "title": "Reeperbahn",
+        "artist": "Michael Schulte",
+        "title": "You Let Me Walk Alone",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Little Simz",
-      "title": "Woman",
+      "artist": "Fontaines D.C.",
+      "title": "Mimesis",
       "plays": 1
     }
   }
