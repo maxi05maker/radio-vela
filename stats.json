@@ -2,8 +2,8 @@
   "2026-12-16 07:00": {
     "period_start": "2026-12-16T07:00:00+01:00",
     "period_end": "2026-12-17T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 28,
     "songs": [
       {
         "artist": "Fontaines D.C.",
@@ -98,6 +98,51 @@
       {
         "artist": "Bryan Adams",
         "title": "So Happy It Hurts",
+        "plays": 1
+      },
+      {
+        "artist": "Shame",
+        "title": "Cutthroat",
+        "plays": 1
+      },
+      {
+        "artist": "Lena",
+        "title": "don't lie to me",
+        "plays": 1
+      },
+      {
+        "artist": "P!nk",
+        "title": "TRUSTFALL",
+        "plays": 1
+      },
+      {
+        "artist": "LISA FEAT. DOJA CAT & RAYE",
+        "title": "BORN AGAIN",
+        "plays": 1
+      },
+      {
+        "artist": "George Ezra",
+        "title": "Shotgun",
+        "plays": 1
+      },
+      {
+        "artist": "Luciano feat. Aitch & Bïa",
+        "title": "Bamba",
+        "plays": 1
+      },
+      {
+        "artist": "Rosalía",
+        "title": "La Perla (with Yahritza y su Esencia)",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
+        "plays": 1
+      },
+      {
+        "artist": "Provinz",
+        "title": "Diese Nacht",
         "plays": 1
       }
     ],
