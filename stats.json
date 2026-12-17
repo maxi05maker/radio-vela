@@ -2,8 +2,8 @@
   "2026-12-17 07:00": {
     "period_start": "2026-12-17T07:00:00+01:00",
     "period_end": "2026-12-18T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 20,
     "songs": [
       {
         "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
@@ -53,6 +53,56 @@
       {
         "artist": "Europe",
         "title": "Come This Madness",
+        "plays": 1
+      },
+      {
+        "artist": "The Killers",
+        "title": "Read My Mind",
+        "plays": 1
+      },
+      {
+        "artist": "Charli xcx",
+        "title": "House featuring John Cale",
+        "plays": 1
+      },
+      {
+        "artist": "JPEGMAFIA",
+        "title": "Trust!",
+        "plays": 1
+      },
+      {
+        "artist": "Silbermond",
+        "title": "Irgendwas Bleibt",
+        "plays": 1
+      },
+      {
+        "artist": "Evanescence",
+        "title": "Fight Like A Girl (feat. K.Flay)",
+        "plays": 1
+      },
+      {
+        "artist": "Leony",
+        "title": "Oldschool Love",
+        "plays": 1
+      },
+      {
+        "artist": "Camila Cabello",
+        "title": "Don't Go Yet",
+        "plays": 1
+      },
+      {
+        "artist": "Imagine Dragons",
+        "title": "Bones",
+        "plays": 1
+      },
+      {
+        "artist": "BLACKPINK",
+        "title": "GO",
+        "plays": 1
+      },
+      {
+        "artist": "Adel Tawil",
+        "title": "Autobahn",
         "plays": 1
       }
     ],
