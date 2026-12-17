@@ -1,154 +1,64 @@
 {
-  "2026-12-16 07:00": {
-    "period_start": "2026-12-16T07:00:00+01:00",
-    "period_end": "2026-12-17T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 28,
+  "2026-12-17 07:00": {
+    "period_start": "2026-12-17T07:00:00+01:00",
+    "period_end": "2026-12-18T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Fontaines D.C.",
-        "title": "Mimesis",
+        "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
+        "title": "Zeit, Dass Sich Was Dreht",
         "plays": 1
       },
       {
-        "artist": "Provinz & Danger Dan",
-        "title": "Unsere Bank",
+        "artist": "Roy Bianco & Die Abbrunzati Boys",
+        "title": "Bella Napoli",
         "plays": 1
       },
       {
-        "artist": "Adele",
-        "title": "Someone Like You",
+        "artist": "Katja Krasavice",
+        "title": "Raindrops (feat. Leony)",
         "plays": 1
       },
       {
-        "artist": "Rihanna",
-        "title": "Friend Of Mine (from the Smurfs Movie Soundtrack)",
+        "artist": "Ina Müller",
+        "title": "Weiber-WG",
         "plays": 1
       },
       {
-        "artist": "Muse",
-        "title": "You Make Me Feel Like It’s Halloween",
+        "artist": "Justin Timberlake",
+        "title": "Mirrors",
         "plays": 1
       },
       {
-        "artist": "Olson",
-        "title": "Tränen auf Nikes",
+        "artist": "Lewis Capaldi",
+        "title": "Before You Go",
         "plays": 1
       },
       {
-        "artist": "Purple Disco Machine, Alison Goldfrapp",
-        "title": "Dream Machine",
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
         "plays": 1
       },
       {
-        "artist": "Nico Santos",
-        "title": "Human Being",
+        "artist": "Kwam.E",
+        "title": "Hotbox",
         "plays": 1
       },
       {
-        "artist": "Michael Schulte",
-        "title": "You Let Me Walk Alone",
+        "artist": "The Weeknd",
+        "title": "Less Than Zero",
         "plays": 1
       },
       {
-        "artist": "Camila Cabello",
-        "title": "Don't Go Yet",
-        "plays": 1
-      },
-      {
-        "artist": "Imagine Dragons",
-        "title": "Bones",
-        "plays": 1
-      },
-      {
-        "artist": "BLACKPINK",
-        "title": "GO",
-        "plays": 1
-      },
-      {
-        "artist": "Adel Tawil",
-        "title": "Autobahn",
-        "plays": 1
-      },
-      {
-        "artist": "Iggy Pop",
-        "title": "Frenzy",
-        "plays": 1
-      },
-      {
-        "artist": "Monet192",
-        "title": "Nicht Perfekt",
-        "plays": 1
-      },
-      {
-        "artist": "Shawn Mendes",
-        "title": "In My Blood",
-        "plays": 1
-      },
-      {
-        "artist": "The 1975",
-        "title": "About You",
-        "plays": 1
-      },
-      {
-        "artist": "Karol G, Judeline & Rusowsky",
-        "title": "Bby Wow",
-        "plays": 1
-      },
-      {
-        "artist": "Bryan Adams",
-        "title": "So Happy It Hurts",
-        "plays": 1
-      },
-      {
-        "artist": "Shame",
-        "title": "Cutthroat",
-        "plays": 1
-      },
-      {
-        "artist": "Lena",
-        "title": "don't lie to me",
-        "plays": 1
-      },
-      {
-        "artist": "P!nk",
-        "title": "TRUSTFALL",
-        "plays": 1
-      },
-      {
-        "artist": "LISA FEAT. DOJA CAT & RAYE",
-        "title": "BORN AGAIN",
-        "plays": 1
-      },
-      {
-        "artist": "George Ezra",
-        "title": "Shotgun",
-        "plays": 1
-      },
-      {
-        "artist": "Luciano feat. Aitch & Bïa",
-        "title": "Bamba",
-        "plays": 1
-      },
-      {
-        "artist": "Rosalía",
-        "title": "La Perla (with Yahritza y su Esencia)",
-        "plays": 1
-      },
-      {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
-        "plays": 1
-      },
-      {
-        "artist": "Provinz",
-        "title": "Diese Nacht",
+        "artist": "Europe",
+        "title": "Come This Madness",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Fontaines D.C.",
-      "title": "Mimesis",
+      "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
+      "title": "Zeit, Dass Sich Was Dreht",
       "plays": 1
     }
   }
