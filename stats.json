@@ -2,8 +2,8 @@
   "2026-12-17 07:00": {
     "period_start": "2026-12-17T07:00:00+01:00",
     "period_end": "2026-12-18T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 20,
+    "total_entries": 30,
+    "music_entries": 29,
     "songs": [
       {
         "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
@@ -103,6 +103,51 @@
       {
         "artist": "Adel Tawil",
         "title": "Autobahn",
+        "plays": 1
+      },
+      {
+        "artist": "Noga Erez feat. Reo Cragun & ROUSSO",
+        "title": "VIEWS",
+        "plays": 1
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "End of the world",
+        "plays": 1
+      },
+      {
+        "artist": "Sam Smith, Kim Petras",
+        "title": "Unholy (feat. Kim Petras)",
+        "plays": 1
+      },
+      {
+        "artist": "The Neighbourhood",
+        "title": "Sweater Weather",
+        "plays": 1
+      },
+      {
+        "artist": "Ziggy in tha House",
+        "title": "It's Raining",
+        "plays": 1
+      },
+      {
+        "artist": "Post Malone & The Weeknd",
+        "title": "One Right Now",
+        "plays": 1
+      },
+      {
+        "artist": "Rita Ora",
+        "title": "Your Song",
+        "plays": 1
+      },
+      {
+        "artist": "Sparks",
+        "title": "Do Things My Own Way",
+        "plays": 1
+      },
+      {
+        "artist": "Marit Larsen",
+        "title": "If A Song Could Get Me You",
         "plays": 1
       }
     ],
