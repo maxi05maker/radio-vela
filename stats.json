@@ -2,8 +2,8 @@
   "2026-12-18 07:00": {
     "period_start": "2026-12-18T07:00:00+01:00",
     "period_end": "2026-12-19T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 29,
     "songs": [
       {
         "artist": "The Lemonheads",
@@ -98,6 +98,56 @@
       {
         "artist": "Shakira & Burna Boy",
         "title": "Dai Dai",
+        "plays": 1
+      },
+      {
+        "artist": "Oasis",
+        "title": "Don't Look Back In Anger",
+        "plays": 1
+      },
+      {
+        "artist": "Ed Sheeran",
+        "title": "Azizam",
+        "plays": 1
+      },
+      {
+        "artist": "CRO",
+        "title": "High (feat. Claudia Valentina)",
+        "plays": 1
+      },
+      {
+        "artist": "Lukas Graham",
+        "title": "7 Years",
+        "plays": 1
+      },
+      {
+        "artist": "Stromae",
+        "title": "Stromae, Pomme - “Ma Meilleure Ennemie” (from Arcane Season 2)",
+        "plays": 1
+      },
+      {
+        "artist": "Leony",
+        "title": "Remedy",
+        "plays": 1
+      },
+      {
+        "artist": "Family of the Year",
+        "title": "Hero",
+        "plays": 1
+      },
+      {
+        "artist": "The Gems",
+        "title": "Hot Bait",
+        "plays": 1
+      },
+      {
+        "artist": "Emiliana Torrini",
+        "title": "Jungle Drum",
+        "plays": 1
+      },
+      {
+        "artist": "OneRepublic",
+        "title": "I Ain’t Worried",
         "plays": 1
       }
     ],
