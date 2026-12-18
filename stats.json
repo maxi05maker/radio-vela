@@ -2,8 +2,8 @@
   "2026-12-18 07:00": {
     "period_start": "2026-12-18T07:00:00+01:00",
     "period_end": "2026-12-19T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 29,
+    "total_entries": 40,
+    "music_entries": 39,
     "songs": [
       {
         "artist": "The Lemonheads",
@@ -148,6 +148,56 @@
       {
         "artist": "OneRepublic",
         "title": "I Ain’t Worried",
+        "plays": 1
+      },
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Poster Child",
+        "plays": 1
+      },
+      {
+        "artist": "Swedish House Mafia",
+        "title": "Wait So Long",
+        "plays": 1
+      },
+      {
+        "artist": "Leony",
+        "title": "Faded Love",
+        "plays": 1
+      },
+      {
+        "artist": "Florence + The Machine",
+        "title": "Hunger",
+        "plays": 1
+      },
+      {
+        "artist": "THE BLACK CROWES",
+        "title": "It's Like That",
+        "plays": 1
+      },
+      {
+        "artist": "Adel Tawil",
+        "title": "Lieder",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
+        "plays": 1
+      },
+      {
+        "artist": "Simon & Garfunkel",
+        "title": "Cecilia",
+        "plays": 1
+      },
+      {
+        "artist": "The Hives",
+        "title": "The Hives Forever Forever The Hives",
+        "plays": 1
+      },
+      {
+        "artist": "YG",
+        "title": "Run feat. 21 Savage, Tyga & BIA",
         "plays": 1
       }
     ],
