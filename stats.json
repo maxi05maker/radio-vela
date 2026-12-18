@@ -2,57 +2,57 @@
   "2026-12-17 07:00": {
     "period_start": "2026-12-17T07:00:00+01:00",
     "period_end": "2026-12-18T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 39,
+    "total_entries": 50,
+    "music_entries": 48,
     "songs": [
-      {
-        "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
-        "title": "Zeit, Dass Sich Was Dreht",
-        "plays": 1
-      },
       {
         "artist": "Roy Bianco & Die Abbrunzati Boys",
         "title": "Bella Napoli",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "Katja Krasavice",
         "title": "Raindrops (feat. Leony)",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "Ina Müller",
         "title": "Weiber-WG",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "Justin Timberlake",
         "title": "Mirrors",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "Lewis Capaldi",
         "title": "Before You Go",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "Kwam.E",
         "title": "Hotbox",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "The Weeknd",
         "title": "Less Than Zero",
-        "plays": 1
+        "plays": 2
       },
       {
         "artist": "Europe",
         "title": "Come This Madness",
+        "plays": 2
+      },
+      {
+        "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
+        "title": "Zeit, Dass Sich Was Dreht",
         "plays": 1
       },
       {
@@ -202,9 +202,9 @@
       }
     ],
     "top_song": {
-      "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
-      "title": "Zeit, Dass Sich Was Dreht",
-      "plays": 1
+      "artist": "Roy Bianco & Die Abbrunzati Boys",
+      "title": "Bella Napoli",
+      "plays": 2
     }
   }
 }
