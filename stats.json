@@ -2,8 +2,8 @@
   "2026-12-19 07:00": {
     "period_start": "2026-12-19T07:00:00+01:00",
     "period_end": "2026-12-20T07:00:00+01:00",
-    "total_entries": 8,
-    "music_entries": 7,
+    "total_entries": 18,
+    "music_entries": 16,
     "songs": [
       {
         "artist": "RAYE",
@@ -38,6 +38,51 @@
       {
         "artist": "Die Toten Hosen",
         "title": "Tage wie diese",
+        "plays": 1
+      },
+      {
+        "artist": "JORIS",
+        "title": "das leben ist... [Explicit]",
+        "plays": 1
+      },
+      {
+        "artist": "Earl Sweatshirt",
+        "title": "Tabula Rasa feat. Armand Hammer",
+        "plays": 1
+      },
+      {
+        "artist": "Madeline Juno",
+        "title": "Lass mich los",
+        "plays": 1
+      },
+      {
+        "artist": "The Strokes",
+        "title": "Going Shopping",
+        "plays": 1
+      },
+      {
+        "artist": "Bosse",
+        "title": "Der Sommer",
+        "plays": 1
+      },
+      {
+        "artist": "Mark Forster feat. Sido",
+        "title": "Au Revoir",
+        "plays": 1
+      },
+      {
+        "artist": "OneRepublic",
+        "title": "I Ain’t Worried",
+        "plays": 1
+      },
+      {
+        "artist": "Joe Jackson",
+        "title": "After All This Time",
+        "plays": 1
+      },
+      {
+        "artist": "ABBA",
+        "title": "Don't Shut Me Down",
         "plays": 1
       }
     ],
