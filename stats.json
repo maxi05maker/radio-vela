@@ -2,8 +2,8 @@
   "2026-12-19 07:00": {
     "period_start": "2026-12-19T07:00:00+01:00",
     "period_end": "2026-12-20T07:00:00+01:00",
-    "total_entries": 28,
-    "music_entries": 25,
+    "total_entries": 38,
+    "music_entries": 34,
     "songs": [
       {
         "artist": "RAYE",
@@ -128,6 +128,51 @@
       {
         "artist": "Shawn Mendes",
         "title": "Stitches",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta feat. Sam Martin",
+        "title": "Lovers on the Sun",
+        "plays": 1
+      },
+      {
+        "artist": "Demi Lovato",
+        "title": "29",
+        "plays": 1
+      },
+      {
+        "artist": "Calvin Harris",
+        "title": "SMOKE THE PAIN AWAY",
+        "plays": 1
+      },
+      {
+        "artist": "Rick Ross",
+        "title": "Outlawz feat. Jazmine Sullivan & 21 Savage",
+        "plays": 1
+      },
+      {
+        "artist": "Justin Jesso",
+        "title": "Clarity",
+        "plays": 1
+      },
+      {
+        "artist": "Snail Mail",
+        "title": "Dead End",
+        "plays": 1
+      },
+      {
+        "artist": "Lana Del Rey",
+        "title": "Happiness Is A Butterfly",
+        "plays": 1
+      },
+      {
+        "artist": "DJ Snake & J. Balvin Feat. Tyga",
+        "title": "Loco Contigo",
+        "plays": 1
+      },
+      {
+        "artist": "Harry Styles",
+        "title": "As It Was",
         "plays": 1
       }
     ],
