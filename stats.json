@@ -2,8 +2,8 @@
   "2026-12-19 07:00": {
     "period_start": "2026-12-19T07:00:00+01:00",
     "period_end": "2026-12-20T07:00:00+01:00",
-    "total_entries": 18,
-    "music_entries": 16,
+    "total_entries": 28,
+    "music_entries": 25,
     "songs": [
       {
         "artist": "RAYE",
@@ -83,6 +83,51 @@
       {
         "artist": "ABBA",
         "title": "Don't Shut Me Down",
+        "plays": 1
+      },
+      {
+        "artist": "Gestört Aber GeiL x SkinnyJewlz",
+        "title": "Wenn du da bist",
+        "plays": 1
+      },
+      {
+        "artist": "Phoenix",
+        "title": "Alpha Zulu",
+        "plays": 1
+      },
+      {
+        "artist": "Fynn Kliemann",
+        "title": "TOD",
+        "plays": 1
+      },
+      {
+        "artist": "Laurell",
+        "title": "Habit",
+        "plays": 1
+      },
+      {
+        "artist": "The Weeknd",
+        "title": "Starboy (feat. Daft Punk)",
+        "plays": 1
+      },
+      {
+        "artist": "Beabadoobee",
+        "title": "No Punctuation",
+        "plays": 1
+      },
+      {
+        "artist": "Oliver Tree, David Guetta",
+        "title": "Here We Go Again",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
+        "plays": 1
+      },
+      {
+        "artist": "Shawn Mendes",
+        "title": "Stitches",
         "plays": 1
       }
     ],
