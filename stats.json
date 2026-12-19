@@ -2,8 +2,8 @@
   "2026-12-19 07:00": {
     "period_start": "2026-12-19T07:00:00+01:00",
     "period_end": "2026-12-20T07:00:00+01:00",
-    "total_entries": 38,
-    "music_entries": 34,
+    "total_entries": 48,
+    "music_entries": 42,
     "songs": [
       {
         "artist": "RAYE",
@@ -173,6 +173,46 @@
       {
         "artist": "Harry Styles",
         "title": "As It Was",
+        "plays": 1
+      },
+      {
+        "artist": "J Balvin",
+        "title": "Rio",
+        "plays": 1
+      },
+      {
+        "artist": "The Chainsmokers feat. Halsey",
+        "title": "Closer",
+        "plays": 1
+      },
+      {
+        "artist": "Michael Patrick Kelly Feat. Gentleman",
+        "title": "Id",
+        "plays": 1
+      },
+      {
+        "artist": "Avalon Emerson",
+        "title": "Eden",
+        "plays": 1
+      },
+      {
+        "artist": "OneRepublic",
+        "title": "Didn't I",
+        "plays": 1
+      },
+      {
+        "artist": "Katja Krasavice feat. Elif",
+        "title": "Highway",
+        "plays": 1
+      },
+      {
+        "artist": "Sugababes",
+        "title": "Shook",
+        "plays": 1
+      },
+      {
+        "artist": "Lady Gaga",
+        "title": "Bad Romance",
         "plays": 1
       }
     ],
