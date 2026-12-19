@@ -2,8 +2,8 @@
   "2026-12-18 07:00": {
     "period_start": "2026-12-18T07:00:00+01:00",
     "period_end": "2026-12-19T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 39,
+    "total_entries": 50,
+    "music_entries": 48,
     "songs": [
       {
         "artist": "The Lemonheads",
@@ -198,6 +198,51 @@
       {
         "artist": "YG",
         "title": "Run feat. 21 Savage, Tyga & BIA",
+        "plays": 1
+      },
+      {
+        "artist": "CRO, jolle",
+        "title": "Märchenwald",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta, Alphaville & Ava Max",
+        "title": "Forever Young",
+        "plays": 1
+      },
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "good 4 u",
+        "plays": 1
+      },
+      {
+        "artist": "Kitana",
+        "title": "Lorbeeren",
+        "plays": 1
+      },
+      {
+        "artist": "Chaka Khan",
+        "title": "Boogie's In My Soul (feat. Snoop Dogg)",
+        "plays": 1
+      },
+      {
+        "artist": "King Kuiper",
+        "title": "Late Nite Tales",
+        "plays": 1
+      },
+      {
+        "artist": "Dj Robin & Schürze",
+        "title": "Layla",
+        "plays": 1
+      },
+      {
+        "artist": "Frank Popp Ensemble",
+        "title": "Frank Popp Ensemble - Love Is A Distraction feat. J Mahon",
+        "plays": 1
+      },
+      {
+        "artist": "Unheilig",
+        "title": "Geboren um zu leben",
         "plays": 1
       }
     ],
