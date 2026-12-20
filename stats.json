@@ -2,8 +2,8 @@
   "2026-12-20 07:00": {
     "period_start": "2026-12-20T07:00:00+01:00",
     "period_end": "2026-12-21T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Shakira & Burna Boy",
@@ -53,6 +53,51 @@
       {
         "artist": "Art",
         "title": "Fahrstuhl",
+        "plays": 1
+      },
+      {
+        "artist": "Kaiser Quartett feat. L'aupaire",
+        "title": "Take heart",
+        "plays": 1
+      },
+      {
+        "artist": "Revolverheld",
+        "title": "Das kann uns keiner nehmen",
+        "plays": 1
+      },
+      {
+        "artist": "j-hope, Miguel",
+        "title": "Sweet Dreams (feat. Miguel)",
+        "plays": 1
+      },
+      {
+        "artist": "Tom Gregory",
+        "title": "Small Steps",
+        "plays": 1
+      },
+      {
+        "artist": "P!nk feat. Cash Cash",
+        "title": "Can We Pretend",
+        "plays": 1
+      },
+      {
+        "artist": "Lola Brooke",
+        "title": "Neighborhood Hero",
+        "plays": 1
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "petal",
+        "plays": 1
+      },
+      {
+        "artist": "Nickelback",
+        "title": "When We Stand Together",
+        "plays": 1
+      },
+      {
+        "artist": "Steve Lacy",
+        "title": "Bad habit",
         "plays": 1
       }
     ],
