@@ -2,8 +2,8 @@
   "2026-12-20 07:00": {
     "period_start": "2026-12-20T07:00:00+01:00",
     "period_end": "2026-12-21T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 29,
     "songs": [
       {
         "artist": "Shakira & Burna Boy",
@@ -98,6 +98,56 @@
       {
         "artist": "Steve Lacy",
         "title": "Bad habit",
+        "plays": 1
+      },
+      {
+        "artist": "Florence + the Machine",
+        "title": "Dog Days Are Over",
+        "plays": 1
+      },
+      {
+        "artist": "Lady Gaga",
+        "title": "Die With A Smile (feat. Bruno Mars)",
+        "plays": 1
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Jolene",
+        "plays": 1
+      },
+      {
+        "artist": "Daniel Schuhmacher",
+        "title": "Anything But Love",
+        "plays": 1
+      },
+      {
+        "artist": "Radio Karen",
+        "title": "Die Beste Musik Nonstop",
+        "plays": 1
+      },
+      {
+        "artist": "Echo & the Bunnymen",
+        "title": "Lab Rats Ran",
+        "plays": 1
+      },
+      {
+        "artist": "Adel Tawil",
+        "title": "Ist da jemand",
+        "plays": 1
+      },
+      {
+        "artist": "Jungle",
+        "title": "Busy Earnin'",
+        "plays": 1
+      },
+      {
+        "artist": "Joe Bonamassa",
+        "title": "Tattoo'd Lady",
+        "plays": 1
+      },
+      {
+        "artist": "Adele",
+        "title": "Skyfall",
         "plays": 1
       }
     ],
