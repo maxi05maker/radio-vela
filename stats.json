@@ -2,8 +2,8 @@
   "2026-12-19 07:00": {
     "period_start": "2026-12-19T07:00:00+01:00",
     "period_end": "2026-12-20T07:00:00+01:00",
-    "total_entries": 48,
-    "music_entries": 42,
+    "total_entries": 58,
+    "music_entries": 52,
     "songs": [
       {
         "artist": "RAYE",
@@ -213,6 +213,56 @@
       {
         "artist": "Lady Gaga",
         "title": "Bad Romance",
+        "plays": 1
+      },
+      {
+        "artist": "Bush",
+        "title": "The Sound Of Winter",
+        "plays": 1
+      },
+      {
+        "artist": "Arlo Parks",
+        "title": "Floette (feat. John Glacier)",
+        "plays": 1
+      },
+      {
+        "artist": "LEA x LUNA",
+        "title": "Küsse wie Gift",
+        "plays": 1
+      },
+      {
+        "artist": "OneRepublic",
+        "title": "I Ain't Worried",
+        "plays": 1
+      },
+      {
+        "artist": "Gorillaz",
+        "title": "The Moon Cave",
+        "plays": 1
+      },
+      {
+        "artist": "Black Eyed Peas",
+        "title": "The Time (Dirty Bit)",
+        "plays": 1
+      },
+      {
+        "artist": "Noel Gallagher's High Flying Birds",
+        "title": "Pretty boy",
+        "plays": 1
+      },
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "Drop dead",
+        "plays": 1
+      },
+      {
+        "artist": "Tom Gregory",
+        "title": "Small Steps",
+        "plays": 1
+      },
+      {
+        "artist": "Alli Neumann",
+        "title": "Frei",
         "plays": 1
       }
     ],
