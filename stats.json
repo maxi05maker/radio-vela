@@ -2,8 +2,8 @@
   "2026-12-20 07:00": {
     "period_start": "2026-12-20T07:00:00+01:00",
     "period_end": "2026-12-21T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 29,
+    "total_entries": 40,
+    "music_entries": 39,
     "songs": [
       {
         "artist": "Shakira & Burna Boy",
@@ -148,6 +148,56 @@
       {
         "artist": "Adele",
         "title": "Skyfall",
+        "plays": 1
+      },
+      {
+        "artist": "HUGEL & Dawty & Preston Harris",
+        "title": "Loosen Up",
+        "plays": 1
+      },
+      {
+        "artist": "Linkin Park",
+        "title": "Burn It Down",
+        "plays": 1
+      },
+      {
+        "artist": "Tobee",
+        "title": "Mon Amour (So lang ich noch Luft in meiner Lunge hab) - Party Version",
+        "plays": 1
+      },
+      {
+        "artist": "Katy Perry",
+        "title": "Roar",
+        "plays": 1
+      },
+      {
+        "artist": "Jessie Ware",
+        "title": "Superbloom",
+        "plays": 1
+      },
+      {
+        "artist": "Wincent Weiss",
+        "title": "Wer wenn nicht wir",
+        "plays": 1
+      },
+      {
+        "artist": "Guns N' Roses",
+        "title": "November Rain (2022 Version)",
+        "plays": 1
+      },
+      {
+        "artist": "Bosse",
+        "title": "Vergangenheit",
+        "plays": 1
+      },
+      {
+        "artist": "Jay Jiggy",
+        "title": "Incredible",
+        "plays": 1
+      },
+      {
+        "artist": "Mike Singer",
+        "title": "Billie Eilish",
         "plays": 1
       }
     ],
