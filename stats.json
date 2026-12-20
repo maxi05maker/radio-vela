@@ -2,8 +2,8 @@
   "2026-12-20 07:00": {
     "period_start": "2026-12-20T07:00:00+01:00",
     "period_end": "2026-12-21T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 39,
+    "total_entries": 50,
+    "music_entries": 49,
     "songs": [
       {
         "artist": "Shakira & Burna Boy",
@@ -198,6 +198,56 @@
       {
         "artist": "Mike Singer",
         "title": "Billie Eilish",
+        "plays": 1
+      },
+      {
+        "artist": "Rea Garvey",
+        "title": "Kiss Me",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "Love My Life",
+        "plays": 1
+      },
+      {
+        "artist": "Stray Kids",
+        "title": "This & That",
+        "plays": 1
+      },
+      {
+        "artist": "Provinz",
+        "title": "Großstadt",
+        "plays": 1
+      },
+      {
+        "artist": "Dua Lipa",
+        "title": "Physical",
+        "plays": 1
+      },
+      {
+        "artist": "Paul Kalkbrenner",
+        "title": "DREAMING ON",
+        "plays": 1
+      },
+      {
+        "artist": "Frans",
+        "title": "If I Were Sorry",
+        "plays": 1
+      },
+      {
+        "artist": "Roy Bianco & Die Abbrunzati Boys",
+        "title": "Bella Napoli",
+        "plays": 1
+      },
+      {
+        "artist": "Nina Chuba",
+        "title": "Mangos mit Chili",
+        "plays": 1
+      },
+      {
+        "artist": "Olivia Rodrigo & Chappell Roan",
+        "title": "expectations",
         "plays": 1
       }
     ],
