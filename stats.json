@@ -1,274 +1,64 @@
 {
-  "2026-12-19 07:00": {
-    "period_start": "2026-12-19T07:00:00+01:00",
-    "period_end": "2026-12-20T07:00:00+01:00",
-    "total_entries": 58,
-    "music_entries": 52,
+  "2026-12-20 07:00": {
+    "period_start": "2026-12-20T07:00:00+01:00",
+    "period_end": "2026-12-21T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "RAYE",
-        "title": "WHERE IS MY HUSBAND!",
+        "artist": "Shakira & Burna Boy",
+        "title": "Dai Dai",
         "plays": 1
       },
       {
-        "artist": "Radio Karen",
-        "title": "Die Beste Musik Nonstop",
+        "artist": "Die Nerven",
+        "title": "Achtzehn",
         "plays": 1
       },
       {
-        "artist": "Taylor Swift",
-        "title": "You Belong With Me",
+        "artist": "Bruno Mars",
+        "title": "Locked Out Of Heaven",
         "plays": 1
       },
       {
-        "artist": "Red Hot Chili Peppers",
-        "title": "Black Summer",
+        "artist": "Miley Cyrus",
+        "title": "Muddy Feet (feat. Sia)",
         "plays": 1
       },
       {
-        "artist": "Armin van Buuren, Malou",
-        "title": "Everything I Wanted",
+        "artist": "THE BLACK CROWES",
+        "title": "Pharmacy Chronicles",
         "plays": 1
       },
       {
-        "artist": "Michael Schulte",
-        "title": "Stay",
+        "artist": "Michael Patrick Kelly",
+        "title": "Throwback",
         "plays": 1
       },
       {
-        "artist": "Die Toten Hosen",
-        "title": "Tage wie diese",
-        "plays": 1
-      },
-      {
-        "artist": "JORIS",
-        "title": "das leben ist... [Explicit]",
-        "plays": 1
-      },
-      {
-        "artist": "Earl Sweatshirt",
-        "title": "Tabula Rasa feat. Armand Hammer",
-        "plays": 1
-      },
-      {
-        "artist": "Madeline Juno",
-        "title": "Lass mich los",
-        "plays": 1
-      },
-      {
-        "artist": "The Strokes",
-        "title": "Going Shopping",
-        "plays": 1
-      },
-      {
-        "artist": "Bosse",
-        "title": "Der Sommer",
-        "plays": 1
-      },
-      {
-        "artist": "Mark Forster feat. Sido",
-        "title": "Au Revoir",
-        "plays": 1
-      },
-      {
-        "artist": "OneRepublic",
-        "title": "I Ain’t Worried",
-        "plays": 1
-      },
-      {
-        "artist": "Joe Jackson",
-        "title": "After All This Time",
-        "plays": 1
-      },
-      {
-        "artist": "ABBA",
-        "title": "Don't Shut Me Down",
-        "plays": 1
-      },
-      {
-        "artist": "Gestört Aber GeiL x SkinnyJewlz",
-        "title": "Wenn du da bist",
-        "plays": 1
-      },
-      {
-        "artist": "Phoenix",
-        "title": "Alpha Zulu",
-        "plays": 1
-      },
-      {
-        "artist": "Fynn Kliemann",
-        "title": "TOD",
-        "plays": 1
-      },
-      {
-        "artist": "Laurell",
-        "title": "Habit",
-        "plays": 1
-      },
-      {
-        "artist": "The Weeknd",
-        "title": "Starboy (feat. Daft Punk)",
-        "plays": 1
-      },
-      {
-        "artist": "Beabadoobee",
-        "title": "No Punctuation",
-        "plays": 1
-      },
-      {
-        "artist": "Oliver Tree, David Guetta",
-        "title": "Here We Go Again",
+        "artist": "The Avener",
+        "title": "Fade Out Lines",
         "plays": 1
       },
       {
         "artist": "Teddy Swims",
-        "title": "Lose Control",
+        "title": "Mr. Know It All",
         "plays": 1
       },
       {
-        "artist": "Shawn Mendes",
-        "title": "Stitches",
+        "artist": "The 1975",
+        "title": "All I need to hear",
         "plays": 1
       },
       {
-        "artist": "David Guetta feat. Sam Martin",
-        "title": "Lovers on the Sun",
-        "plays": 1
-      },
-      {
-        "artist": "Demi Lovato",
-        "title": "29",
-        "plays": 1
-      },
-      {
-        "artist": "Calvin Harris",
-        "title": "SMOKE THE PAIN AWAY",
-        "plays": 1
-      },
-      {
-        "artist": "Rick Ross",
-        "title": "Outlawz feat. Jazmine Sullivan & 21 Savage",
-        "plays": 1
-      },
-      {
-        "artist": "Justin Jesso",
-        "title": "Clarity",
-        "plays": 1
-      },
-      {
-        "artist": "Snail Mail",
-        "title": "Dead End",
-        "plays": 1
-      },
-      {
-        "artist": "Lana Del Rey",
-        "title": "Happiness Is A Butterfly",
-        "plays": 1
-      },
-      {
-        "artist": "DJ Snake & J. Balvin Feat. Tyga",
-        "title": "Loco Contigo",
-        "plays": 1
-      },
-      {
-        "artist": "Harry Styles",
-        "title": "As It Was",
-        "plays": 1
-      },
-      {
-        "artist": "J Balvin",
-        "title": "Rio",
-        "plays": 1
-      },
-      {
-        "artist": "The Chainsmokers feat. Halsey",
-        "title": "Closer",
-        "plays": 1
-      },
-      {
-        "artist": "Michael Patrick Kelly Feat. Gentleman",
-        "title": "Id",
-        "plays": 1
-      },
-      {
-        "artist": "Avalon Emerson",
-        "title": "Eden",
-        "plays": 1
-      },
-      {
-        "artist": "OneRepublic",
-        "title": "Didn't I",
-        "plays": 1
-      },
-      {
-        "artist": "Katja Krasavice feat. Elif",
-        "title": "Highway",
-        "plays": 1
-      },
-      {
-        "artist": "Sugababes",
-        "title": "Shook",
-        "plays": 1
-      },
-      {
-        "artist": "Lady Gaga",
-        "title": "Bad Romance",
-        "plays": 1
-      },
-      {
-        "artist": "Bush",
-        "title": "The Sound Of Winter",
-        "plays": 1
-      },
-      {
-        "artist": "Arlo Parks",
-        "title": "Floette (feat. John Glacier)",
-        "plays": 1
-      },
-      {
-        "artist": "LEA x LUNA",
-        "title": "Küsse wie Gift",
-        "plays": 1
-      },
-      {
-        "artist": "OneRepublic",
-        "title": "I Ain't Worried",
-        "plays": 1
-      },
-      {
-        "artist": "Gorillaz",
-        "title": "The Moon Cave",
-        "plays": 1
-      },
-      {
-        "artist": "Black Eyed Peas",
-        "title": "The Time (Dirty Bit)",
-        "plays": 1
-      },
-      {
-        "artist": "Noel Gallagher's High Flying Birds",
-        "title": "Pretty boy",
-        "plays": 1
-      },
-      {
-        "artist": "Olivia Rodrigo",
-        "title": "Drop dead",
-        "plays": 1
-      },
-      {
-        "artist": "Tom Gregory",
-        "title": "Small Steps",
-        "plays": 1
-      },
-      {
-        "artist": "Alli Neumann",
-        "title": "Frei",
+        "artist": "Art",
+        "title": "Fahrstuhl",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "RAYE",
-      "title": "WHERE IS MY HUSBAND!",
+      "artist": "Shakira & Burna Boy",
+      "title": "Dai Dai",
       "plays": 1
     }
   }
