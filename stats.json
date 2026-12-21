@@ -2,8 +2,8 @@
   "2026-12-21 07:00": {
     "period_start": "2026-12-21T07:00:00+01:00",
     "period_end": "2026-12-22T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 20,
     "songs": [
       {
         "artist": "Marit Larsen",
@@ -53,6 +53,56 @@
       {
         "artist": "Sam Smith",
         "title": "My Guy",
+        "plays": 1
+      },
+      {
+        "artist": "Tate McRae",
+        "title": "Just Keep Watching",
+        "plays": 1
+      },
+      {
+        "artist": "Milky Chance & Jack Johnson",
+        "title": "Don't Let Me Down",
+        "plays": 1
+      },
+      {
+        "artist": "Kummer",
+        "title": "Es tut wieder weh",
+        "plays": 1
+      },
+      {
+        "artist": "Michael Patrick Kelly",
+        "title": "The One",
+        "plays": 1
+      },
+      {
+        "artist": "Ke$ha",
+        "title": "TiK ToK",
+        "plays": 1
+      },
+      {
+        "artist": "P!nk",
+        "title": "Irrelevant",
+        "plays": 1
+      },
+      {
+        "artist": "THE SUBWAYS",
+        "title": "I Need To Feel You Closer",
+        "plays": 1
+      },
+      {
+        "artist": "Boy",
+        "title": "Little Numbers",
+        "plays": 1
+      },
+      {
+        "artist": "OneRepublic",
+        "title": "I Ain’t Worried",
+        "plays": 1
+      },
+      {
+        "artist": "Simon & Garfunkel",
+        "title": "Cecilia",
         "plays": 1
       }
     ],
