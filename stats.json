@@ -2,8 +2,8 @@
   "2026-12-20 07:00": {
     "period_start": "2026-12-20T07:00:00+01:00",
     "period_end": "2026-12-21T07:00:00+01:00",
-    "total_entries": 50,
-    "music_entries": 49,
+    "total_entries": 60,
+    "music_entries": 57,
     "songs": [
       {
         "artist": "Shakira & Burna Boy",
@@ -248,6 +248,46 @@
       {
         "artist": "Olivia Rodrigo & Chappell Roan",
         "title": "expectations",
+        "plays": 1
+      },
+      {
+        "artist": "Nathan Evans & SAINT PHNX",
+        "title": "Angels' Share",
+        "plays": 1
+      },
+      {
+        "artist": "Imagine Dragons",
+        "title": "Natural",
+        "plays": 1
+      },
+      {
+        "artist": "Bow Anderson",
+        "title": "20s",
+        "plays": 1
+      },
+      {
+        "artist": "Katy Perry",
+        "title": "Bandaids",
+        "plays": 1
+      },
+      {
+        "artist": "Foo Fighters",
+        "title": "Rope",
+        "plays": 1
+      },
+      {
+        "artist": "Alexandra Stan",
+        "title": "Mr Saxobeat",
+        "plays": 1
+      },
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Material Lover",
+        "plays": 1
+      },
+      {
+        "artist": "Andreas Bourani",
+        "title": "Auf uns",
         "plays": 1
       }
     ],
