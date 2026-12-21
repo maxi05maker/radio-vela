@@ -1,299 +1,64 @@
 {
-  "2026-12-20 07:00": {
-    "period_start": "2026-12-20T07:00:00+01:00",
-    "period_end": "2026-12-21T07:00:00+01:00",
-    "total_entries": 60,
-    "music_entries": 57,
+  "2026-12-21 07:00": {
+    "period_start": "2026-12-21T07:00:00+01:00",
+    "period_end": "2026-12-22T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Shakira & Burna Boy",
-        "title": "Dai Dai",
+        "artist": "Marit Larsen",
+        "title": "If A Song Could Get Me You",
         "plays": 1
       },
       {
-        "artist": "Die Nerven",
-        "title": "Achtzehn",
+        "artist": "Black River Delta",
+        "title": "California Sun",
         "plays": 1
       },
       {
-        "artist": "Bruno Mars",
-        "title": "Locked Out Of Heaven",
+        "artist": "Jill Scott",
+        "title": "BPOTY (feat. Too $hort)",
         "plays": 1
       },
       {
-        "artist": "Miley Cyrus",
-        "title": "Muddy Feet (feat. Sia)",
+        "artist": "Bryan Adams",
+        "title": "So Happy It Hurts",
         "plays": 1
       },
       {
-        "artist": "THE BLACK CROWES",
-        "title": "Pharmacy Chronicles",
+        "artist": "Ray Dalton",
+        "title": "IN MY BONES",
         "plays": 1
       },
       {
-        "artist": "Michael Patrick Kelly",
-        "title": "Throwback",
+        "artist": "AYLIVA feat. Mero",
+        "title": "Sie weiß",
         "plays": 1
       },
       {
-        "artist": "The Avener",
-        "title": "Fade Out Lines",
+        "artist": "Tove Lo",
+        "title": "I’m The Cake",
         "plays": 1
       },
       {
-        "artist": "Teddy Swims",
-        "title": "Mr. Know It All",
+        "artist": "George Ezra",
+        "title": "Blame It On Me",
         "plays": 1
       },
       {
-        "artist": "The 1975",
-        "title": "All I need to hear",
+        "artist": "Nico Santos",
+        "title": "Rooftop",
         "plays": 1
       },
       {
-        "artist": "Art",
-        "title": "Fahrstuhl",
-        "plays": 1
-      },
-      {
-        "artist": "Kaiser Quartett feat. L'aupaire",
-        "title": "Take heart",
-        "plays": 1
-      },
-      {
-        "artist": "Revolverheld",
-        "title": "Das kann uns keiner nehmen",
-        "plays": 1
-      },
-      {
-        "artist": "j-hope, Miguel",
-        "title": "Sweet Dreams (feat. Miguel)",
-        "plays": 1
-      },
-      {
-        "artist": "Tom Gregory",
-        "title": "Small Steps",
-        "plays": 1
-      },
-      {
-        "artist": "P!nk feat. Cash Cash",
-        "title": "Can We Pretend",
-        "plays": 1
-      },
-      {
-        "artist": "Lola Brooke",
-        "title": "Neighborhood Hero",
-        "plays": 1
-      },
-      {
-        "artist": "Ariana Grande",
-        "title": "petal",
-        "plays": 1
-      },
-      {
-        "artist": "Nickelback",
-        "title": "When We Stand Together",
-        "plays": 1
-      },
-      {
-        "artist": "Steve Lacy",
-        "title": "Bad habit",
-        "plays": 1
-      },
-      {
-        "artist": "Florence + the Machine",
-        "title": "Dog Days Are Over",
-        "plays": 1
-      },
-      {
-        "artist": "Lady Gaga",
-        "title": "Die With A Smile (feat. Bruno Mars)",
-        "plays": 1
-      },
-      {
-        "artist": "Miley Cyrus",
-        "title": "Jolene",
-        "plays": 1
-      },
-      {
-        "artist": "Daniel Schuhmacher",
-        "title": "Anything But Love",
-        "plays": 1
-      },
-      {
-        "artist": "Radio Karen",
-        "title": "Die Beste Musik Nonstop",
-        "plays": 1
-      },
-      {
-        "artist": "Echo & the Bunnymen",
-        "title": "Lab Rats Ran",
-        "plays": 1
-      },
-      {
-        "artist": "Adel Tawil",
-        "title": "Ist da jemand",
-        "plays": 1
-      },
-      {
-        "artist": "Jungle",
-        "title": "Busy Earnin'",
-        "plays": 1
-      },
-      {
-        "artist": "Joe Bonamassa",
-        "title": "Tattoo'd Lady",
-        "plays": 1
-      },
-      {
-        "artist": "Adele",
-        "title": "Skyfall",
-        "plays": 1
-      },
-      {
-        "artist": "HUGEL & Dawty & Preston Harris",
-        "title": "Loosen Up",
-        "plays": 1
-      },
-      {
-        "artist": "Linkin Park",
-        "title": "Burn It Down",
-        "plays": 1
-      },
-      {
-        "artist": "Tobee",
-        "title": "Mon Amour (So lang ich noch Luft in meiner Lunge hab) - Party Version",
-        "plays": 1
-      },
-      {
-        "artist": "Katy Perry",
-        "title": "Roar",
-        "plays": 1
-      },
-      {
-        "artist": "Jessie Ware",
-        "title": "Superbloom",
-        "plays": 1
-      },
-      {
-        "artist": "Wincent Weiss",
-        "title": "Wer wenn nicht wir",
-        "plays": 1
-      },
-      {
-        "artist": "Guns N' Roses",
-        "title": "November Rain (2022 Version)",
-        "plays": 1
-      },
-      {
-        "artist": "Bosse",
-        "title": "Vergangenheit",
-        "plays": 1
-      },
-      {
-        "artist": "Jay Jiggy",
-        "title": "Incredible",
-        "plays": 1
-      },
-      {
-        "artist": "Mike Singer",
-        "title": "Billie Eilish",
-        "plays": 1
-      },
-      {
-        "artist": "Rea Garvey",
-        "title": "Kiss Me",
-        "plays": 1
-      },
-      {
-        "artist": "Robbie Williams",
-        "title": "Love My Life",
-        "plays": 1
-      },
-      {
-        "artist": "Stray Kids",
-        "title": "This & That",
-        "plays": 1
-      },
-      {
-        "artist": "Provinz",
-        "title": "Großstadt",
-        "plays": 1
-      },
-      {
-        "artist": "Dua Lipa",
-        "title": "Physical",
-        "plays": 1
-      },
-      {
-        "artist": "Paul Kalkbrenner",
-        "title": "DREAMING ON",
-        "plays": 1
-      },
-      {
-        "artist": "Frans",
-        "title": "If I Were Sorry",
-        "plays": 1
-      },
-      {
-        "artist": "Roy Bianco & Die Abbrunzati Boys",
-        "title": "Bella Napoli",
-        "plays": 1
-      },
-      {
-        "artist": "Nina Chuba",
-        "title": "Mangos mit Chili",
-        "plays": 1
-      },
-      {
-        "artist": "Olivia Rodrigo & Chappell Roan",
-        "title": "expectations",
-        "plays": 1
-      },
-      {
-        "artist": "Nathan Evans & SAINT PHNX",
-        "title": "Angels' Share",
-        "plays": 1
-      },
-      {
-        "artist": "Imagine Dragons",
-        "title": "Natural",
-        "plays": 1
-      },
-      {
-        "artist": "Bow Anderson",
-        "title": "20s",
-        "plays": 1
-      },
-      {
-        "artist": "Katy Perry",
-        "title": "Bandaids",
-        "plays": 1
-      },
-      {
-        "artist": "Foo Fighters",
-        "title": "Rope",
-        "plays": 1
-      },
-      {
-        "artist": "Alexandra Stan",
-        "title": "Mr Saxobeat",
-        "plays": 1
-      },
-      {
-        "artist": "SIENNA SPIRO",
-        "title": "Material Lover",
-        "plays": 1
-      },
-      {
-        "artist": "Andreas Bourani",
-        "title": "Auf uns",
+        "artist": "Sam Smith",
+        "title": "My Guy",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Shakira & Burna Boy",
-      "title": "Dai Dai",
+      "artist": "Marit Larsen",
+      "title": "If A Song Could Get Me You",
       "plays": 1
     }
   }
