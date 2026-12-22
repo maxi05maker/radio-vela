@@ -2,8 +2,8 @@
   "2026-12-22 07:00": {
     "period_start": "2026-12-22T07:00:00+01:00",
     "period_end": "2026-12-23T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+    "total_entries": 30,
+    "music_entries": 26,
     "songs": [
       {
         "artist": "Jonathan Jeremiah & Till Bronner",
@@ -93,6 +93,46 @@
       {
         "artist": "Black Stone Cherry",
         "title": "Deep",
+        "plays": 1
+      },
+      {
+        "artist": "Lana Del Rey",
+        "title": "Happiness Is A Butterfly",
+        "plays": 1
+      },
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Manchild",
+        "plays": 1
+      },
+      {
+        "artist": "Alanis Morissette",
+        "title": "You Oughta Know",
+        "plays": 1
+      },
+      {
+        "artist": "Sido",
+        "title": "Versager",
+        "plays": 1
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "petal",
+        "plays": 1
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Malibu",
+        "plays": 1
+      },
+      {
+        "artist": "The Lumineers",
+        "title": "Ho Hey",
+        "plays": 1
+      },
+      {
+        "artist": "Paula Stellar",
+        "title": "Pretty Pretty Lies",
         "plays": 1
       }
     ],
