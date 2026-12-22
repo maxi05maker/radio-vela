@@ -1,159 +1,59 @@
 {
-  "2026-12-21 07:00": {
-    "period_start": "2026-12-21T07:00:00+01:00",
-    "period_end": "2026-12-22T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 29,
+  "2026-12-22 07:00": {
+    "period_start": "2026-12-22T07:00:00+01:00",
+    "period_end": "2026-12-23T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Marit Larsen",
-        "title": "If A Song Could Get Me You",
+        "artist": "Jonathan Jeremiah & Till Bronner",
+        "title": "We Come Alive",
         "plays": 1
       },
       {
-        "artist": "Black River Delta",
-        "title": "California Sun",
-        "plays": 1
-      },
-      {
-        "artist": "Jill Scott",
-        "title": "BPOTY (feat. Too $hort)",
-        "plays": 1
-      },
-      {
-        "artist": "Bryan Adams",
-        "title": "So Happy It Hurts",
-        "plays": 1
-      },
-      {
-        "artist": "Ray Dalton",
-        "title": "IN MY BONES",
-        "plays": 1
-      },
-      {
-        "artist": "AYLIVA feat. Mero",
-        "title": "Sie weiß",
-        "plays": 1
-      },
-      {
-        "artist": "Tove Lo",
-        "title": "I’m The Cake",
-        "plays": 1
-      },
-      {
-        "artist": "George Ezra",
-        "title": "Blame It On Me",
-        "plays": 1
-      },
-      {
-        "artist": "Nico Santos",
-        "title": "Rooftop",
+        "artist": "David Guetta, Alphaville & Ava Max",
+        "title": "Forever Young",
         "plays": 1
       },
       {
         "artist": "Sam Smith",
-        "title": "My Guy",
+        "title": "I'm Not Here To Make Friends",
         "plays": 1
       },
       {
-        "artist": "Tate McRae",
-        "title": "Just Keep Watching",
+        "artist": "Skepta",
+        "title": "Gas Me Up (Diligent)",
         "plays": 1
       },
       {
-        "artist": "Milky Chance & Jack Johnson",
-        "title": "Don't Let Me Down",
+        "artist": "Ed Sheeran",
+        "title": "Azizam",
         "plays": 1
       },
       {
-        "artist": "Kummer",
-        "title": "Es tut wieder weh",
+        "artist": "Kaleo",
+        "title": "Way Down We Go",
         "plays": 1
       },
       {
-        "artist": "Michael Patrick Kelly",
-        "title": "The One",
+        "artist": "Elton John, Britney Spears",
+        "title": "Hold Me Closer",
         "plays": 1
       },
       {
-        "artist": "Ke$ha",
-        "title": "TiK ToK",
+        "artist": "Tyla & Zara Larsson",
+        "title": "SHE DID IT AGAIN",
         "plays": 1
       },
       {
-        "artist": "P!nk",
-        "title": "Irrelevant",
-        "plays": 1
-      },
-      {
-        "artist": "THE SUBWAYS",
-        "title": "I Need To Feel You Closer",
-        "plays": 1
-      },
-      {
-        "artist": "Boy",
-        "title": "Little Numbers",
-        "plays": 1
-      },
-      {
-        "artist": "OneRepublic",
-        "title": "I Ain’t Worried",
-        "plays": 1
-      },
-      {
-        "artist": "Simon & Garfunkel",
-        "title": "Cecilia",
-        "plays": 1
-      },
-      {
-        "artist": "Silbermond",
-        "title": "Irgendwas Bleibt",
-        "plays": 1
-      },
-      {
-        "artist": "Tate McRae",
-        "title": "Revolving door",
-        "plays": 1
-      },
-      {
-        "artist": "The Arcs",
-        "title": "Eyez",
-        "plays": 1
-      },
-      {
-        "artist": "Diana Ross & Tame Impala",
-        "title": "Turn Up The Sunshine",
-        "plays": 1
-      },
-      {
-        "artist": "Clueso",
-        "title": "Deja-Vu",
-        "plays": 1
-      },
-      {
-        "artist": "Charlie Puth",
-        "title": "I Don’t Think That I Like Her",
-        "plays": 1
-      },
-      {
-        "artist": "Crawlers",
-        "title": "Come Over (Again)",
-        "plays": 1
-      },
-      {
-        "artist": "Portugal. The Man",
-        "title": "Tanana",
-        "plays": 1
-      },
-      {
-        "artist": "Trippie Redd, Don Toliver",
-        "title": "Ain't Safe",
+        "artist": "Takida",
+        "title": "In Spite of Everything",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Marit Larsen",
-      "title": "If A Song Could Get Me You",
+      "artist": "Jonathan Jeremiah & Till Bronner",
+      "title": "We Come Alive",
       "plays": 1
     }
   }
