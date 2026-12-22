@@ -2,8 +2,8 @@
   "2026-12-22 07:00": {
     "period_start": "2026-12-22T07:00:00+01:00",
     "period_end": "2026-12-23T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "Jonathan Jeremiah & Till Bronner",
@@ -48,6 +48,51 @@
       {
         "artist": "Takida",
         "title": "In Spite of Everything",
+        "plays": 1
+      },
+      {
+        "artist": "Jonas Brothers",
+        "title": "What a Man Gotta Do",
+        "plays": 1
+      },
+      {
+        "artist": "Usher",
+        "title": "GLU",
+        "plays": 1
+      },
+      {
+        "artist": "benny blanco, Selena Gomez, Becky G",
+        "title": "Te Olvido (La La)",
+        "plays": 1
+      },
+      {
+        "artist": "A1 x J1 & Tion Wayne",
+        "title": "Night Away (Dance)",
+        "plays": 1
+      },
+      {
+        "artist": "Dry Cleaning",
+        "title": "Gary Ashby",
+        "plays": 1
+      },
+      {
+        "artist": "Tom Gregory & VIZE",
+        "title": "Make It Right",
+        "plays": 1
+      },
+      {
+        "artist": "Saweetie",
+        "title": "Best Friend (feat. Doja Cat)",
+        "plays": 1
+      },
+      {
+        "artist": "Gestört Aber GeiL x SkinnyJewlz",
+        "title": "Wenn du da bist",
+        "plays": 1
+      },
+      {
+        "artist": "Black Stone Cherry",
+        "title": "Deep",
         "plays": 1
       }
     ],
