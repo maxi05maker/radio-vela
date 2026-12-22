@@ -2,8 +2,8 @@
   "2026-12-21 07:00": {
     "period_start": "2026-12-21T07:00:00+01:00",
     "period_end": "2026-12-22T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 20,
+    "total_entries": 30,
+    "music_entries": 29,
     "songs": [
       {
         "artist": "Marit Larsen",
@@ -103,6 +103,51 @@
       {
         "artist": "Simon & Garfunkel",
         "title": "Cecilia",
+        "plays": 1
+      },
+      {
+        "artist": "Silbermond",
+        "title": "Irgendwas Bleibt",
+        "plays": 1
+      },
+      {
+        "artist": "Tate McRae",
+        "title": "Revolving door",
+        "plays": 1
+      },
+      {
+        "artist": "The Arcs",
+        "title": "Eyez",
+        "plays": 1
+      },
+      {
+        "artist": "Diana Ross & Tame Impala",
+        "title": "Turn Up The Sunshine",
+        "plays": 1
+      },
+      {
+        "artist": "Clueso",
+        "title": "Deja-Vu",
+        "plays": 1
+      },
+      {
+        "artist": "Charlie Puth",
+        "title": "I Don’t Think That I Like Her",
+        "plays": 1
+      },
+      {
+        "artist": "Crawlers",
+        "title": "Come Over (Again)",
+        "plays": 1
+      },
+      {
+        "artist": "Portugal. The Man",
+        "title": "Tanana",
+        "plays": 1
+      },
+      {
+        "artist": "Trippie Redd, Don Toliver",
+        "title": "Ain't Safe",
         "plays": 1
       }
     ],
