@@ -2,8 +2,8 @@
   "2026-12-23 07:00": {
     "period_start": "2026-12-23T07:00:00+01:00",
     "period_end": "2026-12-24T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 28,
     "songs": [
       {
         "artist": "Harry Styles",
@@ -98,6 +98,51 @@
       {
         "artist": "Von Wegen Lisbeth",
         "title": "Meine Kneipe",
+        "plays": 1
+      },
+      {
+        "artist": "Oimara, Melissa Naschenweng",
+        "title": "Koa Bergbauernbua",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta, Alphaville & Ava Max",
+        "title": "Forever Young",
+        "plays": 1
+      },
+      {
+        "artist": "Blond",
+        "title": "Mein Boy",
+        "plays": 1
+      },
+      {
+        "artist": "Shirin David",
+        "title": "Lächel Doch Mal",
+        "plays": 1
+      },
+      {
+        "artist": "TEMPERS",
+        "title": "Who Says",
+        "plays": 1
+      },
+      {
+        "artist": "The FAIM",
+        "title": "Summer Is a Curse",
+        "plays": 1
+      },
+      {
+        "artist": "Robin Schulz feat. Alida",
+        "title": "In Your Eyes",
+        "plays": 1
+      },
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "plays": 1
+      },
+      {
+        "artist": "Rammstein",
+        "title": "Pussy",
         "plays": 1
       }
     ],
