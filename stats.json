@@ -2,8 +2,8 @@
   "2026-12-22 07:00": {
     "period_start": "2026-12-22T07:00:00+01:00",
     "period_end": "2026-12-23T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 26,
+    "total_entries": 40,
+    "music_entries": 35,
     "songs": [
       {
         "artist": "Jonathan Jeremiah & Till Bronner",
@@ -133,6 +133,51 @@
       {
         "artist": "Paula Stellar",
         "title": "Pretty Pretty Lies",
+        "plays": 1
+      },
+      {
+        "artist": "M.I.A.",
+        "title": "Beep",
+        "plays": 1
+      },
+      {
+        "artist": "Kelvin Jones",
+        "title": "Cry A Little Less",
+        "plays": 1
+      },
+      {
+        "artist": "PinkPantheress",
+        "title": "Tonight",
+        "plays": 1
+      },
+      {
+        "artist": "Joji",
+        "title": "Love Me Better",
+        "plays": 1
+      },
+      {
+        "artist": "Mabel",
+        "title": "Don't Call Me Up",
+        "plays": 1
+      },
+      {
+        "artist": "Muse",
+        "title": "You Make Me Feel Like It’s Halloween",
+        "plays": 1
+      },
+      {
+        "artist": "Shawn Mendes",
+        "title": "Heart Of Gold",
+        "plays": 1
+      },
+      {
+        "artist": "Alesso & Katy Perry",
+        "title": "When I'm Gone",
+        "plays": 1
+      },
+      {
+        "artist": "Oasis",
+        "title": "Don't Look Back In Anger",
         "plays": 1
       }
     ],
