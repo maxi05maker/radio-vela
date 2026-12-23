@@ -1,189 +1,59 @@
 {
-  "2026-12-22 07:00": {
-    "period_start": "2026-12-22T07:00:00+01:00",
-    "period_end": "2026-12-23T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 35,
+  "2026-12-23 07:00": {
+    "period_start": "2026-12-23T07:00:00+01:00",
+    "period_end": "2026-12-24T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Jonathan Jeremiah & Till Bronner",
-        "title": "We Come Alive",
+        "artist": "Harry Styles",
+        "title": "As It Was",
         "plays": 1
       },
       {
-        "artist": "David Guetta, Alphaville & Ava Max",
-        "title": "Forever Young",
+        "artist": "George Ezra",
+        "title": "Anyone For You",
         "plays": 1
       },
       {
-        "artist": "Sam Smith",
-        "title": "I'm Not Here To Make Friends",
+        "artist": "Nickelback",
+        "title": "Photograph",
         "plays": 1
       },
       {
-        "artist": "Skepta",
-        "title": "Gas Me Up (Diligent)",
+        "artist": "Paul Kalkbrenner",
+        "title": "DREAMING ON",
         "plays": 1
       },
       {
-        "artist": "Ed Sheeran",
-        "title": "Azizam",
+        "artist": "The Avener",
+        "title": "Fade Out Lines",
         "plays": 1
       },
       {
-        "artist": "Kaleo",
-        "title": "Way Down We Go",
+        "artist": "LINKIN PARK & Kiiara",
+        "title": "Heavy",
         "plays": 1
       },
       {
-        "artist": "Elton John, Britney Spears",
-        "title": "Hold Me Closer",
+        "artist": "Katy Perry",
+        "title": "Bandaids",
         "plays": 1
       },
       {
-        "artist": "Tyla & Zara Larsson",
-        "title": "SHE DID IT AGAIN",
+        "artist": "Olly Murs",
+        "title": "Marry Me",
         "plays": 1
       },
       {
-        "artist": "Takida",
-        "title": "In Spite of Everything",
-        "plays": 1
-      },
-      {
-        "artist": "Jonas Brothers",
-        "title": "What a Man Gotta Do",
-        "plays": 1
-      },
-      {
-        "artist": "Usher",
-        "title": "GLU",
-        "plays": 1
-      },
-      {
-        "artist": "benny blanco, Selena Gomez, Becky G",
-        "title": "Te Olvido (La La)",
-        "plays": 1
-      },
-      {
-        "artist": "A1 x J1 & Tion Wayne",
-        "title": "Night Away (Dance)",
-        "plays": 1
-      },
-      {
-        "artist": "Dry Cleaning",
-        "title": "Gary Ashby",
-        "plays": 1
-      },
-      {
-        "artist": "Tom Gregory & VIZE",
-        "title": "Make It Right",
-        "plays": 1
-      },
-      {
-        "artist": "Saweetie",
-        "title": "Best Friend (feat. Doja Cat)",
-        "plays": 1
-      },
-      {
-        "artist": "Gestört Aber GeiL x SkinnyJewlz",
-        "title": "Wenn du da bist",
-        "plays": 1
-      },
-      {
-        "artist": "Black Stone Cherry",
-        "title": "Deep",
-        "plays": 1
-      },
-      {
-        "artist": "Lana Del Rey",
-        "title": "Happiness Is A Butterfly",
-        "plays": 1
-      },
-      {
-        "artist": "Sabrina Carpenter",
-        "title": "Manchild",
-        "plays": 1
-      },
-      {
-        "artist": "Alanis Morissette",
-        "title": "You Oughta Know",
-        "plays": 1
-      },
-      {
-        "artist": "Sido",
-        "title": "Versager",
-        "plays": 1
-      },
-      {
-        "artist": "Ariana Grande",
-        "title": "petal",
-        "plays": 1
-      },
-      {
-        "artist": "Miley Cyrus",
-        "title": "Malibu",
-        "plays": 1
-      },
-      {
-        "artist": "The Lumineers",
-        "title": "Ho Hey",
-        "plays": 1
-      },
-      {
-        "artist": "Paula Stellar",
-        "title": "Pretty Pretty Lies",
-        "plays": 1
-      },
-      {
-        "artist": "M.I.A.",
-        "title": "Beep",
-        "plays": 1
-      },
-      {
-        "artist": "Kelvin Jones",
-        "title": "Cry A Little Less",
-        "plays": 1
-      },
-      {
-        "artist": "PinkPantheress",
-        "title": "Tonight",
-        "plays": 1
-      },
-      {
-        "artist": "Joji",
-        "title": "Love Me Better",
-        "plays": 1
-      },
-      {
-        "artist": "Mabel",
-        "title": "Don't Call Me Up",
-        "plays": 1
-      },
-      {
-        "artist": "Muse",
-        "title": "You Make Me Feel Like It’s Halloween",
-        "plays": 1
-      },
-      {
-        "artist": "Shawn Mendes",
-        "title": "Heart Of Gold",
-        "plays": 1
-      },
-      {
-        "artist": "Alesso & Katy Perry",
-        "title": "When I'm Gone",
-        "plays": 1
-      },
-      {
-        "artist": "Oasis",
-        "title": "Don't Look Back In Anger",
+        "artist": "LEA",
+        "title": "Immer wenn wir uns sehn",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Jonathan Jeremiah & Till Bronner",
-      "title": "We Come Alive",
+      "artist": "Harry Styles",
+      "title": "As It Was",
       "plays": 1
     }
   }
