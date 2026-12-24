@@ -2,8 +2,8 @@
   "2026-12-23 07:00": {
     "period_start": "2026-12-23T07:00:00+01:00",
     "period_end": "2026-12-24T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 28,
+    "total_entries": 40,
+    "music_entries": 38,
     "songs": [
       {
         "artist": "Harry Styles",
@@ -143,6 +143,56 @@
       {
         "artist": "Rammstein",
         "title": "Pussy",
+        "plays": 1
+      },
+      {
+        "artist": "Anne-Marie",
+        "title": "Ciao Adios",
+        "plays": 1
+      },
+      {
+        "artist": "Imagine Dragons",
+        "title": "Sharks",
+        "plays": 1
+      },
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Material Lover",
+        "plays": 1
+      },
+      {
+        "artist": "Rico Nasty",
+        "title": "Skull Flower",
+        "plays": 1
+      },
+      {
+        "artist": "Sophie Ellis-Bextor",
+        "title": "Lost in the Sunshine",
+        "plays": 1
+      },
+      {
+        "artist": "Greta Van Fleet",
+        "title": "Heya",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "Love My Life",
+        "plays": 1
+      },
+      {
+        "artist": "Adele",
+        "title": "Set Fire to the Rain",
+        "plays": 1
+      },
+      {
+        "artist": "Radio Karen",
+        "title": "Die Beste Musik Nonstop",
+        "plays": 1
+      },
+      {
+        "artist": "The Killers",
+        "title": "Bright lights",
         "plays": 1
       }
     ],
