@@ -2,8 +2,8 @@
   "2026-12-24 07:00": {
     "period_start": "2026-12-24T07:00:00+01:00",
     "period_end": "2026-12-25T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Kelly Clarkson",
@@ -53,6 +53,51 @@
       {
         "artist": "Ziggy in tha House",
         "title": "It's Raining",
+        "plays": 1
+      },
+      {
+        "artist": "Noel Gallagher's High Flying Birds",
+        "title": "Pretty boy",
+        "plays": 1
+      },
+      {
+        "artist": "Tori Amos",
+        "title": "Song of Sorrow",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta, Alphaville & Ava Max",
+        "title": "Forever Young",
+        "plays": 1
+      },
+      {
+        "artist": "Ellie Goulding",
+        "title": "Something In The Way You Move",
+        "plays": 1
+      },
+      {
+        "artist": "BabyJoy",
+        "title": "Ophelia",
+        "plays": 1
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Friend Of Mine (from the Smurfs Movie Soundtrack)",
+        "plays": 1
+      },
+      {
+        "artist": "3 Doors Down",
+        "title": "It's Not My Time",
+        "plays": 1
+      },
+      {
+        "artist": "P!nk",
+        "title": "TRUSTFALL",
+        "plays": 1
+      },
+      {
+        "artist": "Jonathan Jeremiah & Till Bronner",
+        "title": "We Come Alive",
         "plays": 1
       }
     ],
