@@ -2,8 +2,8 @@
   "2026-12-24 07:00": {
     "period_start": "2026-12-24T07:00:00+01:00",
     "period_end": "2026-12-25T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 29,
     "songs": [
       {
         "artist": "Kelly Clarkson",
@@ -98,6 +98,56 @@
       {
         "artist": "Jonathan Jeremiah & Till Bronner",
         "title": "We Come Alive",
+        "plays": 1
+      },
+      {
+        "artist": "Razorlight",
+        "title": "You Are Entering The Human Heart",
+        "plays": 1
+      },
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "plays": 1
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Love On The Brain",
+        "plays": 1
+      },
+      {
+        "artist": "Leony",
+        "title": "Faded Love",
+        "plays": 1
+      },
+      {
+        "artist": "SOEN",
+        "title": "Draconian",
+        "plays": 1
+      },
+      {
+        "artist": "Blond",
+        "title": "Es könnte grad nicht schöner sein",
+        "plays": 1
+      },
+      {
+        "artist": "Shakira & Burna Boy",
+        "title": "Dai Dai",
+        "plays": 1
+      },
+      {
+        "artist": "Adel Tawil",
+        "title": "Lieder",
+        "plays": 1
+      },
+      {
+        "artist": "The Darkness",
+        "title": "The Longest Kiss",
+        "plays": 1
+      },
+      {
+        "artist": "Ashnikko",
+        "title": "Worms",
         "plays": 1
       }
     ],
