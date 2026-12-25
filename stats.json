@@ -2,8 +2,8 @@
   "2026-12-25 07:00": {
     "period_start": "2026-12-25T07:00:00+01:00",
     "period_end": "2026-12-26T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Lady Gaga",
@@ -48,6 +48,56 @@
       {
         "artist": "The Weeknd",
         "title": "Take My Breath",
+        "plays": 1
+      },
+      {
+        "artist": "Stray Kids",
+        "title": "RUN IT",
+        "plays": 1
+      },
+      {
+        "artist": "Paramore",
+        "title": "This is why",
+        "plays": 1
+      },
+      {
+        "artist": "Felix Jaehn, The Stickmen Project, Calum Scott",
+        "title": "Rain In Ibiza",
+        "plays": 1
+      },
+      {
+        "artist": "Lune",
+        "title": "Mann im Haus",
+        "plays": 1
+      },
+      {
+        "artist": "Keith Richards",
+        "title": "Crosseyed Heart",
+        "plays": 1
+      },
+      {
+        "artist": "Tove Lo",
+        "title": "I’m The Cake",
+        "plays": 1
+      },
+      {
+        "artist": "The Weeknd",
+        "title": "Starboy (feat. Daft Punk)",
+        "plays": 1
+      },
+      {
+        "artist": "Rag'n'Bone Man",
+        "title": "Human",
+        "plays": 1
+      },
+      {
+        "artist": "J Balvin",
+        "title": "Rio",
+        "plays": 1
+      },
+      {
+        "artist": "Shawn Mendes",
+        "title": "Stitches",
         "plays": 1
       }
     ],
