@@ -12178,5 +12178,65 @@
     "played_at": "2026-12-25 00:58:23 +0100",
     "title": "Danceteria",
     "artist": "Madonna"
+  },
+  {
+    "key": "2026-12-25 06:15:21 +0100|Maschin|Bilderbuch",
+    "played_at": "2026-12-25 06:15:21 +0100",
+    "title": "Maschin",
+    "artist": "Bilderbuch"
+  },
+  {
+    "key": "2026-12-25 06:18:50 +0100|Love Me Better|Joji",
+    "played_at": "2026-12-25 06:18:50 +0100",
+    "title": "Love Me Better",
+    "artist": "Joji"
+  },
+  {
+    "key": "2026-12-25 06:20:42 +0100|Fall Und Landung|Die P",
+    "played_at": "2026-12-25 06:20:42 +0100",
+    "title": "Fall Und Landung",
+    "artist": "Die P"
+  },
+  {
+    "key": "2026-12-25 06:23:26 +0100|One Of Us|Ava Max",
+    "played_at": "2026-12-25 06:23:26 +0100",
+    "title": "One Of Us",
+    "artist": "Ava Max"
+  },
+  {
+    "key": "2026-12-25 06:26:21 +0100|Can You Feel It|Floodlights",
+    "played_at": "2026-12-25 06:26:21 +0100",
+    "title": "Can You Feel It",
+    "artist": "Floodlights"
+  },
+  {
+    "key": "2026-12-25 06:30:16 +0100|Riptide|Vance Joy",
+    "played_at": "2026-12-25 06:30:16 +0100",
+    "title": "Riptide",
+    "artist": "Vance Joy"
+  },
+  {
+    "key": "2026-12-25 06:33:35 +0100|Last Friday Night (T.G.I.F.)|Katy Perry",
+    "played_at": "2026-12-25 06:33:35 +0100",
+    "title": "Last Friday Night (T.G.I.F.)",
+    "artist": "Katy Perry"
+  },
+  {
+    "key": "2026-12-25 06:37:26 +0100|Lose Control|Teddy Swims",
+    "played_at": "2026-12-25 06:37:26 +0100",
+    "title": "Lose Control",
+    "artist": "Teddy Swims"
+  },
+  {
+    "key": "2026-12-25 06:40:54 +0100|Abendrot|Mono Inc.",
+    "played_at": "2026-12-25 06:40:54 +0100",
+    "title": "Abendrot",
+    "artist": "Mono Inc."
+  },
+  {
+    "key": "2026-12-25 06:44:20 +0100|VIBE|TAEYANG, Jimin",
+    "played_at": "2026-12-25 06:44:20 +0100",
+    "title": "VIBE",
+    "artist": "TAEYANG, Jimin"
   }
 ]

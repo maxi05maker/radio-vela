@@ -2,8 +2,8 @@
   "2026-12-24 07:00": {
     "period_start": "2026-12-24T07:00:00+01:00",
     "period_end": "2026-12-25T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 39,
+    "total_entries": 50,
+    "music_entries": 49,
     "songs": [
       {
         "artist": "Kelly Clarkson",
@@ -198,6 +198,56 @@
       {
         "artist": "Madonna",
         "title": "Danceteria",
+        "plays": 1
+      },
+      {
+        "artist": "Bilderbuch",
+        "title": "Maschin",
+        "plays": 1
+      },
+      {
+        "artist": "Joji",
+        "title": "Love Me Better",
+        "plays": 1
+      },
+      {
+        "artist": "Die P",
+        "title": "Fall Und Landung",
+        "plays": 1
+      },
+      {
+        "artist": "Ava Max",
+        "title": "One Of Us",
+        "plays": 1
+      },
+      {
+        "artist": "Floodlights",
+        "title": "Can You Feel It",
+        "plays": 1
+      },
+      {
+        "artist": "Vance Joy",
+        "title": "Riptide",
+        "plays": 1
+      },
+      {
+        "artist": "Katy Perry",
+        "title": "Last Friday Night (T.G.I.F.)",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
+        "plays": 1
+      },
+      {
+        "artist": "Mono Inc.",
+        "title": "Abendrot",
+        "plays": 1
+      },
+      {
+        "artist": "TAEYANG, Jimin",
+        "title": "VIBE",
         "plays": 1
       }
     ],
