@@ -2,8 +2,8 @@
   "2026-12-25 07:00": {
     "period_start": "2026-12-25T07:00:00+01:00",
     "period_end": "2026-12-26T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 28,
     "songs": [
       {
         "artist": "Lady Gaga",
@@ -98,6 +98,51 @@
       {
         "artist": "Shawn Mendes",
         "title": "Stitches",
+        "plays": 1
+      },
+      {
+        "artist": "Damiano David, Tyla, Nile Rodgers",
+        "title": "Talk to Me (feat. Tyla, Nile Rodgers)",
+        "plays": 1
+      },
+      {
+        "artist": "Bryan Adams",
+        "title": "So Happy It Hurts",
+        "plays": 1
+      },
+      {
+        "artist": "DJ Snake & J. Balvin Feat. Tyga",
+        "title": "Loco Contigo",
+        "plays": 1
+      },
+      {
+        "artist": "slowthai",
+        "title": "Mazza (feat. A$AP Rocky)",
+        "plays": 1
+      },
+      {
+        "artist": "Purple Disco Machine feat. Retrosonix",
+        "title": "Ghost Town",
+        "plays": 1
+      },
+      {
+        "artist": "George Ezra",
+        "title": "Blame It On Me",
+        "plays": 1
+      },
+      {
+        "artist": "twocolors",
+        "title": "Bloodstream",
+        "plays": 1
+      },
+      {
+        "artist": "Erykah Badu & The Alchemist",
+        "title": "Witch Doctor",
+        "plays": 1
+      },
+      {
+        "artist": "I Prevail",
+        "title": "Bad Things",
         "plays": 1
       }
     ],
