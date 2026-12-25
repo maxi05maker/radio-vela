@@ -1,259 +1,59 @@
 {
-  "2026-12-24 07:00": {
-    "period_start": "2026-12-24T07:00:00+01:00",
-    "period_end": "2026-12-25T07:00:00+01:00",
-    "total_entries": 50,
-    "music_entries": 49,
+  "2026-12-25 07:00": {
+    "period_start": "2026-12-25T07:00:00+01:00",
+    "period_end": "2026-12-26T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Kelly Clarkson",
-        "title": "Underneath the Tree",
+        "artist": "Lady Gaga",
+        "title": "The Dead Dance",
         "plays": 1
       },
       {
-        "artist": "Soulja Boy",
-        "title": "Metaverse",
+        "artist": "Madeline Juno",
+        "title": "Lass mich los",
         "plays": 1
       },
       {
-        "artist": "BLACKPINK",
-        "title": "GO",
+        "artist": "Provinz",
+        "title": "Großstadt",
         "plays": 1
       },
       {
-        "artist": "Demi Lovato",
-        "title": "29",
+        "artist": "Stray Kids",
+        "title": "This & That",
         "plays": 1
       },
       {
-        "artist": "Silbermond",
-        "title": "Leichtes Gepäck",
+        "artist": "Tinashe",
+        "title": "Needs",
         "plays": 1
       },
       {
-        "artist": "Nina Chuba",
-        "title": "Unsicher",
+        "artist": "Lil Tjay",
+        "title": "In My Head",
         "plays": 1
       },
       {
-        "artist": "Kamrad",
-        "title": "Be Mine",
+        "artist": "Electric Callboy",
+        "title": "Let The Good Times Roll (feat. The Offspring)",
         "plays": 1
       },
       {
-        "artist": "AYLIVA",
-        "title": "AYLIVA - Was mir gefällt (prod. by Frio & Kyree)",
+        "artist": "Söhne Mannheims",
+        "title": "Das hat die Welt noch nicht gesehen",
         "plays": 1
       },
       {
-        "artist": "Myle",
-        "title": "Hold Me",
-        "plays": 1
-      },
-      {
-        "artist": "Ziggy in tha House",
-        "title": "It's Raining",
-        "plays": 1
-      },
-      {
-        "artist": "Noel Gallagher's High Flying Birds",
-        "title": "Pretty boy",
-        "plays": 1
-      },
-      {
-        "artist": "Tori Amos",
-        "title": "Song of Sorrow",
-        "plays": 1
-      },
-      {
-        "artist": "David Guetta, Alphaville & Ava Max",
-        "title": "Forever Young",
-        "plays": 1
-      },
-      {
-        "artist": "Ellie Goulding",
-        "title": "Something In The Way You Move",
-        "plays": 1
-      },
-      {
-        "artist": "BabyJoy",
-        "title": "Ophelia",
-        "plays": 1
-      },
-      {
-        "artist": "Rihanna",
-        "title": "Friend Of Mine (from the Smurfs Movie Soundtrack)",
-        "plays": 1
-      },
-      {
-        "artist": "3 Doors Down",
-        "title": "It's Not My Time",
-        "plays": 1
-      },
-      {
-        "artist": "P!nk",
-        "title": "TRUSTFALL",
-        "plays": 1
-      },
-      {
-        "artist": "Jonathan Jeremiah & Till Bronner",
-        "title": "We Come Alive",
-        "plays": 1
-      },
-      {
-        "artist": "Razorlight",
-        "title": "You Are Entering The Human Heart",
-        "plays": 1
-      },
-      {
-        "artist": "Ashe",
-        "title": "Stop The Wedding!",
-        "plays": 1
-      },
-      {
-        "artist": "Rihanna",
-        "title": "Love On The Brain",
-        "plays": 1
-      },
-      {
-        "artist": "Leony",
-        "title": "Faded Love",
-        "plays": 1
-      },
-      {
-        "artist": "SOEN",
-        "title": "Draconian",
-        "plays": 1
-      },
-      {
-        "artist": "Blond",
-        "title": "Es könnte grad nicht schöner sein",
-        "plays": 1
-      },
-      {
-        "artist": "Shakira & Burna Boy",
-        "title": "Dai Dai",
-        "plays": 1
-      },
-      {
-        "artist": "Adel Tawil",
-        "title": "Lieder",
-        "plays": 1
-      },
-      {
-        "artist": "The Darkness",
-        "title": "The Longest Kiss",
-        "plays": 1
-      },
-      {
-        "artist": "Ashnikko",
-        "title": "Worms",
-        "plays": 1
-      },
-      {
-        "artist": "Joshy",
-        "title": "MiTTeNDRiN",
-        "plays": 1
-      },
-      {
-        "artist": "Olly Murs feat. Rizzle Kicks",
-        "title": "Heart Skips A Beat",
-        "plays": 1
-      },
-      {
-        "artist": "No Angels",
-        "title": "When the Angels Sing",
-        "plays": 1
-      },
-      {
-        "artist": "benny blanco, Selena Gomez, Becky G",
-        "title": "Te Olvido (La La)",
-        "plays": 1
-      },
-      {
-        "artist": "Sia",
-        "title": "Santa's Coming For Us",
-        "plays": 1
-      },
-      {
-        "artist": "Coldplay",
-        "title": "Fix You",
-        "plays": 1
-      },
-      {
-        "artist": "Shirin David",
-        "title": "küss mich doch",
-        "plays": 1
-      },
-      {
-        "artist": "Rita Ora",
-        "title": "Let You Love Me",
-        "plays": 1
-      },
-      {
-        "artist": "Dennis Lloyd",
-        "title": "Nevermind",
-        "plays": 1
-      },
-      {
-        "artist": "Madonna",
-        "title": "Danceteria",
-        "plays": 1
-      },
-      {
-        "artist": "Bilderbuch",
-        "title": "Maschin",
-        "plays": 1
-      },
-      {
-        "artist": "Joji",
-        "title": "Love Me Better",
-        "plays": 1
-      },
-      {
-        "artist": "Die P",
-        "title": "Fall Und Landung",
-        "plays": 1
-      },
-      {
-        "artist": "Ava Max",
-        "title": "One Of Us",
-        "plays": 1
-      },
-      {
-        "artist": "Floodlights",
-        "title": "Can You Feel It",
-        "plays": 1
-      },
-      {
-        "artist": "Vance Joy",
-        "title": "Riptide",
-        "plays": 1
-      },
-      {
-        "artist": "Katy Perry",
-        "title": "Last Friday Night (T.G.I.F.)",
-        "plays": 1
-      },
-      {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
-        "plays": 1
-      },
-      {
-        "artist": "Mono Inc.",
-        "title": "Abendrot",
-        "plays": 1
-      },
-      {
-        "artist": "TAEYANG, Jimin",
-        "title": "VIBE",
+        "artist": "The Weeknd",
+        "title": "Take My Breath",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Kelly Clarkson",
-      "title": "Underneath the Tree",
+      "artist": "Lady Gaga",
+      "title": "The Dead Dance",
       "plays": 1
     }
   }
