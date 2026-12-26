@@ -1,199 +1,64 @@
 {
-  "2026-12-25 07:00": {
-    "period_start": "2026-12-25T07:00:00+01:00",
-    "period_end": "2026-12-26T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 37,
+  "2026-12-26 07:00": {
+    "period_start": "2026-12-26T07:00:00+01:00",
+    "period_end": "2026-12-27T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Lady Gaga",
-        "title": "The Dead Dance",
+        "artist": "Ethel Cain",
+        "title": "American Teenager",
         "plays": 1
       },
       {
-        "artist": "Madeline Juno",
-        "title": "Lass mich los",
+        "artist": "The Avener",
+        "title": "Fade Out Lines",
         "plays": 1
       },
       {
-        "artist": "Provinz",
-        "title": "Großstadt",
+        "artist": "Lana Del Rey",
+        "title": "White Feather Hawk Tail Deer Hunter",
         "plays": 1
       },
       {
-        "artist": "Stray Kids",
-        "title": "This & That",
+        "artist": "The xx",
+        "title": "Islands",
         "plays": 1
       },
       {
-        "artist": "Tinashe",
-        "title": "Needs",
-        "plays": 1
-      },
-      {
-        "artist": "Lil Tjay",
-        "title": "In My Head",
-        "plays": 1
-      },
-      {
-        "artist": "Electric Callboy",
-        "title": "Let The Good Times Roll (feat. The Offspring)",
-        "plays": 1
-      },
-      {
-        "artist": "Söhne Mannheims",
-        "title": "Das hat die Welt noch nicht gesehen",
-        "plays": 1
-      },
-      {
-        "artist": "The Weeknd",
-        "title": "Take My Breath",
-        "plays": 1
-      },
-      {
-        "artist": "Stray Kids",
-        "title": "RUN IT",
-        "plays": 1
-      },
-      {
-        "artist": "Paramore",
-        "title": "This is why",
-        "plays": 1
-      },
-      {
-        "artist": "Felix Jaehn, The Stickmen Project, Calum Scott",
-        "title": "Rain In Ibiza",
-        "plays": 1
-      },
-      {
-        "artist": "Lune",
-        "title": "Mann im Haus",
-        "plays": 1
-      },
-      {
-        "artist": "Keith Richards",
-        "title": "Crosseyed Heart",
-        "plays": 1
-      },
-      {
-        "artist": "Tove Lo",
-        "title": "I’m The Cake",
-        "plays": 1
-      },
-      {
-        "artist": "The Weeknd",
-        "title": "Starboy (feat. Daft Punk)",
-        "plays": 1
-      },
-      {
-        "artist": "Rag'n'Bone Man",
-        "title": "Human",
-        "plays": 1
-      },
-      {
-        "artist": "J Balvin",
-        "title": "Rio",
+        "artist": "Benson Boone",
+        "title": "Slow It Down",
         "plays": 1
       },
       {
         "artist": "Shawn Mendes",
-        "title": "Stitches",
+        "title": "Treat You Better",
         "plays": 1
       },
       {
-        "artist": "Damiano David, Tyla, Nile Rodgers",
-        "title": "Talk to Me (feat. Tyla, Nile Rodgers)",
+        "artist": "FLO",
+        "title": "Leak It",
         "plays": 1
       },
       {
-        "artist": "Bryan Adams",
-        "title": "So Happy It Hurts",
+        "artist": "Olly Murs",
+        "title": "Marry Me",
         "plays": 1
       },
       {
-        "artist": "DJ Snake & J. Balvin Feat. Tyga",
-        "title": "Loco Contigo",
+        "artist": "Foo Fighters",
+        "title": "Medicine At Midnight",
         "plays": 1
       },
       {
-        "artist": "slowthai",
-        "title": "Mazza (feat. A$AP Rocky)",
-        "plays": 1
-      },
-      {
-        "artist": "Purple Disco Machine feat. Retrosonix",
-        "title": "Ghost Town",
-        "plays": 1
-      },
-      {
-        "artist": "George Ezra",
-        "title": "Blame It On Me",
-        "plays": 1
-      },
-      {
-        "artist": "twocolors",
-        "title": "Bloodstream",
-        "plays": 1
-      },
-      {
-        "artist": "Erykah Badu & The Alchemist",
-        "title": "Witch Doctor",
-        "plays": 1
-      },
-      {
-        "artist": "I Prevail",
-        "title": "Bad Things",
-        "plays": 1
-      },
-      {
-        "artist": "Imagine Dragons",
-        "title": "On Top Of The World",
-        "plays": 1
-      },
-      {
-        "artist": "Roy Bianco & Die Abbrunzati Boys",
-        "title": "Bella Napoli",
-        "plays": 1
-      },
-      {
-        "artist": "Olivia Rodrigo",
-        "title": "Good 4 You",
-        "plays": 1
-      },
-      {
-        "artist": "Zartmann",
-        "title": "Weißt du überhaupt noch wer ich bin?",
-        "plays": 1
-      },
-      {
-        "artist": "Alesso & Katy Perry",
-        "title": "When I'm Gone",
-        "plays": 1
-      },
-      {
-        "artist": "Gorillaz",
-        "title": "Baby Queen",
-        "plays": 1
-      },
-      {
-        "artist": "Teddy Swims",
-        "title": "Mr. Know It All",
-        "plays": 1
-      },
-      {
-        "artist": "Cardi B",
-        "title": "Hot Shit feat. Kanye West & Lil Durk",
-        "plays": 1
-      },
-      {
-        "artist": "Tim Bendzko",
-        "title": "Alleine In Paris",
+        "artist": "Lola Young",
+        "title": "One Thing",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Lady Gaga",
-      "title": "The Dead Dance",
+      "artist": "Ethel Cain",
+      "title": "American Teenager",
       "plays": 1
     }
   }
