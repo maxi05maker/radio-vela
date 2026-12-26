@@ -2,8 +2,8 @@
   "2026-12-26 07:00": {
     "period_start": "2026-12-26T07:00:00+01:00",
     "period_end": "2026-12-27T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 29,
+    "total_entries": 40,
+    "music_entries": 38,
     "songs": [
       {
         "artist": "Ethel Cain",
@@ -148,6 +148,51 @@
       {
         "artist": "Takida",
         "title": "In Spite of Everything",
+        "plays": 1
+      },
+      {
+        "artist": "LEA & Casper",
+        "title": "Schwarz",
+        "plays": 1
+      },
+      {
+        "artist": "Damiano David",
+        "title": "Voices",
+        "plays": 1
+      },
+      {
+        "artist": "Freya Ridings",
+        "title": "Castles",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
+        "plays": 1
+      },
+      {
+        "artist": "Lena",
+        "title": "Wild & Free",
+        "plays": 1
+      },
+      {
+        "artist": "Blues Pills",
+        "title": "Bad Choices",
+        "plays": 1
+      },
+      {
+        "artist": "Lady Shocker",
+        "title": "Old Me",
+        "plays": 1
+      },
+      {
+        "artist": "Coldplay X BTS",
+        "title": "My Universe",
+        "plays": 1
+      },
+      {
+        "artist": "Tori Amos",
+        "title": "Song of Sorrow",
         "plays": 1
       }
     ],

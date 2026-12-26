@@ -12658,5 +12658,65 @@
     "played_at": "2026-12-26 20:42:08 +0100",
     "title": "In Spite of Everything",
     "artist": "Takida"
+  },
+  {
+    "key": "2026-12-26 23:31:43 +0100|Schwarz|LEA & Casper",
+    "played_at": "2026-12-26 23:31:43 +0100",
+    "title": "Schwarz",
+    "artist": "LEA & Casper"
+  },
+  {
+    "key": "2026-12-26 23:34:18 +0100|Voices|Damiano David",
+    "played_at": "2026-12-26 23:34:18 +0100",
+    "title": "Voices",
+    "artist": "Damiano David"
+  },
+  {
+    "key": "2026-12-26 23:37:48 +0100|Castles|Freya Ridings",
+    "played_at": "2026-12-26 23:37:48 +0100",
+    "title": "Castles",
+    "artist": "Freya Ridings"
+  },
+  {
+    "key": "2026-12-26 23:41:20 +0100|Lose Control|Teddy Swims",
+    "played_at": "2026-12-26 23:41:20 +0100",
+    "title": "Lose Control",
+    "artist": "Teddy Swims"
+  },
+  {
+    "key": "2026-12-26 23:44:49 +0100|Wild & Free|Lena",
+    "played_at": "2026-12-26 23:44:49 +0100",
+    "title": "Wild & Free",
+    "artist": "Lena"
+  },
+  {
+    "key": "2026-12-26 23:47:59 +0100|Bad Choices|Blues Pills",
+    "played_at": "2026-12-26 23:47:59 +0100",
+    "title": "Bad Choices",
+    "artist": "Blues Pills"
+  },
+  {
+    "key": "2026-12-26 23:51:25 +0100|Old Me|Lady Shocker",
+    "played_at": "2026-12-26 23:51:25 +0100",
+    "title": "Old Me",
+    "artist": "Lady Shocker"
+  },
+  {
+    "key": "2026-12-26 23:53:05 +0100|My Universe|Coldplay X BTS",
+    "played_at": "2026-12-26 23:53:05 +0100",
+    "title": "My Universe",
+    "artist": "Coldplay X BTS"
+  },
+  {
+    "key": "2026-12-26 23:56:53 +0100|Song of Sorrow|Tori Amos",
+    "played_at": "2026-12-26 23:56:53 +0100",
+    "title": "Song of Sorrow",
+    "artist": "Tori Amos"
+  },
+  {
+    "key": "2026-12-27 00:03:09 +0100|Nachrichten & Wetter|laut.fm",
+    "played_at": "2026-12-27 00:03:09 +0100",
+    "title": "Nachrichten & Wetter",
+    "artist": "laut.fm"
   }
 ]
