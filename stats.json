@@ -2,8 +2,8 @@
   "2026-12-26 07:00": {
     "period_start": "2026-12-26T07:00:00+01:00",
     "period_end": "2026-12-27T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Ethel Cain",
@@ -53,6 +53,51 @@
       {
         "artist": "Lola Young",
         "title": "One Thing",
+        "plays": 1
+      },
+      {
+        "artist": "Clueso",
+        "title": "Deja-Vu",
+        "plays": 1
+      },
+      {
+        "artist": "Jamiroquai",
+        "title": "Cloud 9",
+        "plays": 1
+      },
+      {
+        "artist": "Rise Against",
+        "title": "Help is On the Way",
+        "plays": 1
+      },
+      {
+        "artist": "Hurts/Purple Disco Machine",
+        "title": "Wonderful Life '25",
+        "plays": 1
+      },
+      {
+        "artist": "Avicii",
+        "title": "Addicted To You",
+        "plays": 1
+      },
+      {
+        "artist": "Steve Lacy",
+        "title": "Bad habit",
+        "plays": 1
+      },
+      {
+        "artist": "Aerosmith, YUNGBLUD",
+        "title": "Problems",
+        "plays": 1
+      },
+      {
+        "artist": "Danger Dan",
+        "title": "Eine gute Nachricht",
+        "plays": 1
+      },
+      {
+        "artist": "Alex Clare",
+        "title": "Too Close",
         "plays": 1
       }
     ],
