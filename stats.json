@@ -2,8 +2,8 @@
   "2026-12-26 07:00": {
     "period_start": "2026-12-26T07:00:00+01:00",
     "period_end": "2026-12-27T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 29,
     "songs": [
       {
         "artist": "Ethel Cain",
@@ -98,6 +98,56 @@
       {
         "artist": "Alex Clare",
         "title": "Too Close",
+        "plays": 1
+      },
+      {
+        "artist": "Tyla",
+        "title": "Been Thinking",
+        "plays": 1
+      },
+      {
+        "artist": "OneRepublic",
+        "title": "I Ain’t Worried",
+        "plays": 1
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Only Girl (In The World)",
+        "plays": 1
+      },
+      {
+        "artist": "Mumford & Sons",
+        "title": "The Banjo Song",
+        "plays": 1
+      },
+      {
+        "artist": "Ayliva, Apache 207",
+        "title": "Wunder",
+        "plays": 1
+      },
+      {
+        "artist": "Bastille",
+        "title": "Things We Lost In The Fire",
+        "plays": 1
+      },
+      {
+        "artist": "Rosalía",
+        "title": "La Perla (with Yahritza y su Esencia)",
+        "plays": 1
+      },
+      {
+        "artist": "amaarae",
+        "title": "S.M.O.",
+        "plays": 1
+      },
+      {
+        "artist": "Adel Tawil",
+        "title": "Ist da jemand",
+        "plays": 1
+      },
+      {
+        "artist": "Takida",
+        "title": "In Spite of Everything",
         "plays": 1
       }
     ],
