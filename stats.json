@@ -2,8 +2,8 @@
   "2026-12-25 07:00": {
     "period_start": "2026-12-25T07:00:00+01:00",
     "period_end": "2026-12-26T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 28,
+    "total_entries": 40,
+    "music_entries": 37,
     "songs": [
       {
         "artist": "Lady Gaga",
@@ -143,6 +143,51 @@
       {
         "artist": "I Prevail",
         "title": "Bad Things",
+        "plays": 1
+      },
+      {
+        "artist": "Imagine Dragons",
+        "title": "On Top Of The World",
+        "plays": 1
+      },
+      {
+        "artist": "Roy Bianco & Die Abbrunzati Boys",
+        "title": "Bella Napoli",
+        "plays": 1
+      },
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "Good 4 You",
+        "plays": 1
+      },
+      {
+        "artist": "Zartmann",
+        "title": "Weißt du überhaupt noch wer ich bin?",
+        "plays": 1
+      },
+      {
+        "artist": "Alesso & Katy Perry",
+        "title": "When I'm Gone",
+        "plays": 1
+      },
+      {
+        "artist": "Gorillaz",
+        "title": "Baby Queen",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Mr. Know It All",
+        "plays": 1
+      },
+      {
+        "artist": "Cardi B",
+        "title": "Hot Shit feat. Kanye West & Lil Durk",
+        "plays": 1
+      },
+      {
+        "artist": "Tim Bendzko",
+        "title": "Alleine In Paris",
         "plays": 1
       }
     ],
