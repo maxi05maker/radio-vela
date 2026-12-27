@@ -2,8 +2,8 @@
   "2026-12-27 07:00": {
     "period_start": "2026-12-27T07:00:00+01:00",
     "period_end": "2026-12-28T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 9,
+    "total_entries": 20,
+    "music_entries": 18,
     "songs": [
       {
         "artist": "Gwen Stefani",
@@ -48,6 +48,51 @@
       {
         "artist": "Connor Price",
         "title": "Globe Cypher feat. Killa, SIRI, Bens, Kazuo, K.Keed, Zensery & Lucca DL",
+        "plays": 1
+      },
+      {
+        "artist": "Lewis Capaldi",
+        "title": "Someone You Loved",
+        "plays": 1
+      },
+      {
+        "artist": "Zsá Zsá",
+        "title": "Bad Bunnies",
+        "plays": 1
+      },
+      {
+        "artist": "Lukas Graham",
+        "title": "7 Years",
+        "plays": 1
+      },
+      {
+        "artist": "Megan Thee Stallion",
+        "title": "Flamin Hottie",
+        "plays": 1
+      },
+      {
+        "artist": "Esther Graf",
+        "title": "Dafuer War Es Echt",
+        "plays": 1
+      },
+      {
+        "artist": "Shakira & Burna Boy",
+        "title": "Dai Dai",
+        "plays": 1
+      },
+      {
+        "artist": "Justin Bieber",
+        "title": "Ghost",
+        "plays": 1
+      },
+      {
+        "artist": "Lady Gaga",
+        "title": "Shallow (2018)",
+        "plays": 1
+      },
+      {
+        "artist": "Montez",
+        "title": "Überfall",
         "plays": 1
       }
     ],
