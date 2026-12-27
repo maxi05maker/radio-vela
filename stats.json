@@ -2,8 +2,8 @@
   "2026-12-27 07:00": {
     "period_start": "2026-12-27T07:00:00+01:00",
     "period_end": "2026-12-28T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 18,
+    "total_entries": 30,
+    "music_entries": 27,
     "songs": [
       {
         "artist": "Gwen Stefani",
@@ -93,6 +93,51 @@
       {
         "artist": "Montez",
         "title": "Überfall",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
+        "plays": 1
+      },
+      {
+        "artist": "Saweetie Feat. Doja Cat & Katja Krasavice",
+        "title": "Best Friend",
+        "plays": 1
+      },
+      {
+        "artist": "White Lies",
+        "title": "Keep Up",
+        "plays": 1
+      },
+      {
+        "artist": "Central Cee",
+        "title": "I Will",
+        "plays": 1
+      },
+      {
+        "artist": "Alle Farben",
+        "title": "Forgot How To Love",
+        "plays": 1
+      },
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "plays": 1
+      },
+      {
+        "artist": "The Weeknd",
+        "title": "Open Hearts",
+        "plays": 1
+      },
+      {
+        "artist": "Conchita Wurst",
+        "title": "Dirty Maria",
+        "plays": 1
+      },
+      {
+        "artist": "The 1975",
+        "title": "Girls",
         "plays": 1
       }
     ],
