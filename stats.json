@@ -2,8 +2,8 @@
   "2026-12-26 07:00": {
     "period_start": "2026-12-26T07:00:00+01:00",
     "period_end": "2026-12-27T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 38,
+    "total_entries": 50,
+    "music_entries": 46,
     "songs": [
       {
         "artist": "Ethel Cain",
@@ -193,6 +193,46 @@
       {
         "artist": "Tori Amos",
         "title": "Song of Sorrow",
+        "plays": 1
+      },
+      {
+        "artist": "Adele",
+        "title": "Easy On Me",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "Love My Life",
+        "plays": 1
+      },
+      {
+        "artist": "Bruce Springsteen",
+        "title": "Streets Of Minneapolis",
+        "plays": 1
+      },
+      {
+        "artist": "Anne-Marie",
+        "title": "Ciao Adios",
+        "plays": 1
+      },
+      {
+        "artist": "Charlie Puth",
+        "title": "One Call Away",
+        "plays": 1
+      },
+      {
+        "artist": "Betterov",
+        "title": "In Meinem Zimmer Spielen Sich Dramen Ab",
+        "plays": 1
+      },
+      {
+        "artist": "SDP & Finch",
+        "title": "Kein Bock",
+        "plays": 1
+      },
+      {
+        "artist": "Dua Lipa",
+        "title": "Physical",
         "plays": 1
       }
     ],
