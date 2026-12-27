@@ -1,244 +1,59 @@
 {
-  "2026-12-26 07:00": {
-    "period_start": "2026-12-26T07:00:00+01:00",
-    "period_end": "2026-12-27T07:00:00+01:00",
-    "total_entries": 50,
-    "music_entries": 46,
+  "2026-12-27 07:00": {
+    "period_start": "2026-12-27T07:00:00+01:00",
+    "period_end": "2026-12-28T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 9,
     "songs": [
       {
-        "artist": "Ethel Cain",
-        "title": "American Teenager",
+        "artist": "Gwen Stefani",
+        "title": "Swallow My Tears",
         "plays": 1
       },
       {
-        "artist": "The Avener",
-        "title": "Fade Out Lines",
+        "artist": "Silbermond",
+        "title": "Leichtes Gepäck",
         "plays": 1
       },
       {
-        "artist": "Lana Del Rey",
-        "title": "White Feather Hawk Tail Deer Hunter",
+        "artist": "Max Giesinger & Quarterhead",
+        "title": "Nichts mehr zu sagen",
         "plays": 1
       },
       {
-        "artist": "The xx",
-        "title": "Islands",
+        "artist": "Pile",
+        "title": "Uneasy",
         "plays": 1
       },
       {
-        "artist": "Benson Boone",
-        "title": "Slow It Down",
+        "artist": "AYLIVA",
+        "title": "AYLIVA - Was mir gefällt (prod. by Frio & Kyree)",
         "plays": 1
       },
       {
-        "artist": "Shawn Mendes",
-        "title": "Treat You Better",
+        "artist": "Robin Thicke feat. Pharrell Williams & T.I.",
+        "title": "Blurred Lines",
         "plays": 1
       },
       {
-        "artist": "FLO",
-        "title": "Leak It",
+        "artist": "Purple Disco Machine feat. Jake Shears",
+        "title": "Fire + Ice (Radio Edit)",
         "plays": 1
       },
       {
-        "artist": "Olly Murs",
-        "title": "Marry Me",
+        "artist": "Alanis Morissette",
+        "title": "You Oughta Know",
         "plays": 1
       },
       {
-        "artist": "Foo Fighters",
-        "title": "Medicine At Midnight",
-        "plays": 1
-      },
-      {
-        "artist": "Lola Young",
-        "title": "One Thing",
-        "plays": 1
-      },
-      {
-        "artist": "Clueso",
-        "title": "Deja-Vu",
-        "plays": 1
-      },
-      {
-        "artist": "Jamiroquai",
-        "title": "Cloud 9",
-        "plays": 1
-      },
-      {
-        "artist": "Rise Against",
-        "title": "Help is On the Way",
-        "plays": 1
-      },
-      {
-        "artist": "Hurts/Purple Disco Machine",
-        "title": "Wonderful Life '25",
-        "plays": 1
-      },
-      {
-        "artist": "Avicii",
-        "title": "Addicted To You",
-        "plays": 1
-      },
-      {
-        "artist": "Steve Lacy",
-        "title": "Bad habit",
-        "plays": 1
-      },
-      {
-        "artist": "Aerosmith, YUNGBLUD",
-        "title": "Problems",
-        "plays": 1
-      },
-      {
-        "artist": "Danger Dan",
-        "title": "Eine gute Nachricht",
-        "plays": 1
-      },
-      {
-        "artist": "Alex Clare",
-        "title": "Too Close",
-        "plays": 1
-      },
-      {
-        "artist": "Tyla",
-        "title": "Been Thinking",
-        "plays": 1
-      },
-      {
-        "artist": "OneRepublic",
-        "title": "I Ain’t Worried",
-        "plays": 1
-      },
-      {
-        "artist": "Rihanna",
-        "title": "Only Girl (In The World)",
-        "plays": 1
-      },
-      {
-        "artist": "Mumford & Sons",
-        "title": "The Banjo Song",
-        "plays": 1
-      },
-      {
-        "artist": "Ayliva, Apache 207",
-        "title": "Wunder",
-        "plays": 1
-      },
-      {
-        "artist": "Bastille",
-        "title": "Things We Lost In The Fire",
-        "plays": 1
-      },
-      {
-        "artist": "Rosalía",
-        "title": "La Perla (with Yahritza y su Esencia)",
-        "plays": 1
-      },
-      {
-        "artist": "amaarae",
-        "title": "S.M.O.",
-        "plays": 1
-      },
-      {
-        "artist": "Adel Tawil",
-        "title": "Ist da jemand",
-        "plays": 1
-      },
-      {
-        "artist": "Takida",
-        "title": "In Spite of Everything",
-        "plays": 1
-      },
-      {
-        "artist": "LEA & Casper",
-        "title": "Schwarz",
-        "plays": 1
-      },
-      {
-        "artist": "Damiano David",
-        "title": "Voices",
-        "plays": 1
-      },
-      {
-        "artist": "Freya Ridings",
-        "title": "Castles",
-        "plays": 1
-      },
-      {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
-        "plays": 1
-      },
-      {
-        "artist": "Lena",
-        "title": "Wild & Free",
-        "plays": 1
-      },
-      {
-        "artist": "Blues Pills",
-        "title": "Bad Choices",
-        "plays": 1
-      },
-      {
-        "artist": "Lady Shocker",
-        "title": "Old Me",
-        "plays": 1
-      },
-      {
-        "artist": "Coldplay X BTS",
-        "title": "My Universe",
-        "plays": 1
-      },
-      {
-        "artist": "Tori Amos",
-        "title": "Song of Sorrow",
-        "plays": 1
-      },
-      {
-        "artist": "Adele",
-        "title": "Easy On Me",
-        "plays": 1
-      },
-      {
-        "artist": "Robbie Williams",
-        "title": "Love My Life",
-        "plays": 1
-      },
-      {
-        "artist": "Bruce Springsteen",
-        "title": "Streets Of Minneapolis",
-        "plays": 1
-      },
-      {
-        "artist": "Anne-Marie",
-        "title": "Ciao Adios",
-        "plays": 1
-      },
-      {
-        "artist": "Charlie Puth",
-        "title": "One Call Away",
-        "plays": 1
-      },
-      {
-        "artist": "Betterov",
-        "title": "In Meinem Zimmer Spielen Sich Dramen Ab",
-        "plays": 1
-      },
-      {
-        "artist": "SDP & Finch",
-        "title": "Kein Bock",
-        "plays": 1
-      },
-      {
-        "artist": "Dua Lipa",
-        "title": "Physical",
+        "artist": "Connor Price",
+        "title": "Globe Cypher feat. Killa, SIRI, Bens, Kazuo, K.Keed, Zensery & Lucca DL",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Ethel Cain",
-      "title": "American Teenager",
+      "artist": "Gwen Stefani",
+      "title": "Swallow My Tears",
       "plays": 1
     }
   }
