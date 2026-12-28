@@ -2,8 +2,8 @@
   "2026-12-28 07:00": {
     "period_start": "2026-12-28T07:00:00+01:00",
     "period_end": "2026-12-29T07:00:00+01:00",
-    "total_entries": 8,
-    "music_entries": 7,
+    "total_entries": 18,
+    "music_entries": 16,
     "songs": [
       {
         "artist": "ALL TIME LOW",
@@ -38,6 +38,51 @@
       {
         "artist": "Heather Nova",
         "title": "New Life",
+        "plays": 1
+      },
+      {
+        "artist": "Flo Milli",
+        "title": "Big Steppa",
+        "plays": 1
+      },
+      {
+        "artist": "FLO",
+        "title": "Leak It",
+        "plays": 1
+      },
+      {
+        "artist": "SDP & Clueso",
+        "title": "Die schönsten Tage",
+        "plays": 1
+      },
+      {
+        "artist": "Foals",
+        "title": "2AM",
+        "plays": 1
+      },
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "plays": 1
+      },
+      {
+        "artist": "Tiësto feat. Tate McRae",
+        "title": "10:35",
+        "plays": 1
+      },
+      {
+        "artist": "Demi Lovato",
+        "title": "29",
+        "plays": 1
+      },
+      {
+        "artist": "Dara",
+        "title": "Bangaranga",
+        "plays": 1
+      },
+      {
+        "artist": "Will.I.Am ft Britney Spears",
+        "title": "Scream And Shout",
         "plays": 1
       }
     ],
