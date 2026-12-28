@@ -1,194 +1,49 @@
 {
-  "2026-12-27 07:00": {
-    "period_start": "2026-12-27T07:00:00+01:00",
-    "period_end": "2026-12-28T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 36,
+  "2026-12-28 07:00": {
+    "period_start": "2026-12-28T07:00:00+01:00",
+    "period_end": "2026-12-29T07:00:00+01:00",
+    "total_entries": 8,
+    "music_entries": 7,
     "songs": [
       {
-        "artist": "Gwen Stefani",
-        "title": "Swallow My Tears",
+        "artist": "ALL TIME LOW",
+        "title": "The Weather",
         "plays": 1
       },
       {
-        "artist": "Silbermond",
-        "title": "Leichtes Gepäck",
+        "artist": "Topic & A7S",
+        "title": "Kernkraft 400 (A Better Day)",
         "plays": 1
       },
       {
-        "artist": "Max Giesinger & Quarterhead",
-        "title": "Nichts mehr zu sagen",
+        "artist": "Rihanna & Kanye West & Paul McCartney",
+        "title": "FourFiveSeconds",
         "plays": 1
       },
       {
-        "artist": "Pile",
-        "title": "Uneasy",
+        "artist": "Dropkick Murphys",
+        "title": "Who'll Stand With Us?",
         "plays": 1
       },
       {
-        "artist": "AYLIVA",
-        "title": "AYLIVA - Was mir gefällt (prod. by Frio & Kyree)",
+        "artist": "St. Lundi",
+        "title": "Nights Like This",
         "plays": 1
       },
       {
-        "artist": "Robin Thicke feat. Pharrell Williams & T.I.",
-        "title": "Blurred Lines",
+        "artist": "Ava Max",
+        "title": "One Of Us",
         "plays": 1
       },
       {
-        "artist": "Purple Disco Machine feat. Jake Shears",
-        "title": "Fire + Ice (Radio Edit)",
-        "plays": 1
-      },
-      {
-        "artist": "Alanis Morissette",
-        "title": "You Oughta Know",
-        "plays": 1
-      },
-      {
-        "artist": "Connor Price",
-        "title": "Globe Cypher feat. Killa, SIRI, Bens, Kazuo, K.Keed, Zensery & Lucca DL",
-        "plays": 1
-      },
-      {
-        "artist": "Lewis Capaldi",
-        "title": "Someone You Loved",
-        "plays": 1
-      },
-      {
-        "artist": "Zsá Zsá",
-        "title": "Bad Bunnies",
-        "plays": 1
-      },
-      {
-        "artist": "Lukas Graham",
-        "title": "7 Years",
-        "plays": 1
-      },
-      {
-        "artist": "Megan Thee Stallion",
-        "title": "Flamin Hottie",
-        "plays": 1
-      },
-      {
-        "artist": "Esther Graf",
-        "title": "Dafuer War Es Echt",
-        "plays": 1
-      },
-      {
-        "artist": "Shakira & Burna Boy",
-        "title": "Dai Dai",
-        "plays": 1
-      },
-      {
-        "artist": "Justin Bieber",
-        "title": "Ghost",
-        "plays": 1
-      },
-      {
-        "artist": "Lady Gaga",
-        "title": "Shallow (2018)",
-        "plays": 1
-      },
-      {
-        "artist": "Montez",
-        "title": "Überfall",
-        "plays": 1
-      },
-      {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
-        "plays": 1
-      },
-      {
-        "artist": "Saweetie Feat. Doja Cat & Katja Krasavice",
-        "title": "Best Friend",
-        "plays": 1
-      },
-      {
-        "artist": "White Lies",
-        "title": "Keep Up",
-        "plays": 1
-      },
-      {
-        "artist": "Central Cee",
-        "title": "I Will",
-        "plays": 1
-      },
-      {
-        "artist": "Alle Farben",
-        "title": "Forgot How To Love",
-        "plays": 1
-      },
-      {
-        "artist": "Taylor Swift",
-        "title": "Patient Zero",
-        "plays": 1
-      },
-      {
-        "artist": "The Weeknd",
-        "title": "Open Hearts",
-        "plays": 1
-      },
-      {
-        "artist": "Conchita Wurst",
-        "title": "Dirty Maria",
-        "plays": 1
-      },
-      {
-        "artist": "The 1975",
-        "title": "Girls",
-        "plays": 1
-      },
-      {
-        "artist": "Alvaro Soler",
-        "title": "Regalo",
-        "plays": 1
-      },
-      {
-        "artist": "KATSEYE",
-        "title": "Internet Girl",
-        "plays": 1
-      },
-      {
-        "artist": "Sia",
-        "title": "Santa's Coming For Us",
-        "plays": 1
-      },
-      {
-        "artist": "Tom Gregory",
-        "title": "Footprints",
-        "plays": 1
-      },
-      {
-        "artist": "Charli xcx",
-        "title": "SS26",
-        "plays": 1
-      },
-      {
-        "artist": "Purple Disco Machine/Sophie and the Giants",
-        "title": "In The Dark",
-        "plays": 1
-      },
-      {
-        "artist": "Charlie Puth",
-        "title": "Attention",
-        "plays": 1
-      },
-      {
-        "artist": "1986zig",
-        "title": "Nur dir gehör'n",
-        "plays": 1
-      },
-      {
-        "artist": "Róisín Murphy",
-        "title": "Murphy's Law",
+        "artist": "Heather Nova",
+        "title": "New Life",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Gwen Stefani",
-      "title": "Swallow My Tears",
+      "artist": "ALL TIME LOW",
+      "title": "The Weather",
       "plays": 1
     }
   }
