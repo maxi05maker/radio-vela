@@ -2,8 +2,8 @@
   "2026-12-29 07:00": {
     "period_start": "2026-12-29T07:00:00+01:00",
     "period_end": "2026-12-30T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 20,
+    "total_entries": 30,
+    "music_entries": 29,
     "songs": [
       {
         "artist": "Nico Santos",
@@ -98,6 +98,51 @@
       {
         "artist": "The Last Dinner Party",
         "title": "The Scythe",
+        "plays": 1
+      },
+      {
+        "artist": "Kungs",
+        "title": "Clap Your Hands",
+        "plays": 1
+      },
+      {
+        "artist": "Romano",
+        "title": "Köpenick",
+        "plays": 1
+      },
+      {
+        "artist": "Nathan Evans",
+        "title": "Perfect Storm",
+        "plays": 1
+      },
+      {
+        "artist": "Lana Del Rey",
+        "title": "Summertime Sadness",
+        "plays": 1
+      },
+      {
+        "artist": "twocolors, Pascal Letoublon",
+        "title": "Break Up",
+        "plays": 1
+      },
+      {
+        "artist": "Chaka Khan",
+        "title": "Curious Subject",
+        "plays": 1
+      },
+      {
+        "artist": "Dr. Hook",
+        "title": "Sexy Eyes",
+        "plays": 1
+      },
+      {
+        "artist": "Nina Chuba",
+        "title": "Wildberry Lillet (Remix) feat. Juju",
+        "plays": 1
+      },
+      {
+        "artist": "Shawn Mendes",
+        "title": "Heart Of Gold",
         "plays": 1
       }
     ],
