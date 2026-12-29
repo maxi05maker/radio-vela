@@ -2,9 +2,14 @@
   "2026-12-29 07:00": {
     "period_start": "2026-12-29T07:00:00+01:00",
     "period_end": "2026-12-30T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 20,
     "songs": [
+      {
+        "artist": "Nico Santos",
+        "title": "Human Being",
+        "plays": 2
+      },
       {
         "artist": "Baxter Dury & JGrrey",
         "title": "Return Of The Sharp Heads",
@@ -41,11 +46,6 @@
         "plays": 1
       },
       {
-        "artist": "Nico Santos",
-        "title": "Human Being",
-        "plays": 1
-      },
-      {
         "artist": "Tove Lo",
         "title": "2 Die 4",
         "plays": 1
@@ -54,12 +54,57 @@
         "artist": "Milow",
         "title": "Howling At The Moon",
         "plays": 1
+      },
+      {
+        "artist": "P!nk feat. Cash Cash",
+        "title": "Can We Pretend",
+        "plays": 1
+      },
+      {
+        "artist": "Herbert Grönemeyer",
+        "title": "Urverlust",
+        "plays": 1
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "petal",
+        "plays": 1
+      },
+      {
+        "artist": "ELIF",
+        "title": "WENN ICH STERBE",
+        "plays": 1
+      },
+      {
+        "artist": "Vanessa Mai & Sido",
+        "title": "Happy End",
+        "plays": 1
+      },
+      {
+        "artist": "Die Nerven",
+        "title": "Achtzehn",
+        "plays": 1
+      },
+      {
+        "artist": "Kaiser Quartett feat. L'aupaire",
+        "title": "Take heart",
+        "plays": 1
+      },
+      {
+        "artist": "Ava Max",
+        "title": "Salt",
+        "plays": 1
+      },
+      {
+        "artist": "The Last Dinner Party",
+        "title": "The Scythe",
+        "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Baxter Dury & JGrrey",
-      "title": "Return Of The Sharp Heads",
-      "plays": 1
+      "artist": "Nico Santos",
+      "title": "Human Being",
+      "plays": 2
     }
   }
 }
