@@ -2,8 +2,8 @@
   "2026-12-28 07:00": {
     "period_start": "2026-12-28T07:00:00+01:00",
     "period_end": "2026-12-29T07:00:00+01:00",
-    "total_entries": 18,
-    "music_entries": 16,
+    "total_entries": 28,
+    "music_entries": 25,
     "songs": [
       {
         "artist": "ALL TIME LOW",
@@ -83,6 +83,51 @@
       {
         "artist": "Will.I.Am ft Britney Spears",
         "title": "Scream And Shout",
+        "plays": 1
+      },
+      {
+        "artist": "Mark Forster, LEA",
+        "title": "Drei Uhr Nachts",
+        "plays": 1
+      },
+      {
+        "artist": "Rosalía",
+        "title": "La Perla (with Yahritza y su Esencia)",
+        "plays": 1
+      },
+      {
+        "artist": "Imagine Dragons",
+        "title": "Whatever It Takes",
+        "plays": 1
+      },
+      {
+        "artist": "Alligatoah",
+        "title": "Nachbeben",
+        "plays": 1
+      },
+      {
+        "artist": "Paul Kalkbrenner",
+        "title": "Time To Dance",
+        "plays": 1
+      },
+      {
+        "artist": "Jonas Blue, Felix Jaehn",
+        "title": "Weekends",
+        "plays": 1
+      },
+      {
+        "artist": "The Rolling Stones",
+        "title": "Living In A Ghost Town",
+        "plays": 1
+      },
+      {
+        "artist": "Tate McRae",
+        "title": "Revolving door",
+        "plays": 1
+      },
+      {
+        "artist": "Daya",
+        "title": "Bad Girl",
         "plays": 1
       }
     ],
