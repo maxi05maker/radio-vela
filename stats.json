@@ -1,139 +1,64 @@
 {
-  "2026-12-28 07:00": {
-    "period_start": "2026-12-28T07:00:00+01:00",
-    "period_end": "2026-12-29T07:00:00+01:00",
-    "total_entries": 28,
-    "music_entries": 25,
+  "2026-12-29 07:00": {
+    "period_start": "2026-12-29T07:00:00+01:00",
+    "period_end": "2026-12-30T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "ALL TIME LOW",
-        "title": "The Weather",
+        "artist": "Baxter Dury & JGrrey",
+        "title": "Return Of The Sharp Heads",
         "plays": 1
       },
       {
-        "artist": "Topic & A7S",
-        "title": "Kernkraft 400 (A Better Day)",
+        "artist": "Lana Del Rey",
+        "title": "Lust For Life (feat. The Weeknd)",
         "plays": 1
       },
       {
-        "artist": "Rihanna & Kanye West & Paul McCartney",
-        "title": "FourFiveSeconds",
+        "artist": "AJR",
+        "title": "The DJ Is Crying For Help",
         "plays": 1
       },
       {
-        "artist": "Dropkick Murphys",
-        "title": "Who'll Stand With Us?",
+        "artist": "Swedish House Mafia",
+        "title": "Wait So Long",
         "plays": 1
       },
       {
-        "artist": "St. Lundi",
-        "title": "Nights Like This",
+        "artist": "GAYLE",
+        "title": "abcdefu",
         "plays": 1
       },
       {
-        "artist": "Ava Max",
-        "title": "One Of Us",
+        "artist": "Freddie Gibbs",
+        "title": "Space Rabbit",
         "plays": 1
       },
       {
-        "artist": "Heather Nova",
-        "title": "New Life",
+        "artist": "Sugababes",
+        "title": "Jungle",
         "plays": 1
       },
       {
-        "artist": "Flo Milli",
-        "title": "Big Steppa",
+        "artist": "Nico Santos",
+        "title": "Human Being",
         "plays": 1
       },
       {
-        "artist": "FLO",
-        "title": "Leak It",
+        "artist": "Tove Lo",
+        "title": "2 Die 4",
         "plays": 1
       },
       {
-        "artist": "SDP & Clueso",
-        "title": "Die schönsten Tage",
-        "plays": 1
-      },
-      {
-        "artist": "Foals",
-        "title": "2AM",
-        "plays": 1
-      },
-      {
-        "artist": "LISA",
-        "title": "SaWaDiKa",
-        "plays": 1
-      },
-      {
-        "artist": "Tiësto feat. Tate McRae",
-        "title": "10:35",
-        "plays": 1
-      },
-      {
-        "artist": "Demi Lovato",
-        "title": "29",
-        "plays": 1
-      },
-      {
-        "artist": "Dara",
-        "title": "Bangaranga",
-        "plays": 1
-      },
-      {
-        "artist": "Will.I.Am ft Britney Spears",
-        "title": "Scream And Shout",
-        "plays": 1
-      },
-      {
-        "artist": "Mark Forster, LEA",
-        "title": "Drei Uhr Nachts",
-        "plays": 1
-      },
-      {
-        "artist": "Rosalía",
-        "title": "La Perla (with Yahritza y su Esencia)",
-        "plays": 1
-      },
-      {
-        "artist": "Imagine Dragons",
-        "title": "Whatever It Takes",
-        "plays": 1
-      },
-      {
-        "artist": "Alligatoah",
-        "title": "Nachbeben",
-        "plays": 1
-      },
-      {
-        "artist": "Paul Kalkbrenner",
-        "title": "Time To Dance",
-        "plays": 1
-      },
-      {
-        "artist": "Jonas Blue, Felix Jaehn",
-        "title": "Weekends",
-        "plays": 1
-      },
-      {
-        "artist": "The Rolling Stones",
-        "title": "Living In A Ghost Town",
-        "plays": 1
-      },
-      {
-        "artist": "Tate McRae",
-        "title": "Revolving door",
-        "plays": 1
-      },
-      {
-        "artist": "Daya",
-        "title": "Bad Girl",
+        "artist": "Milow",
+        "title": "Howling At The Moon",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "ALL TIME LOW",
-      "title": "The Weather",
+      "artist": "Baxter Dury & JGrrey",
+      "title": "Return Of The Sharp Heads",
       "plays": 1
     }
   }
