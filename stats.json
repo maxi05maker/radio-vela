@@ -2,8 +2,8 @@
   "2026-12-29 07:00": {
     "period_start": "2026-12-29T07:00:00+01:00",
     "period_end": "2026-12-30T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 29,
+    "total_entries": 40,
+    "music_entries": 39,
     "songs": [
       {
         "artist": "Nico Santos",
@@ -143,6 +143,56 @@
       {
         "artist": "Shawn Mendes",
         "title": "Heart Of Gold",
+        "plays": 1
+      },
+      {
+        "artist": "Joe Bonamassa",
+        "title": "Tattoo'd Lady",
+        "plays": 1
+      },
+      {
+        "artist": "Anne-Marie",
+        "title": "Ciao Adios",
+        "plays": 1
+      },
+      {
+        "artist": "OneRepublic",
+        "title": "I Ain’t Worried",
+        "plays": 1
+      },
+      {
+        "artist": "Bruno Mars",
+        "title": "Count On Me",
+        "plays": 1
+      },
+      {
+        "artist": "Def Leppard",
+        "title": "Rejoice",
+        "plays": 1
+      },
+      {
+        "artist": "Stormzy",
+        "title": "Hide & Seek (FLO Remix) feat. FLO",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "Love My Life",
+        "plays": 1
+      },
+      {
+        "artist": "Paul Kalkbrenner",
+        "title": "DREAMING ON",
+        "plays": 1
+      },
+      {
+        "artist": "Stray Kids",
+        "title": "This & That",
+        "plays": 1
+      },
+      {
+        "artist": "Sophie Ellis-Bextor",
+        "title": "Lost in the Sunshine",
         "plays": 1
       }
     ],
