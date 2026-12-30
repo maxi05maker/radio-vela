@@ -2,8 +2,8 @@
   "2026-12-30 07:00": {
     "period_start": "2026-12-30T07:00:00+01:00",
     "period_end": "2026-12-31T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Teddy Swims",
@@ -53,6 +53,51 @@
       {
         "artist": "Franz Ferdinand",
         "title": "Night Or Day",
+        "plays": 1
+      },
+      {
+        "artist": "Teddy Swims",
+        "title": "Mr. Know It All",
+        "plays": 1
+      },
+      {
+        "artist": "Oimara, Melissa Naschenweng",
+        "title": "Koa Bergbauernbua",
+        "plays": 1
+      },
+      {
+        "artist": "Dermot Kennedy",
+        "title": "Giants",
+        "plays": 1
+      },
+      {
+        "artist": "Sunrise Avenue",
+        "title": "I Don't Dance",
+        "plays": 1
+      },
+      {
+        "artist": "TEMPERS",
+        "title": "Who Says",
+        "plays": 1
+      },
+      {
+        "artist": "La Roux",
+        "title": "Uptight Downtown",
+        "plays": 1
+      },
+      {
+        "artist": "Sam Fender",
+        "title": "Alright",
+        "plays": 1
+      },
+      {
+        "artist": "Zartmann",
+        "title": "Weißt du überhaupt noch wer ich bin?",
+        "plays": 1
+      },
+      {
+        "artist": "Katy Perry",
+        "title": "Firework",
         "plays": 1
       }
     ],
