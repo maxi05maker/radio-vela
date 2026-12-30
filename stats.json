@@ -1,205 +1,65 @@
 {
-  "2026-12-29 07:00": {
-    "period_start": "2026-12-29T07:00:00+01:00",
-    "period_end": "2026-12-30T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 39,
+  "2026-12-30 07:00": {
+    "period_start": "2026-12-30T07:00:00+01:00",
+    "period_end": "2026-12-31T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Nico Santos",
-        "title": "Human Being",
-        "plays": 2
-      },
-      {
-        "artist": "Baxter Dury & JGrrey",
-        "title": "Return Of The Sharp Heads",
+        "artist": "Teddy Swims",
+        "title": "Lose Control",
         "plays": 1
       },
       {
-        "artist": "Lana Del Rey",
-        "title": "Lust For Life (feat. The Weeknd)",
+        "artist": "AYLIVA",
+        "title": "AYLIVA - Was mir gefällt (prod. by Frio & Kyree)",
         "plays": 1
       },
       {
-        "artist": "AJR",
-        "title": "The DJ Is Crying For Help",
+        "artist": "The Rolling Stones",
+        "title": "Troubles A’ Comin",
         "plays": 1
       },
       {
-        "artist": "Swedish House Mafia",
-        "title": "Wait So Long",
+        "artist": "Avalon Emerson",
+        "title": "Eden",
         "plays": 1
       },
       {
-        "artist": "GAYLE",
-        "title": "abcdefu",
+        "artist": "Metronomy",
+        "title": "The Look",
         "plays": 1
       },
       {
-        "artist": "Freddie Gibbs",
-        "title": "Space Rabbit",
+        "artist": "Electric Light Orchestra",
+        "title": "Confusion",
         "plays": 1
       },
       {
-        "artist": "Sugababes",
-        "title": "Jungle",
+        "artist": "Sam Smith",
+        "title": "My Guy",
         "plays": 1
       },
       {
-        "artist": "Tove Lo",
-        "title": "2 Die 4",
+        "artist": "Deichkind",
+        "title": "Geradeaus",
         "plays": 1
       },
       {
-        "artist": "Milow",
-        "title": "Howling At The Moon",
+        "artist": "Shawn Mendes & Camila Cabello",
+        "title": "Señorita",
         "plays": 1
       },
       {
-        "artist": "P!nk feat. Cash Cash",
-        "title": "Can We Pretend",
-        "plays": 1
-      },
-      {
-        "artist": "Herbert Grönemeyer",
-        "title": "Urverlust",
-        "plays": 1
-      },
-      {
-        "artist": "Ariana Grande",
-        "title": "petal",
-        "plays": 1
-      },
-      {
-        "artist": "ELIF",
-        "title": "WENN ICH STERBE",
-        "plays": 1
-      },
-      {
-        "artist": "Vanessa Mai & Sido",
-        "title": "Happy End",
-        "plays": 1
-      },
-      {
-        "artist": "Die Nerven",
-        "title": "Achtzehn",
-        "plays": 1
-      },
-      {
-        "artist": "Kaiser Quartett feat. L'aupaire",
-        "title": "Take heart",
-        "plays": 1
-      },
-      {
-        "artist": "Ava Max",
-        "title": "Salt",
-        "plays": 1
-      },
-      {
-        "artist": "The Last Dinner Party",
-        "title": "The Scythe",
-        "plays": 1
-      },
-      {
-        "artist": "Kungs",
-        "title": "Clap Your Hands",
-        "plays": 1
-      },
-      {
-        "artist": "Romano",
-        "title": "Köpenick",
-        "plays": 1
-      },
-      {
-        "artist": "Nathan Evans",
-        "title": "Perfect Storm",
-        "plays": 1
-      },
-      {
-        "artist": "Lana Del Rey",
-        "title": "Summertime Sadness",
-        "plays": 1
-      },
-      {
-        "artist": "twocolors, Pascal Letoublon",
-        "title": "Break Up",
-        "plays": 1
-      },
-      {
-        "artist": "Chaka Khan",
-        "title": "Curious Subject",
-        "plays": 1
-      },
-      {
-        "artist": "Dr. Hook",
-        "title": "Sexy Eyes",
-        "plays": 1
-      },
-      {
-        "artist": "Nina Chuba",
-        "title": "Wildberry Lillet (Remix) feat. Juju",
-        "plays": 1
-      },
-      {
-        "artist": "Shawn Mendes",
-        "title": "Heart Of Gold",
-        "plays": 1
-      },
-      {
-        "artist": "Joe Bonamassa",
-        "title": "Tattoo'd Lady",
-        "plays": 1
-      },
-      {
-        "artist": "Anne-Marie",
-        "title": "Ciao Adios",
-        "plays": 1
-      },
-      {
-        "artist": "OneRepublic",
-        "title": "I Ain’t Worried",
-        "plays": 1
-      },
-      {
-        "artist": "Bruno Mars",
-        "title": "Count On Me",
-        "plays": 1
-      },
-      {
-        "artist": "Def Leppard",
-        "title": "Rejoice",
-        "plays": 1
-      },
-      {
-        "artist": "Stormzy",
-        "title": "Hide & Seek (FLO Remix) feat. FLO",
-        "plays": 1
-      },
-      {
-        "artist": "Robbie Williams",
-        "title": "Love My Life",
-        "plays": 1
-      },
-      {
-        "artist": "Paul Kalkbrenner",
-        "title": "DREAMING ON",
-        "plays": 1
-      },
-      {
-        "artist": "Stray Kids",
-        "title": "This & That",
-        "plays": 1
-      },
-      {
-        "artist": "Sophie Ellis-Bextor",
-        "title": "Lost in the Sunshine",
+        "artist": "Franz Ferdinand",
+        "title": "Night Or Day",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Nico Santos",
-      "title": "Human Being",
-      "plays": 2
+      "artist": "Teddy Swims",
+      "title": "Lose Control",
+      "plays": 1
     }
   }
 }
