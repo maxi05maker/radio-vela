@@ -2,8 +2,8 @@
   "2026-12-30 07:00": {
     "period_start": "2026-12-30T07:00:00+01:00",
     "period_end": "2026-12-31T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 28,
     "songs": [
       {
         "artist": "Teddy Swims",
@@ -98,6 +98,51 @@
       {
         "artist": "Katy Perry",
         "title": "Firework",
+        "plays": 1
+      },
+      {
+        "artist": "LEA",
+        "title": "Leiser",
+        "plays": 1
+      },
+      {
+        "artist": "Biffy Clyro",
+        "title": "True Believer",
+        "plays": 1
+      },
+      {
+        "artist": "Leony",
+        "title": "Faded Love",
+        "plays": 1
+      },
+      {
+        "artist": "Alessia Cara",
+        "title": "Scars To Your Beautiful",
+        "plays": 1
+      },
+      {
+        "artist": "Lorde",
+        "title": "What Was That",
+        "plays": 1
+      },
+      {
+        "artist": "The xx",
+        "title": "Islands",
+        "plays": 1
+      },
+      {
+        "artist": "Little Simz",
+        "title": "Woman",
+        "plays": 1
+      },
+      {
+        "artist": "Fritz Kalkbrenner",
+        "title": "Calling You",
+        "plays": 1
+      },
+      {
+        "artist": "Ke$ha",
+        "title": "TiK ToK",
         "plays": 1
       }
     ],
