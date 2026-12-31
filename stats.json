@@ -2,8 +2,8 @@
   "2026-12-31 07:00": {
     "period_start": "2026-12-31T07:00:00+01:00",
     "period_end": "2027-01-01T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 19,
     "songs": [
       {
         "artist": "Shakira, Burna Boy",
@@ -53,6 +53,51 @@
       {
         "artist": "Parcels",
         "title": "Overnight",
+        "plays": 1
+      },
+      {
+        "artist": "Max Giesinger",
+        "title": "Der letzte Tag",
+        "plays": 1
+      },
+      {
+        "artist": "Rea Garvey feat. Kool Savas",
+        "title": "Is It Love?",
+        "plays": 1
+      },
+      {
+        "artist": "SDP",
+        "title": "ADAC (feat. Tream)",
+        "plays": 1
+      },
+      {
+        "artist": "Tiësto feat. Tate McRae",
+        "title": "10:35",
+        "plays": 1
+      },
+      {
+        "artist": "Bilderbuch",
+        "title": "Was in dieser Welt",
+        "plays": 1
+      },
+      {
+        "artist": "Tones and I",
+        "title": "Dance Monkey",
+        "plays": 1
+      },
+      {
+        "artist": "Tom Gregory & VIZE",
+        "title": "Make It Right",
+        "plays": 1
+      },
+      {
+        "artist": "AFROJACK, Sia, David Guetta",
+        "title": "Awake Tonight",
+        "plays": 1
+      },
+      {
+        "artist": "Cigarettes After Sex",
+        "title": "Twizzler",
         "plays": 1
       }
     ],
