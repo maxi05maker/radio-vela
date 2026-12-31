@@ -1,199 +1,64 @@
 {
-  "2026-12-30 07:00": {
-    "period_start": "2026-12-30T07:00:00+01:00",
-    "period_end": "2026-12-31T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 37,
+  "2026-12-31 07:00": {
+    "period_start": "2026-12-31T07:00:00+01:00",
+    "period_end": "2027-01-01T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Teddy Swims",
-        "title": "Lose Control",
+        "artist": "Shakira, Burna Boy",
+        "title": "Dai Dai",
         "plays": 1
       },
       {
-        "artist": "AYLIVA",
-        "title": "AYLIVA - Was mir gefällt (prod. by Frio & Kyree)",
+        "artist": "David Guetta, Alphaville & Ava Max",
+        "title": "Forever Young",
         "plays": 1
       },
       {
-        "artist": "The Rolling Stones",
-        "title": "Troubles A’ Comin",
+        "artist": "Blues Pills",
+        "title": "Bad Choices",
         "plays": 1
       },
       {
-        "artist": "Avalon Emerson",
-        "title": "Eden",
+        "artist": "Taylor Swift",
+        "title": "You Belong With Me",
         "plays": 1
       },
       {
-        "artist": "Metronomy",
-        "title": "The Look",
+        "artist": "LOTTE & Max Giesinger",
+        "title": "Auf das, was da noch kommt",
         "plays": 1
       },
       {
-        "artist": "Electric Light Orchestra",
-        "title": "Confusion",
+        "artist": "Linkin Park",
+        "title": "Shadow Of The Day",
         "plays": 1
       },
       {
-        "artist": "Sam Smith",
-        "title": "My Guy",
+        "artist": "Rihanna",
+        "title": "Friend Of Mine (from the Smurfs Movie Soundtrack)",
         "plays": 1
       },
       {
-        "artist": "Deichkind",
-        "title": "Geradeaus",
+        "artist": "Hinterlandgang",
+        "title": "Sport im Osten feat. Sechser",
         "plays": 1
       },
       {
-        "artist": "Shawn Mendes & Camila Cabello",
-        "title": "Señorita",
+        "artist": "Tim Bendzko",
+        "title": "Kein Problem",
         "plays": 1
       },
       {
-        "artist": "Franz Ferdinand",
-        "title": "Night Or Day",
-        "plays": 1
-      },
-      {
-        "artist": "Teddy Swims",
-        "title": "Mr. Know It All",
-        "plays": 1
-      },
-      {
-        "artist": "Oimara, Melissa Naschenweng",
-        "title": "Koa Bergbauernbua",
-        "plays": 1
-      },
-      {
-        "artist": "Dermot Kennedy",
-        "title": "Giants",
-        "plays": 1
-      },
-      {
-        "artist": "Sunrise Avenue",
-        "title": "I Don't Dance",
-        "plays": 1
-      },
-      {
-        "artist": "TEMPERS",
-        "title": "Who Says",
-        "plays": 1
-      },
-      {
-        "artist": "La Roux",
-        "title": "Uptight Downtown",
-        "plays": 1
-      },
-      {
-        "artist": "Sam Fender",
-        "title": "Alright",
-        "plays": 1
-      },
-      {
-        "artist": "Zartmann",
-        "title": "Weißt du überhaupt noch wer ich bin?",
-        "plays": 1
-      },
-      {
-        "artist": "Katy Perry",
-        "title": "Firework",
-        "plays": 1
-      },
-      {
-        "artist": "LEA",
-        "title": "Leiser",
-        "plays": 1
-      },
-      {
-        "artist": "Biffy Clyro",
-        "title": "True Believer",
-        "plays": 1
-      },
-      {
-        "artist": "Leony",
-        "title": "Faded Love",
-        "plays": 1
-      },
-      {
-        "artist": "Alessia Cara",
-        "title": "Scars To Your Beautiful",
-        "plays": 1
-      },
-      {
-        "artist": "Lorde",
-        "title": "What Was That",
-        "plays": 1
-      },
-      {
-        "artist": "The xx",
-        "title": "Islands",
-        "plays": 1
-      },
-      {
-        "artist": "Little Simz",
-        "title": "Woman",
-        "plays": 1
-      },
-      {
-        "artist": "Fritz Kalkbrenner",
-        "title": "Calling You",
-        "plays": 1
-      },
-      {
-        "artist": "Ke$ha",
-        "title": "TiK ToK",
-        "plays": 1
-      },
-      {
-        "artist": "The Mary Onettes",
-        "title": "Hurricane Heart",
-        "plays": 1
-      },
-      {
-        "artist": "Dua Lipa",
-        "title": "Love Again",
-        "plays": 1
-      },
-      {
-        "artist": "Kevin Morby",
-        "title": "Die Young",
-        "plays": 1
-      },
-      {
-        "artist": "Aloe Blacc",
-        "title": "Loving You Is Killing Me",
-        "plays": 1
-      },
-      {
-        "artist": "BLACKPINK",
-        "title": "GO",
-        "plays": 1
-      },
-      {
-        "artist": "Olly Murs feat. Rizzle Kicks",
-        "title": "Heart Skips A Beat",
-        "plays": 1
-      },
-      {
-        "artist": "Leony",
-        "title": "Way Too Late",
-        "plays": 1
-      },
-      {
-        "artist": "BTS",
-        "title": "SWIM",
-        "plays": 1
-      },
-      {
-        "artist": "Roy Bianco & Die Abbrunzati Boys",
-        "title": "Bella Napoli",
+        "artist": "Parcels",
+        "title": "Overnight",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Teddy Swims",
-      "title": "Lose Control",
+      "artist": "Shakira, Burna Boy",
+      "title": "Dai Dai",
       "plays": 1
     }
   }
