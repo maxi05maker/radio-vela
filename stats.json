@@ -2,8 +2,8 @@
   "2026-12-31 07:00": {
     "period_start": "2026-12-31T07:00:00+01:00",
     "period_end": "2027-01-01T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 19,
+    "total_entries": 30,
+    "music_entries": 28,
     "songs": [
       {
         "artist": "Shakira, Burna Boy",
@@ -98,6 +98,51 @@
       {
         "artist": "Cigarettes After Sex",
         "title": "Twizzler",
+        "plays": 1
+      },
+      {
+        "artist": "j-hope, Miguel",
+        "title": "Sweet Dreams (feat. Miguel)",
+        "plays": 1
+      },
+      {
+        "artist": "Radio Karen",
+        "title": "Die Beste Musik Nonstop",
+        "plays": 1
+      },
+      {
+        "artist": "Linkin Park",
+        "title": "Heavy Is the Crown",
+        "plays": 1
+      },
+      {
+        "artist": "David Guetta feat. Sam Martin",
+        "title": "Lovers on the Sun",
+        "plays": 1
+      },
+      {
+        "artist": "Jax Jones Feat. MNEK",
+        "title": "Where Did You Go?",
+        "plays": 1
+      },
+      {
+        "artist": "Warhaus",
+        "title": "Open Window",
+        "plays": 1
+      },
+      {
+        "artist": "Doechii",
+        "title": "Anxiety",
+        "plays": 1
+      },
+      {
+        "artist": "Jaill",
+        "title": "Was hast du je gemacht!?",
+        "plays": 1
+      },
+      {
+        "artist": "P!nk",
+        "title": "Try",
         "plays": 1
       }
     ],
