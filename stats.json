@@ -2,8 +2,8 @@
   "2027-01-01 07:00": {
     "period_start": "2027-01-01T07:00:00+01:00",
     "period_end": "2027-01-02T07:00:00+01:00",
-    "total_entries": 10,
-    "music_entries": 10,
+    "total_entries": 20,
+    "music_entries": 20,
     "songs": [
       {
         "artist": "Milow",
@@ -53,6 +53,56 @@
       {
         "artist": "Danger Dan",
         "title": "Lauf Davon",
+        "plays": 1
+      },
+      {
+        "artist": "Tobee",
+        "title": "Mon Amour (So lang ich noch Luft in meiner Lunge hab) - Party Version",
+        "plays": 1
+      },
+      {
+        "artist": "The Cribs",
+        "title": "Dark Luck",
+        "plays": 1
+      },
+      {
+        "artist": "Milky Chance",
+        "title": "Synchronize",
+        "plays": 1
+      },
+      {
+        "artist": "Tyla",
+        "title": "Been Thinking",
+        "plays": 1
+      },
+      {
+        "artist": "Lewis Capaldi",
+        "title": "Before You Go",
+        "plays": 1
+      },
+      {
+        "artist": "AYLIVA",
+        "title": "Für immer",
+        "plays": 1
+      },
+      {
+        "artist": "Snow Tha Product",
+        "title": "Anyone",
+        "plays": 1
+      },
+      {
+        "artist": "Clueso X Elif",
+        "title": "Mond",
+        "plays": 1
+      },
+      {
+        "artist": "Jungle",
+        "title": "Busy Earnin'",
+        "plays": 1
+      },
+      {
+        "artist": "Imagine Dragons",
+        "title": "Wrecked",
         "plays": 1
       }
     ],
