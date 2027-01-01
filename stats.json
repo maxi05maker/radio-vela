@@ -1,204 +1,64 @@
 {
-  "2026-12-31 07:00": {
-    "period_start": "2026-12-31T07:00:00+01:00",
-    "period_end": "2027-01-01T07:00:00+01:00",
-    "total_entries": 40,
-    "music_entries": 38,
+  "2027-01-01 07:00": {
+    "period_start": "2027-01-01T07:00:00+01:00",
+    "period_end": "2027-01-02T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 10,
     "songs": [
       {
-        "artist": "Shakira, Burna Boy",
-        "title": "Dai Dai",
+        "artist": "Milow",
+        "title": "ASAP",
         "plays": 1
       },
       {
-        "artist": "David Guetta, Alphaville & Ava Max",
-        "title": "Forever Young",
+        "artist": "Katy Perry",
+        "title": "Hot N Cold",
         "plays": 1
       },
       {
-        "artist": "Blues Pills",
-        "title": "Bad Choices",
+        "artist": "Tom Gregory",
+        "title": "River",
         "plays": 1
       },
       {
-        "artist": "Taylor Swift",
-        "title": "You Belong With Me",
+        "artist": "KATSEYE",
+        "title": "Internet Girl",
         "plays": 1
       },
       {
-        "artist": "LOTTE & Max Giesinger",
-        "title": "Auf das, was da noch kommt",
+        "artist": "Peter Fox",
+        "title": "Haus am See",
         "plays": 1
       },
       {
-        "artist": "Linkin Park",
-        "title": "Shadow Of The Day",
+        "artist": "mgk",
+        "title": "your name forever",
         "plays": 1
       },
       {
-        "artist": "Rihanna",
-        "title": "Friend Of Mine (from the Smurfs Movie Soundtrack)",
+        "artist": "Cro",
+        "title": "Bye Bye",
         "plays": 1
       },
       {
-        "artist": "Hinterlandgang",
-        "title": "Sport im Osten feat. Sechser",
-        "plays": 1
-      },
-      {
-        "artist": "Tim Bendzko",
-        "title": "Kein Problem",
-        "plays": 1
-      },
-      {
-        "artist": "Parcels",
-        "title": "Overnight",
-        "plays": 1
-      },
-      {
-        "artist": "Max Giesinger",
-        "title": "Der letzte Tag",
-        "plays": 1
-      },
-      {
-        "artist": "Rea Garvey feat. Kool Savas",
-        "title": "Is It Love?",
-        "plays": 1
-      },
-      {
-        "artist": "SDP",
-        "title": "ADAC (feat. Tream)",
-        "plays": 1
-      },
-      {
-        "artist": "Tiësto feat. Tate McRae",
-        "title": "10:35",
+        "artist": "Jonathan Jeremiah",
+        "title": "Kolkata Bear",
         "plays": 1
       },
       {
         "artist": "Bilderbuch",
-        "title": "Was in dieser Welt",
+        "title": "Zahlen Als Beweis",
         "plays": 1
       },
       {
-        "artist": "Tones and I",
-        "title": "Dance Monkey",
-        "plays": 1
-      },
-      {
-        "artist": "Tom Gregory & VIZE",
-        "title": "Make It Right",
-        "plays": 1
-      },
-      {
-        "artist": "AFROJACK, Sia, David Guetta",
-        "title": "Awake Tonight",
-        "plays": 1
-      },
-      {
-        "artist": "Cigarettes After Sex",
-        "title": "Twizzler",
-        "plays": 1
-      },
-      {
-        "artist": "j-hope, Miguel",
-        "title": "Sweet Dreams (feat. Miguel)",
-        "plays": 1
-      },
-      {
-        "artist": "Radio Karen",
-        "title": "Die Beste Musik Nonstop",
-        "plays": 1
-      },
-      {
-        "artist": "Linkin Park",
-        "title": "Heavy Is the Crown",
-        "plays": 1
-      },
-      {
-        "artist": "David Guetta feat. Sam Martin",
-        "title": "Lovers on the Sun",
-        "plays": 1
-      },
-      {
-        "artist": "Jax Jones Feat. MNEK",
-        "title": "Where Did You Go?",
-        "plays": 1
-      },
-      {
-        "artist": "Warhaus",
-        "title": "Open Window",
-        "plays": 1
-      },
-      {
-        "artist": "Doechii",
-        "title": "Anxiety",
-        "plays": 1
-      },
-      {
-        "artist": "Jaill",
-        "title": "Was hast du je gemacht!?",
-        "plays": 1
-      },
-      {
-        "artist": "P!nk",
-        "title": "Try",
-        "plays": 1
-      },
-      {
-        "artist": "Esther Graf",
-        "title": "Dafuer War Es Echt",
-        "plays": 1
-      },
-      {
-        "artist": "DONNA SAVAGE/Chilly Gonzales",
-        "title": "Neue Männer",
-        "plays": 1
-      },
-      {
-        "artist": "Charlie Puth",
-        "title": "Light Switch",
-        "plays": 1
-      },
-      {
-        "artist": "Taylor Swift",
-        "title": "Shake It Off",
-        "plays": 1
-      },
-      {
-        "artist": "Imagine Dragons",
-        "title": "Follow You",
-        "plays": 1
-      },
-      {
-        "artist": "Shawn Mendes",
-        "title": "Heart Of Gold",
-        "plays": 1
-      },
-      {
-        "artist": "Rosenstolz",
-        "title": "Gib Mir Sonne",
-        "plays": 1
-      },
-      {
-        "artist": "Green Day",
-        "title": "Ballyhoo",
-        "plays": 1
-      },
-      {
-        "artist": "Robbie Williams",
-        "title": "Bodies",
-        "plays": 1
-      },
-      {
-        "artist": "JJerome87",
-        "title": "Mr. Alligator",
+        "artist": "Danger Dan",
+        "title": "Lauf Davon",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Shakira, Burna Boy",
-      "title": "Dai Dai",
+      "artist": "Milow",
+      "title": "ASAP",
       "plays": 1
     }
   }
