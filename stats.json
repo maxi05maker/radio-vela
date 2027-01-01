@@ -2,8 +2,8 @@
   "2026-12-31 07:00": {
     "period_start": "2026-12-31T07:00:00+01:00",
     "period_end": "2027-01-01T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 28,
+    "total_entries": 40,
+    "music_entries": 38,
     "songs": [
       {
         "artist": "Shakira, Burna Boy",
@@ -143,6 +143,56 @@
       {
         "artist": "P!nk",
         "title": "Try",
+        "plays": 1
+      },
+      {
+        "artist": "Esther Graf",
+        "title": "Dafuer War Es Echt",
+        "plays": 1
+      },
+      {
+        "artist": "DONNA SAVAGE/Chilly Gonzales",
+        "title": "Neue Männer",
+        "plays": 1
+      },
+      {
+        "artist": "Charlie Puth",
+        "title": "Light Switch",
+        "plays": 1
+      },
+      {
+        "artist": "Taylor Swift",
+        "title": "Shake It Off",
+        "plays": 1
+      },
+      {
+        "artist": "Imagine Dragons",
+        "title": "Follow You",
+        "plays": 1
+      },
+      {
+        "artist": "Shawn Mendes",
+        "title": "Heart Of Gold",
+        "plays": 1
+      },
+      {
+        "artist": "Rosenstolz",
+        "title": "Gib Mir Sonne",
+        "plays": 1
+      },
+      {
+        "artist": "Green Day",
+        "title": "Ballyhoo",
+        "plays": 1
+      },
+      {
+        "artist": "Robbie Williams",
+        "title": "Bodies",
+        "plays": 1
+      },
+      {
+        "artist": "JJerome87",
+        "title": "Mr. Alligator",
         "plays": 1
       }
     ],
