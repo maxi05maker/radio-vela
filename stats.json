@@ -1,164 +1,54 @@
 {
-  "2027-01-01 07:00": {
-    "period_start": "2027-01-01T07:00:00+01:00",
-    "period_end": "2027-01-02T07:00:00+01:00",
-    "total_entries": 30,
-    "music_entries": 30,
+  "2027-01-02 07:00": {
+    "period_start": "2027-01-02T07:00:00+01:00",
+    "period_end": "2027-01-03T07:00:00+01:00",
+    "total_entries": 10,
+    "music_entries": 8,
     "songs": [
       {
-        "artist": "Milow",
-        "title": "ASAP",
+        "artist": "Clueso",
+        "title": "Neuanfang",
         "plays": 1
       },
       {
-        "artist": "Katy Perry",
-        "title": "Hot N Cold",
+        "artist": "Leony",
+        "title": "Oldschool Love",
         "plays": 1
       },
       {
-        "artist": "Tom Gregory",
-        "title": "River",
+        "artist": "Lana Del Rey",
+        "title": "Chemtrails Over The Country Club",
         "plays": 1
       },
       {
-        "artist": "KATSEYE",
-        "title": "Internet Girl",
+        "artist": "BTS",
+        "title": "SWIM",
         "plays": 1
       },
       {
-        "artist": "Peter Fox",
-        "title": "Haus am See",
+        "artist": "Mono Inc.",
+        "title": "Abendrot",
         "plays": 1
       },
       {
-        "artist": "mgk",
-        "title": "your name forever",
+        "artist": "Max Giesinger",
+        "title": "Taxi",
         "plays": 1
       },
       {
-        "artist": "Cro",
-        "title": "Bye Bye",
+        "artist": "Lena",
+        "title": "Strip",
         "plays": 1
       },
       {
-        "artist": "Jonathan Jeremiah",
-        "title": "Kolkata Bear",
-        "plays": 1
-      },
-      {
-        "artist": "Bilderbuch",
-        "title": "Zahlen Als Beweis",
-        "plays": 1
-      },
-      {
-        "artist": "Danger Dan",
-        "title": "Lauf Davon",
-        "plays": 1
-      },
-      {
-        "artist": "Tobee",
-        "title": "Mon Amour (So lang ich noch Luft in meiner Lunge hab) - Party Version",
-        "plays": 1
-      },
-      {
-        "artist": "The Cribs",
-        "title": "Dark Luck",
-        "plays": 1
-      },
-      {
-        "artist": "Milky Chance",
-        "title": "Synchronize",
-        "plays": 1
-      },
-      {
-        "artist": "Tyla",
-        "title": "Been Thinking",
-        "plays": 1
-      },
-      {
-        "artist": "Lewis Capaldi",
-        "title": "Before You Go",
-        "plays": 1
-      },
-      {
-        "artist": "AYLIVA",
-        "title": "Für immer",
-        "plays": 1
-      },
-      {
-        "artist": "Snow Tha Product",
-        "title": "Anyone",
-        "plays": 1
-      },
-      {
-        "artist": "Clueso X Elif",
-        "title": "Mond",
-        "plays": 1
-      },
-      {
-        "artist": "Jungle",
-        "title": "Busy Earnin'",
-        "plays": 1
-      },
-      {
-        "artist": "Imagine Dragons",
-        "title": "Wrecked",
-        "plays": 1
-      },
-      {
-        "artist": "Juju",
-        "title": "Allein",
-        "plays": 1
-      },
-      {
-        "artist": "Mike Singer",
-        "title": "Billie Eilish",
-        "plays": 1
-      },
-      {
-        "artist": "AnnenMayKantereit",
-        "title": "Lass es kreisen",
-        "plays": 1
-      },
-      {
-        "artist": "The Chainsmokers feat. Daya",
-        "title": "Don't Let Me Down",
-        "plays": 1
-      },
-      {
-        "artist": "One-T, YWY, Nika",
-        "title": "The Way To Love (feat. YWY, Nika)",
-        "plays": 1
-      },
-      {
-        "artist": "Nico Santos",
-        "title": "Safe",
-        "plays": 1
-      },
-      {
-        "artist": "Snail Mail",
-        "title": "Dead End",
-        "plays": 1
-      },
-      {
-        "artist": "Psy",
-        "title": "Gangnam Style",
-        "plays": 1
-      },
-      {
-        "artist": "Alex Warren",
-        "title": "FEVER DREAM",
-        "plays": 1
-      },
-      {
-        "artist": "Die Nerven",
-        "title": "BIS ANS MEER",
+        "artist": "Panic! At The Disco",
+        "title": "Don't Let The Light Go Out",
         "plays": 1
       }
     ],
     "top_song": {
-      "artist": "Milow",
-      "title": "ASAP",
+      "artist": "Clueso",
+      "title": "Neuanfang",
       "plays": 1
     }
   }
