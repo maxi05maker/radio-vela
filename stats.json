@@ -2,8 +2,8 @@
   "2027-01-01 07:00": {
     "period_start": "2027-01-01T07:00:00+01:00",
     "period_end": "2027-01-02T07:00:00+01:00",
-    "total_entries": 20,
-    "music_entries": 20,
+    "total_entries": 30,
+    "music_entries": 30,
     "songs": [
       {
         "artist": "Milow",
@@ -103,6 +103,56 @@
       {
         "artist": "Imagine Dragons",
         "title": "Wrecked",
+        "plays": 1
+      },
+      {
+        "artist": "Juju",
+        "title": "Allein",
+        "plays": 1
+      },
+      {
+        "artist": "Mike Singer",
+        "title": "Billie Eilish",
+        "plays": 1
+      },
+      {
+        "artist": "AnnenMayKantereit",
+        "title": "Lass es kreisen",
+        "plays": 1
+      },
+      {
+        "artist": "The Chainsmokers feat. Daya",
+        "title": "Don't Let Me Down",
+        "plays": 1
+      },
+      {
+        "artist": "One-T, YWY, Nika",
+        "title": "The Way To Love (feat. YWY, Nika)",
+        "plays": 1
+      },
+      {
+        "artist": "Nico Santos",
+        "title": "Safe",
+        "plays": 1
+      },
+      {
+        "artist": "Snail Mail",
+        "title": "Dead End",
+        "plays": 1
+      },
+      {
+        "artist": "Psy",
+        "title": "Gangnam Style",
+        "plays": 1
+      },
+      {
+        "artist": "Alex Warren",
+        "title": "FEVER DREAM",
+        "plays": 1
+      },
+      {
+        "artist": "Die Nerven",
+        "title": "BIS ANS MEER",
         "plays": 1
       }
     ],
